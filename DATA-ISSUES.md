@@ -1,10 +1,31 @@
 # Data issues for the district team
 
+**December 2026:** the site now runs on `Karnal_Schemes_Master_v5_11_Dec2026.xlsx` (272 schemes). The corrections below
+are kept in `scripts/master-extras.json` and re-applied by `scripts/import-master.py` on every import. Online
+research on the rows with open verification is in `research/GAPS-Dec2026.md`; the corrections it led to on the
+site are listed there under *Applied to the website*. Counts further down this file describe the September export.
+
 Things found in the scheme data (`Karnal_Schemes_Master_v6_0_Sep2026.xlsx`, built 24-09-2026) while
 improving the website. The site only shows what the master sheet says; these need a decision or a correction
 in the sheet so the next export carries them. Items marked **fixed in the page** were corrected directly in
 `public/index.html` with the user's approval, and must also be corrected in the sheet or the next export will
 undo them.
+
+## Found while importing v5.11 (December 2026)
+
+- **Ten citizen-facing rows stay off the site**, as in the September export: WCD-008, AGR-012, ITI-001, EDU-003 and
+  EDU-005 ("Searched – not found online") and DIC-019, DIC-021, DIC-022, DIC-024, DIC-027 (HEEP-2020, superseded).
+  The research found sources for several of them (WCD-008 amounts are on wcdhry.gov.in; AGR-012 ₹1,200 per acre is
+  in the Budget Speech 2026-27); once the sheet's verification column is updated they will appear on the next import.
+- **WCD-001** scheme name ends in "----" in the sheet; the import drops it.
+- **DIC-003 PMEGP** is recorded as State / 100% State; it is a Central Sector scheme (the sheet's own remark on
+  DIC-003a says so). Corrected on the site.
+- **HSFDC-010 and HSFDC-013** are marked "Verified online" but the HSFDC portal shows both as not active. The site
+  shows them with a caution note. Decide whether they should be listed at all until HSFDC reopens them.
+- **HSFDC-001 to 004, 011, 012** have Beneficiary type = Individual, so a person who starts from "Business" on the
+  first screen does not see them; they appear under "Myself / family" with the occupation "running or starting a
+  business". Change the type to Enterprise in the sheet if that is not intended.
+- **New occupation**: "Safai karamchari / dependant" (HSFDC-005 to 010) is now a choice on the occupation screen.
 
 ## Corrections already made in the page
 

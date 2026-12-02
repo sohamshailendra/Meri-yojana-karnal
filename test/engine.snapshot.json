@@ -79,7 +79,7 @@
   "skipped": [],
   "eligible": 22,
   "check": 17,
-  "event": 23,
+  "event": 24,
   "docs": [
    "ppp",
    "aadhaar",
@@ -145,6 +145,7 @@
    "TPT-001": "event",
    "SEWA-012": "event",
    "SEWA-013": "event",
+   "EDU-006": "event",
    "ULB-004": "event [gap]",
    "DLSA-001": "event",
    "DC-006": "event",
@@ -2396,7 +2397,7 @@
   "skipped": [],
   "eligible": 12,
   "check": 6,
-  "event": 1,
+  "event": 2,
   "docs": [
    "ppp",
    "aadhaar",
@@ -2428,7 +2429,8 @@
    "DWO-009": "check [cat_note]",
    "EDU-024": "check [gap] slab",
    "HSFDC-013": "check [exclusion]",
-   "HED-004": "event"
+   "HED-004": "event",
+   "EDU-006": "event"
   }
  }
 }

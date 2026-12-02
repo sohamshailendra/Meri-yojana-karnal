@@ -40,7 +40,12 @@
     "HSFDC-010": {
       "name_hi": "शिक्षा ऋण योजना – NSKFDC, HSFDC के माध्यम से",
       "benefit_short": "Education loan up to ₹10 lakh in India (₹20 lakh abroad) at 5.5% to 7%.",
-      "cls": ["diploma", "ug", "pg", "phd"],
+      "cls": [
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
       "note": "The HSFDC portal showed this scheme as not active at present (read 02-12-2026). Ask the District Manager, HSFDC, before applying.",
       "note_hi": "HSFDC पोर्टल पर यह योजना अभी सक्रिय नहीं दिखाई गई है (02-12-2026 को देखा)। आवेदन से पहले ज़िला प्रबंधक, HSFDC से पूछ लें।"
     },
@@ -55,15 +60,21 @@
     "HSFDC-013": {
       "name_hi": "शिक्षा ऋण योजना – NSFDC, HSFDC के माध्यम से",
       "benefit_short": "Education loan up to ₹40 lakh at 6.5% for Scheduled Caste students.",
-      "cls": ["iti", "diploma", "ug", "pg", "phd"],
+      "cls": [
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
       "note": "The HSFDC portal showed this scheme as not active at present (read 02-12-2026). Ask the District Manager, HSFDC, before applying.",
       "note_hi": "HSFDC पोर्टल पर यह योजना अभी सक्रिय नहीं दिखाई गई है (02-12-2026 को देखा)। आवेदन से पहले ज़िला प्रबंधक, HSFDC से पूछ लें।"
     },
     "HSFDC-014": {
       "name_hi": "हरियाणा ड्रोन उद्यमी योजना – HSFDC",
       "benefit_short": "Free 8-day drone pilot training with boarding, lodging and travel (as reported).",
-      "note": "Applications for the 2026 round closed on 15-08-2026. No later round was shown on the HSFDC portal as of 02-12-2026.",
-      "note_hi": "2026 के चरण के आवेदन 15-08-2026 को बंद हो गए। 02-12-2026 तक HSFDC पोर्टल पर अगला चरण नहीं दिखा।"
+      "note": "The first round closed on 15-08-2026. A notice on the HSFDC portal says online applications are open again from 06-10-2026; ask the District Manager, HSFDC, for the last date.",
+      "note_hi": "पहला चरण 15-08-2026 को बंद हुआ। HSFDC पोर्टल की सूचना के अनुसार 06-10-2026 से ऑनलाइन आवेदन फिर खुले हैं; अंतिम तिथि ज़िला प्रबंधक, HSFDC से पूछें।"
     }
   },
   "slabs": {
@@ -73,10 +84,201 @@
     }
   },
   "corrections": [
-    {"id": "FOR-001", "set": {"btype": "Student", "cls": ["c6", "c7", "c8", "c9", "c10", "c11", "c12"]},
-     "why": "Eligibility text: school children of class 6–12. Was shown as eligible to every adult.", "source": "sheet text; DATA-ISSUES.md"},
-    {"id": "SEWA-007", "set": {"age_max": 18}, "why": "Eligibility text: children 0–18 years.", "source": "sheet text; DATA-ISSUES.md"},
-    {"id": "HLTH-003", "set": {"age_max": 18}, "why": "Eligibility text: children 0–18 years.", "source": "sheet text; DATA-ISSUES.md"},
-    {"id": "SEWA-006", "set": {"special": ["widower"]}, "why": "Widower aged 40+ or never-married 45–60; without the marker every man aged 40–60 was shown it.", "source": "sheet text; DATA-ISSUES.md"}
+    {
+      "id": "FOR-001",
+      "set": {
+        "btype": "Student",
+        "cls": [
+          "c6",
+          "c7",
+          "c8",
+          "c9",
+          "c10",
+          "c11",
+          "c12"
+        ]
+      },
+      "why": "Eligibility text: school children of class 6–12. Was shown as eligible to every adult.",
+      "source": "sheet text; DATA-ISSUES.md"
+    },
+    {
+      "id": "SEWA-007",
+      "set": {
+        "age_max": 18
+      },
+      "why": "Eligibility text: children 0–18 years.",
+      "source": "sheet text; DATA-ISSUES.md"
+    },
+    {
+      "id": "HLTH-003",
+      "set": {
+        "age_max": 18
+      },
+      "why": "Eligibility text: children 0–18 years.",
+      "source": "sheet text; DATA-ISSUES.md"
+    },
+    {
+      "id": "SEWA-006",
+      "set": {
+        "special": [
+          "widower"
+        ]
+      },
+      "why": "Widower aged 40+ or never-married 45–60; without the marker every man aged 40–60 was shown it.",
+      "source": "sheet text; DATA-ISSUES.md"
+    },
+    {
+      "id": "DIC-003",
+      "set": {
+        "level": "Central"
+      },
+      "why": "PMEGP is a Central Sector scheme run through KVIC; the sheet's own remark on DIC-003a says the parent row is to be corrected.",
+      "source": "Schemes Master v5.11, DIC-003a Remarks (opened 02-12-2026)"
+    },
+    {
+      "id": "SEWA-018",
+      "set": {
+        "benefit": "₹1,700 per month for each member of the family, as shown on the Social Justice Department's scheme page (updated 30-07-2026). The page does not state a family ceiling; press reports give ₹8,500 per family. Confirm with DSWO.",
+        "benefit_short": "₹1,700 per month for each family member.",
+        "link": "https://socialjusticehry.gov.in/financial-assistance-to-kasmiri-migrants-families-schemes/",
+        "verif_raw": "Verified online 02-12-2026 (official page; family ceiling not stated)",
+        "verified": true
+      },
+      "why": "Sheet listed three conflicting rates (₹1,250 / ₹1,500 / ₹1,700). The department page states ₹1,700.",
+      "source": "socialjusticehry.gov.in/financial-assistance-to-kasmiri-migrants-families-schemes/ (opened 02-12-2026)"
+    },
+    {
+      "id": "SCI-002",
+      "set": {
+        "benefit": "• Scholarship ₹4,000 per month in years 1 to 3 and ₹6,000 per month in years 4 and 5, paid for 12 months a year in two half-yearly instalments.\n• One-time mentorship grant: ₹12,000 (3-year B.Sc.), ₹17,000 (4-year B.S.), ₹22,000 (5-year integrated M.Sc.).\n• 250 scholarships a year. Not payable with any other scholarship.",
+        "benefit_short": "₹4,000 per month in years 1 to 3 and ₹6,000 per month in years 4 and 5, plus a one-time mentorship grant.",
+        "elig_text": "Target: Meritorious students admitted to first year of B.Sc./B.S./B.Stat/B.Math/Integrated M.Sc./M.S. in basic & natural sciences (22 listed subjects).\nEligibility: • Passed Class 10 and 12 from a school in Haryana (others must produce a Haryana residence certificate). • At least 80% in Class 12 from the Haryana Board, or 85% from CBSE/ICSE and other boards; the marks condition is waived for students admitted to IIT, ISI, IISER, NISER, DAE-CBS or IISc. • To continue: at least 60% marks in each semester.",
+        "link": "https://harchhatravratti.highereduhry.ac.in",
+        "verif_raw": "Verified & updated 02-12-2026 (POSE guidelines 2026-27)",
+        "verified": true,
+        "note": "Applications for 2026-27 are open on the Har-Chhatravratti portal from 12-11-2026 to 12-01-2027.",
+        "note_hi": "2026-27 के आवेदन हर-छात्रवृत्ति पोर्टल पर 12-11-2026 से 12-01-2027 तक खुले हैं।"
+      },
+      "why": "Sheet had no amount ('to be confirmed').",
+      "source": "harchhatravratti.highereduhry.ac.in/Notices/POSEGuidelinesandAnnesures2026.pdf (opened 02-12-2026)"
+    },
+    {
+      "id": "EDU-006",
+      "set": {
+        "gender": "Any"
+      },
+      "why": "The department's notification is titled 'Monthly Stipend to Grandson and Granddaughter of Freedom Fighters studying in classes Ist to XIIth' (boys and girls); the sheet's Gender = F hid it from boys. The SC/BC-A condition is also not in the notification but is left for the DEO to confirm.",
+      "source": "Directorate of School Education memo dated 24-08-2021, cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2021/08/2021082523.pdf (opened 02-12-2026)"
+    },
+    {
+      "id": "FISH-002",
+      "set": {
+        "benefit": "• Fishing nets: 50% of a ₹40,000 project, up to ₹20,000 per beneficiary.\n• Inputs (seed, feed): 50% of ₹1.50 lakh per hectare, up to 4 hectares per beneficiary.\n• Renovation of ponds: 50% of ₹2.00 lakh per hectare, for ponds under fish culture for three years or more.\n• Solar system: 60% of ₹50,000 per kW, up to 30 kW.\n• Scheduled Caste families get 60% on fishing nets (up to ₹24,000) under the separate scheme 'Welfare of Scheduled Caste Families under Fisheries Sector'.",
+        "benefit_short": "50% subsidy on fishing nets, pond inputs and pond renovation; 60% on a solar system.",
+        "link": "https://harfish.gov.in/schemes-programmes/",
+        "verif_raw": "Verified & updated 02-12-2026 (department scheme pages)",
+        "verified": true
+      },
+      "why": "Sheet gave the SC net rate (60%, ₹24,000) as this programme's; the department pages give 50% / ₹20,000 here and 60% under the SC scheme.",
+      "source": "harfish.gov.in scheme pages for each component (opened 02-12-2026)"
+    },
+    {
+      "id": "TECH-001",
+      "set": {
+        "benefit": "₹500 per month, paid semester-wise, to the top 15% of students by merit in each semester (15% of sanctioned intake or actual intake, whichever is less).",
+        "benefit_short": "₹500 per month to the top 15% of students by merit in each semester.",
+        "link": "https://harchhatravratti.highereduhry.ac.in",
+        "verif_raw": "Partly verified 02-12-2026 (2024 department letter; current round not shown)",
+        "note": "The scholarship portal shows this scheme as closed on 30-06-2024 and no later round. Ask your polytechnic's principal.",
+        "note_hi": "छात्रवृत्ति पोर्टल पर यह योजना 30-06-2024 को बंद दिखाई गई है, बाद का कोई चरण नहीं दिखा। अपने पॉलिटेक्निक के प्रधानाचार्य से पूछें।"
+      },
+      "why": "Sheet had 'Scholarship as notified (confirm)'.",
+      "source": "harchhatravratti.highereduhry.ac.in/Notices/Merit_cum_means_2024.pdf (opened 02-12-2026)"
+    },
+    {
+      "id": "FOR-006",
+      "set": {
+        "link": "https://haryanaforest.gov.in/van-mitra-scheme/",
+        "note": "The Forest Department's page says the portal closed for registration on 27-03-2024. Ask the DFO office when the next registration opens.",
+        "note_hi": "वन विभाग के पृष्ठ के अनुसार पंजीकरण पोर्टल 27-03-2024 को बंद हुआ। अगला पंजीकरण कब खुलेगा, DFO कार्यालय से पूछें।"
+      },
+      "why": "Scheme page with the gazette notification found; registration status stated there.",
+      "source": "haryanaforest.gov.in/van-mitra-scheme/ (opened 02-12-2026)"
+    },
+    {
+      "id": "RD-006",
+      "set": {
+        "link": "https://haryanarural.gov.in/pradhan-mantri-krishi-sinchayee-yojana-erstwhile-watershed-management-programme-iwmp-now-pmksy/",
+        "note": "Karnal is not in the list of project districts on the Rural Development Department's page for this scheme.",
+        "note_hi": "ग्रामीण विकास विभाग के पृष्ठ पर इस योजना के परियोजना ज़िलों की सूची में करनाल नहीं है।"
+      },
+      "why": "Area scheme; the department page names the project districts.",
+      "source": "haryanarural.gov.in PMKSY watershed page (opened 02-12-2026)"
+    },
+    {
+      "id": "COOP-002",
+      "set": {
+        "note": "The settlement window was reported to end on 31-03-2026 and no extension was found. Ask your PACS or the Assistant Registrar, Cooperative Societies.",
+        "note_hi": "निपटान की अवधि 31-03-2026 को समाप्त बताई गई है और कोई विस्तार नहीं मिला। अपनी PACS या सहायक रजिस्ट्रार, सहकारी समितियाँ से पूछें।"
+      },
+      "why": "Sheet's own change log records the window as reported to 31-03-2026; no extension found in the Budget 2026-27 papers or press.",
+      "source": "Schemes Master v5.11 change log; Haryana Budget Speech 2026-27 (opened 02-12-2026)"
+    },
+    {
+      "id": "WCD-009",
+      "set": {
+        "link": "https://wcdhry.gov.in/schemes-for-children/poshan-abhiyan/"
+      },
+      "why": "A page specific to the scheme, in place of no link or the department home page.",
+      "source": "wcdhry.gov.in/schemes-for-children/poshan-abhiyan/ – department page describing the fortified milk scheme (opened 02-12-2026)"
+    },
+    {
+      "id": "WCD-014",
+      "set": {
+        "link": "https://wcdhry.gov.in/dbt-schemes/"
+      },
+      "why": "A page specific to the scheme, in place of no link or the department home page.",
+      "source": "wcdhry.gov.in/dbt-schemes/ – department DBT scheme list naming the scheme (opened 02-12-2026)"
+    },
+    {
+      "id": "WCD-015",
+      "set": {
+        "link": "https://wcdhry.gov.in/mahila-ashram-karnal/"
+      },
+      "why": "A page specific to the scheme, in place of no link or the department home page.",
+      "source": "wcdhry.gov.in/mahila-ashram-karnal/ – department notice of 07-07-2026 with the admission advertisement and guidelines (opened 02-12-2026)"
+    },
+    {
+      "id": "SEWA-014",
+      "set": {
+        "link": "https://haryanarural.gov.in/pradhan-mantri-adarsh-gram-yojana-pmagy/"
+      },
+      "why": "A page specific to the scheme, in place of no link or the department home page.",
+      "source": "haryanarural.gov.in/pradhan-mantri-adarsh-gram-yojana-pmagy/ – department scheme page (opened 02-12-2026)"
+    },
+    {
+      "id": "RD-014",
+      "set": {
+        "link": "https://haryanarural.gov.in/mahatama-gandhi-gramin-basti-yojna-scheme-mggbys/"
+      },
+      "why": "A page specific to the scheme, in place of no link or the department home page.",
+      "source": "haryanarural.gov.in/mahatama-gandhi-gramin-basti-yojna-scheme-mggbys/ – department scheme page (opened 02-12-2026)"
+    },
+    {
+      "id": "FOR-005",
+      "set": {
+        "link": "https://haryanaforest.gov.in/agro-forestry/"
+      },
+      "why": "A page specific to the scheme, in place of no link or the department home page.",
+      "source": "haryanaforest.gov.in/agro-forestry/ – department agro-forestry page (opened 02-12-2026)"
+    },
+    {
+      "id": "FISH-004",
+      "set": {
+        "link": "https://harfish.gov.in/scheme/pradhan-mantri-matsya-sampada-yojana-pmmsy-27/"
+      },
+      "why": "A page specific to the scheme, in place of no link or the department home page.",
+      "source": "harfish.gov.in/scheme/pradhan-mantri-matsya-sampada-yojana-pmmsy-27/ – department page for the ornamental fish unit under PMMSY (opened 02-12-2026)"
+    }
   ]
 }
