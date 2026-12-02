@@ -11,7 +11,7 @@ documents checklist. Nothing is saved or sent anywhere: all matching runs in the
 | `public/emblem.png` | Government of Haryana emblem (header, footer, preview image) |
 | `public/engine.js` | Matching and question engine (`YojanaEngine`); also loads in Node for the tests |
 | `public/app.js` | Interface: words in both languages, questions, results, history, print, WhatsApp |
-| `public/data.json` | The 272 schemes, from `Karnal_Schemes_Master_v5_11_Dec2026.xlsx` (see **Updating the data**) |
+| `public/data.json` | The 272 schemes, from `Karnal_Schemes_Master_v5_12_Dec2026.xlsx` (see **Updating the data**) |
 | `public/sw.js`, `manifest.webmanifest`, `icon*`, `fonts/` | Install-as-app, offline use, fonts |
 | `test/check.js` | Sanity checks; the Render build command, so a broken update never goes live |
 | `test/engine.test.js` | Snapshot of the engine's verdicts for 40 answer profiles |

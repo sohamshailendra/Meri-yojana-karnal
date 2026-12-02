@@ -1,6 +1,6 @@
 # Data issues for the district team
 
-**December 2026:** the site now runs on `Karnal_Schemes_Master_v5_11_Dec2026.xlsx` (272 schemes). The corrections below
+**December 2026:** the site now runs on `Karnal_Schemes_Master_v5_12_Dec2026.xlsx` (272 schemes; v5.11 plus the page-verified corrections, which the workbook now carries). The corrections below
 are kept in `scripts/master-extras.json` and re-applied by `scripts/import-master.py` on every import. Online
 research on the rows with open verification is in `research/GAPS-Dec2026.md`; the corrections it led to on the
 site are listed there under *Applied to the website*. Counts further down this file describe the September export.
