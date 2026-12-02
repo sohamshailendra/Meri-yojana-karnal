@@ -13,7 +13,7 @@ var W = {
   brand:{en:'Meri Yojana – Karnal',hi:'मेरी योजना – करनाल'}, brandSub:{en:'Government of Haryana • District Administration, Karnal',hi:'हरियाणा सरकार • ज़िला प्रशासन, करनाल'},
   tab1:{en:'How it works',hi:'कैसे काम करता है'}, tab2:{en:'All schemes',hi:'सभी योजनाएँ'}, tab3:{en:'Departments',hi:'विभाग'},
   title1:{en:'Your government',hi:'आपकी सरकारी'}, title2:{en:'schemes',hi:'योजनाएँ'},
-  standfirst:{en:'Which of the 258 government schemes in District Karnal are yours: find out in six questions.',hi:'करनाल ज़िले की 258 सरकारी योजनाओं में से आपकी कौन-सी हैं, छह सवालों में जानिए।'},
+  standfirst:{en:'Which of the 272 government schemes in District Karnal are yours: find out in six questions.',hi:'करनाल ज़िले की 272 सरकारी योजनाओं में से आपकी कौन-सी हैं, छह सवालों में जानिए।'},
   browseSee:{en:'See all schemes',hi:'सभी योजनाएँ देखें'},
   whoH:{en:'Who are you looking for?',hi:'किसके लिए देख रहे हैं?'}, deptH:{en:'By department',hi:'विभाग के अनुसार'},
   nSchemes:{en:'{n} schemes',hi:'{n} योजनाएँ'}, nDepts:{en:'{n} departments',hi:'{n} विभाग'},
@@ -71,7 +71,7 @@ var W = {
   docsH:{en:'Documents to keep ready',hi:'ये दस्तावेज़ तैयार रखें'},
   docsNote:{en:'Combined for all the schemes you appear eligible for.',hi:'आपकी सभी पात्र योजनाओं के लिए एक साथ।'},
   print:{en:'Print / save PDF',hi:'प्रिंट / PDF सहेजें'}, wa:{en:'Share on WhatsApp',hi:'WhatsApp पर भेजें'}, again:{en:'Start again',hi:'फिर से शुरू करें'},
-  verified:{en:'Verified online Sep-2026',hi:'ऑनलाइन जाँचा सितं. 2026'},
+  verified:{en:'Verified online',hi:'ऑनलाइन जाँचा'},
   pending:{en:'Confirm details with department',hi:'विभाग से विवरण पुष्टि करें'},
   more:{en:'How to apply, documents, full rules',hi:'आवेदन कैसे करें, दस्तावेज़, पूरे नियम'},
   contact:{en:'Contact:',hi:'संपर्क:'}, howH:{en:'How to apply',hi:'आवेदन कैसे करें'}, modeH:{en:'Mode',hi:'माध्यम'},
@@ -172,7 +172,8 @@ var OCC = {
   exserviceman:{en:'Ex-serviceman or widow of one',hi:'पूर्व सैनिक या उनकी विधवा'},
   esm_child:{en:'Child of an ex-serviceman',hi:'पूर्व सैनिक की संतान'},
   defence:{en:'Serving / former Armed Forces, CAPF or Agniveer',hi:'सेवारत / पूर्व सशस्त्र बल, CAPF या अग्निवीर'},
-  tree_owner:{en:'Owns or looks after a tree over 75 years old',hi:'75 वर्ष से पुराने पेड़ के मालिक / संरक्षक'}
+  tree_owner:{en:'Owns or looks after a tree over 75 years old',hi:'75 वर्ष से पुराने पेड़ के मालिक / संरक्षक'},
+  safai:{en:'Sanitation worker (safai karamchari) or their dependant',hi:'सफ़ाई कर्मचारी या उनके आश्रित'}
 };
 var CLASSES = (function(){ var a=[]; for (var i=1;i<=12;i++) a.push({v:'c'+i,en:'Class '+i,hi:'कक्षा '+i});
   return a.concat([{v:'iti',en:'ITI',hi:'आईटीआई'},{v:'diploma',en:'Diploma',hi:'डिप्लोमा'},
@@ -358,7 +359,7 @@ function noticeLine(){
   return h;
 }
 function renderStart(){
-  var m = DATA.meta, ready = S.length > 0, built = m.built ? m.built.split(' ')[0] : '24-09-2026', nd = ready ? sectorList().length : 23;
+  var m = DATA.meta, ready = S.length > 0, built = m.built ? m.built.split(' ')[0] : '02-12-2026', nd = ready ? sectorList().length : 23;
   var h = '<section class="masthead-wrap"><div class="band" aria-hidden="true">'+
     '<div class="cell c1 tall"></div><div class="cell art span2"><svg><use href="#art-ppp"/></svg></div><div class="cell c2"></div><div class="cell art"><svg><use href="#art-wheat"/></svg></div><div class="cell c3 hide-sm"></div>'+
     '<div class="cell art"><svg><use href="#art-rupee"/></svg></div><div class="cell c4"></div><div class="cell art"><svg><use href="#art-house"/></svg></div><div class="cell c2 hide-sm"></div><div class="cell c3 hide-sm"></div></div>'+
@@ -367,7 +368,7 @@ function renderStart(){
   h += '<section class="chapter who"><div class="menu-h" data-reveal><h2>'+esc(T(W.whoH))+'</h2><span class="count" id="who-n">'+(ready ? esc(fill(T(W.nSchemes), {n: S.length})) : '')+'</span></div><ul class="menu" id="menu-who">'+menuWho()+'</ul>'+
     '<div class="menu-h menu-h2" data-reveal id="depts"><h2>'+esc(T(W.deptH))+'</h2><span class="count" id="dept-n">'+(ready ? esc(fill(T(W.nDepts), {n: nd})) : '')+'</span></div><ul class="menu depts" id="menu-depts">'+(ready ? menuDepts() : '')+'</ul></section>';
   h += '<section class="chapter how" id="how"><div class="intro"><h2 data-reveal>'+esc(T(W.homeHowH))+'</h2><p data-reveal data-i="1">'+esc(T(W.howL))+'</p></div><div class="acc" id="acc">'+accordion()+'</div></section>';
-  h += '<section class="chapter count-chapter"><h2 data-reveal>'+esc(T(W.countH))+'</h2><div><p class="figure"><span id="fig" data-count>'+(m.schemes || 258)+'</span></p><p class="caption" id="fig-cap" data-reveal data-i="2">'+esc(fill(T(W.countCap), {d: nd, b: built}))+'</p></div><p class="source" id="notice">'+noticeLine()+'</p></section>';
+  h += '<section class="chapter count-chapter"><h2 data-reveal>'+esc(T(W.countH))+'</h2><div><p class="figure"><span id="fig" data-count>'+(m.schemes || 272)+'</span></p><p class="caption" id="fig-cap" data-reveal data-i="2">'+esc(fill(T(W.countCap), {d: nd, b: built}))+'</p></div><p class="source" id="notice">'+noticeLine()+'</p></section>';
   h += '<section class="about-wrap"><div class="panel" id="panel"><h2 data-reveal>'+esc(T(W.aboutH))+'</h2><div class="blocks" id="blocks">'+blocks()+'</div><div class="emblem"><img src="emblem.png" alt="" width="120" height="150" loading="lazy"></div></div></section>';
   return h;
 }
@@ -486,14 +487,22 @@ function nextStep(s){
   else h += esc(T(W.stepOffice)) + ' ' + esc(s.nodal);
   return h + '</div>';
 }
+/* "Verified online Dec-2026": the month comes from the date in the sheet's verification column. */
+var MONTHS = {en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+  hi:['जन.','फ़र.','मार्च','अप्रैल','मई','जून','जुलाई','अग.','सितं.','अक्टू.','नवं.','दिसं.']};
+function verifiedText(s){
+  var m = /\b\d\d-(\d\d)-(\d{4})\b/.exec(s.verif_raw || '');
+  return T(W.verified) + (m && MONTHS[lang][m[1]-1] ? ' ' + MONTHS[lang][m[1]-1] + (lang === 'hi' ? ' ' : '-') + m[2] : '');
+}
 function nameOf(s){ return lang === 'hi' && s.name_hi ? s.name_hi : s.name; }
 function card(x, kind){
   var s = x.scheme, ev = x.ev, en = splitName(s.name);
   var title = lang === 'hi' ? s.name_hi : en.head, alt = lang === 'hi' ? en.head + (en.tail ? ' – ' + en.tail : '') : (en.tail ? en.tail : s.name_hi);
-  var h = '<article class="card '+kind+'" id="s-'+esc(s.id)+'"><span class="stamp'+(s.verified?'':' pending')+'">'+esc(T(s.verified ? W.verified : W.pending))+'</span>';
+  var h = '<article class="card '+kind+'" id="s-'+esc(s.id)+'"><span class="stamp'+(s.verified?'':' pending')+'">'+esc(s.verified ? verifiedText(s) : T(W.pending))+'</span>';
   var tag = kind === 'info' ? 'h2' : 'h4';                       // a scheme page has only this heading under its h1
   h += '<'+tag+' class="ttl">'+esc(title)+'</'+tag+'>'+(alt?'<p class="alt">'+esc(alt)+'</p>':'');
   if (s.benefit_short || s.benefit) h += '<p class="ben">'+esc(benefitLine(s))+'</p>';
+  if (s.note) h += '<p class="note">'+esc(lang === 'hi' && s.note_hi ? s.note_hi : s.note)+'</p>';
   h += sayBtn();
   if (ev.window) h += '<span class="window">'+esc(fill(T(W.applyWithin), {w: ev.window}))+'</span>';
   var ms = (ev.slabs || []).filter(function(z){ return z.match; });

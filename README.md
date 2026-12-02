@@ -11,11 +11,13 @@ documents checklist. Nothing is saved or sent anywhere: all matching runs in the
 | `public/emblem.png` | Government of Haryana emblem (header, footer, preview image) |
 | `public/engine.js` | Matching and question engine (`YojanaEngine`); also loads in Node for the tests |
 | `public/app.js` | Interface: words in both languages, questions, results, history, print, WhatsApp |
-| `public/data.json` | The 258 schemes, exported from `Karnal_Schemes_Master` (see **Updating the data**) |
+| `public/data.json` | The 272 schemes, from `Karnal_Schemes_Master_v5_11_Dec2026.xlsx` (see **Updating the data**) |
 | `public/sw.js`, `manifest.webmanifest`, `icon*`, `fonts/` | Install-as-app, offline use, fonts |
 | `test/check.js` | Sanity checks; the Render build command, so a broken update never goes live |
 | `test/engine.test.js` | Snapshot of the engine's verdicts for 40 answer profiles |
 | `scripts/import-export.js` | Pulls a new scheme list out of an exported page into `data.json` |
+| `scripts/import-master.py` | Updates `data.json` straight from the district workbook (`.xlsx`), without the kit |
+| `scripts/master-extras.json` | What the workbook does not carry for new schemes (Hindi name, one-line benefit, caution note) and the corrections applied after every import |
 | `AUDIT.md`, `DATA-ISSUES.md`, `prompts/` | The audit this work started from, data questions for the district team, the improvement prompt |
 
 ```bash
@@ -42,6 +44,22 @@ domain (e.g. a `karnal.gov.in` subdomain), add it under **Settings → Custom Do
 record Render shows.
 
 ## Updating the data
+
+**From the workbook directly** (no `yojana_kit` needed; needs `pip install openpyxl`):
+
+```bash
+python3 scripts/import-master.py path/to/Karnal_Schemes_Master_vX_Y.xlsx
+node test/check.js
+```
+
+Schemes whose sheet text is unchanged are carried over untouched. New schemes are built from the sheet's
+columns; the script lists any that still need a Hindi name, which goes under `new` in
+`scripts/master-extras.json` together with an optional one-line benefit and a caution `note` / `note_hi`
+(shown on the card, for example "portal shows this scheme as not active"). Corrections that the sheet does
+not carry yet live under `corrections` in the same file, each with its source, and are re-applied on every
+import. Rows that are Superseded, Discontinued or "Searched – not found online" stay off the site.
+
+**With the district's kit:**
 
 1. Run the district's `yojana_kit` (`python build_schemes.py Karnal_Schemes_Master_vX_Y.xlsx`) as before. It writes
    `schemes.json` (and the one-file app and the Data Gaps workbook). Then:

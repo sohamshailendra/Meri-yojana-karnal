@@ -288,6 +288,7 @@ h3.sector{font-size:var(--body);font-weight:700;color:var(--ink);margin:24px 0 1
 .why p{margin:4px 0}
 .window{display:inline-block;background:var(--ink);color:var(--paper);font-weight:700;padding:4px 10px;margin:6px 0;font-size:16px}
 .contact{font-size:15px;margin:6px 0}
+.note{border-left:4px solid var(--haldi);background:var(--haldi-tint);padding:6px 10px;margin:8px 0;font-size:15px;font-weight:700}
 details{margin-top:8px}
 summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center}
 .det{font-size:15px}

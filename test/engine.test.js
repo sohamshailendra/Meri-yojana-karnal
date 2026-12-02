@@ -34,7 +34,7 @@ var P = {
                       events: ['birth','marriage','death','accident','diagnosis','acid','widow','child_care','shelter','victim','unemployed','family_planning','freedom','kashmiri','padma'], res: 'r4' },
   every_category:   { types: ['Individual','Household'], gender: 'F', age: 45, cats: ['SC','BC-A','BC-B','DNT','ST','MINORITY','EWS','BPL','AAY'], income: 'i1', occ: ['none'], dis: 'none', events: ['none'], res: 'r4' },
   every_occ:        { types: ['Student','Individual','Household','Worker','Farmer','Enterprise'], gender: 'M', age: 30, cats: ['GEN'], income: 'i3',
-                      occ: ['bocw','hlwb','unorganised','farmer','livestock','dairy_coop','fish','sports','shg','entrepreneur','jobseeker','journalist','vendor','artisan','exserviceman','esm_child','defence','tree_owner'], cls: 'ug', dis: 'none', events: ['none'], res: 'r4' },
+                      occ: ['bocw','hlwb','unorganised','farmer','livestock','dairy_coop','fish','sports','shg','entrepreneur','jobseeker','journalist','vendor','artisan','exserviceman','esm_child','defence','tree_owner','safai'], cls: 'ug', dis: 'none', events: ['none'], res: 'r4' },
   student_c1:       { types: ['Student'], gender: 'F', age: 6, cats: ['BC-A'], income: 'i2', occ: ['none'], cls: 'c1', dis: 'none', events: ['none'], res: 'r4' },
   student_c8_dis:   { types: ['Student'], gender: 'M', age: 13, cats: ['GEN'], income: 'i3', occ: ['none'], cls: 'c8', dis: 'd2', events: ['none'], res: 'r4' },
   student_iti:      { types: ['Student'], gender: 'F', age: 19, cats: ['SC'], income: 'i2', occ: ['none'], cls: 'iti', dis: 'none', events: ['none'], res: 'r4' },
@@ -52,7 +52,10 @@ var P = {
   freedom_dep:      { types: ['Individual'], gender: 'M', age: 55, cats: ['GEN'], income: 'i5', occ: ['none'], dis: 'none', events: ['freedom'], res: 'r4' },
   acid_survivor:    { types: ['Individual'], gender: 'F', age: 22, cats: ['GEN'], income: 'i2', occ: ['none'], dis: 'none', events: ['acid','victim'], res: 'r4' },
   defence_serving:  { types: ['Individual','Household'], gender: 'M', age: 32, cats: ['GEN'], income: 'i5', occ: ['defence'], dis: 'none', events: ['none'], res: 'r4' },
-  kashmiri:         { types: ['Household','Individual'], gender: 'F', age: 50, cats: ['GEN'], income: 'i2', occ: ['none'], dis: 'none', events: ['kashmiri','shelter'], res: 'r1' }
+  kashmiri:         { types: ['Household','Individual'], gender: 'F', age: 50, cats: ['GEN'], income: 'i2', occ: ['none'], dis: 'none', events: ['kashmiri','shelter'], res: 'r1' },
+  safai_woman:      { types: ['Individual','Household'], gender: 'F', age: 34, cats: ['SC'], income: 'i2', occ: ['safai'], dis: 'none', events: ['none'], res: 'r4' },
+  sc_self_employ:   { types: ['Individual','Household'], gender: 'M', age: 28, cats: ['SC'], income: 'i3', occ: ['entrepreneur'], dis: 'none', events: ['none'], res: 'r4' },
+  sc_student_ug_loan: { types: ['Student'], gender: 'M', age: 20, cats: ['SC'], income: 'i4', occ: ['safai'], cls: 'ug', dis: 'none', events: ['none'], res: 'r4' }
 };
 
 /* Walk the adaptive flow exactly as the page does, answering from the profile. */

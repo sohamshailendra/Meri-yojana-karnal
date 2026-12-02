@@ -1,0 +1,82 @@
+{
+  "about": "Read by scripts/import-master.py. 'new' holds what the workbook does not carry for schemes added since the last yojana_kit build (Hindi name, one-line benefit, class levels, a caution note). 'slabs' labels sub-rows. 'corrections' are applied to the finished data after every import; each names its source. Delete a correction once the workbook itself carries it.",
+  "new": {
+    "HSFDC-001": {
+      "name_hi": "HSFDC बैंक टाई-अप योजना – कृषि एवं संबद्ध क्षेत्र",
+      "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
+    },
+    "HSFDC-002": {
+      "name_hi": "HSFDC बैंक टाई-अप योजना – औद्योगिक क्षेत्र",
+      "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
+    },
+    "HSFDC-003": {
+      "name_hi": "HSFDC बैंक टाई-अप योजना – व्यापार एवं व्यवसाय क्षेत्र",
+      "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
+    },
+    "HSFDC-004": {
+      "name_hi": "HSFDC बैंक टाई-अप योजना – पेशेवर एवं स्वरोज़गार",
+      "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
+    },
+    "HSFDC-005": {
+      "name_hi": "हरित व्यवसाय योजना (ग्रीन बिज़नेस) – NSKFDC, HSFDC के माध्यम से",
+      "benefit_short": "Loan up to ₹2 lakh at 6% for an e-rickshaw or CNG auto, with subsidy up to ₹50,000."
+    },
+    "HSFDC-006": {
+      "name_hi": "महिला अधिकारिता योजना – NSKFDC, HSFDC के माध्यम से",
+      "benefit_short": "Loan up to ₹2 lakh at 7% for women, with subsidy up to 50% of the project cost."
+    },
+    "HSFDC-007": {
+      "name_hi": "महिला समृद्धि योजना – NSKFDC, HSFDC के माध्यम से",
+      "benefit_short": "Loan up to ₹1 lakh at 6% for women, with subsidy up to 50% of the project cost."
+    },
+    "HSFDC-008": {
+      "name_hi": "सामान्य सावधि ऋण योजना (जनरल टर्म लोन) – NSKFDC, HSFDC के माध्यम से",
+      "benefit_short": "Loan up to ₹2 lakh at 8%, with subsidy up to ₹50,000."
+    },
+    "HSFDC-009": {
+      "name_hi": "सूक्ष्म ऋण वित्त योजना (माइक्रो क्रेडिट) – NSKFDC, HSFDC के माध्यम से",
+      "benefit_short": "Loan up to ₹1 lakh at 7%, with subsidy up to ₹50,000."
+    },
+    "HSFDC-010": {
+      "name_hi": "शिक्षा ऋण योजना – NSKFDC, HSFDC के माध्यम से",
+      "benefit_short": "Education loan up to ₹10 lakh in India (₹20 lakh abroad) at 5.5% to 7%.",
+      "cls": ["diploma", "ug", "pg", "phd"],
+      "note": "The HSFDC portal showed this scheme as not active at present (read 02-12-2026). Ask the District Manager, HSFDC, before applying.",
+      "note_hi": "HSFDC पोर्टल पर यह योजना अभी सक्रिय नहीं दिखाई गई है (02-12-2026 को देखा)। आवेदन से पहले ज़िला प्रबंधक, HSFDC से पूछ लें।"
+    },
+    "HSFDC-011": {
+      "name_hi": "सूक्ष्म वित्त योजना (माइक्रो फ़ाइनेंस) – NSFDC, HSFDC के माध्यम से",
+      "benefit_short": "Loan up to ₹1.4 lakh at 6.5%, with 50% subsidy (up to ₹50,000)."
+    },
+    "HSFDC-012": {
+      "name_hi": "सावधि ऋण योजना (टर्म लोन) – NSFDC, HSFDC के माध्यम से",
+      "benefit_short": "Loan up to ₹3 lakh at 8%, with 50% subsidy (up to ₹50,000)."
+    },
+    "HSFDC-013": {
+      "name_hi": "शिक्षा ऋण योजना – NSFDC, HSFDC के माध्यम से",
+      "benefit_short": "Education loan up to ₹40 lakh at 6.5% for Scheduled Caste students.",
+      "cls": ["iti", "diploma", "ug", "pg", "phd"],
+      "note": "The HSFDC portal showed this scheme as not active at present (read 02-12-2026). Ask the District Manager, HSFDC, before applying.",
+      "note_hi": "HSFDC पोर्टल पर यह योजना अभी सक्रिय नहीं दिखाई गई है (02-12-2026 को देखा)। आवेदन से पहले ज़िला प्रबंधक, HSFDC से पूछ लें।"
+    },
+    "HSFDC-014": {
+      "name_hi": "हरियाणा ड्रोन उद्यमी योजना – HSFDC",
+      "benefit_short": "Free 8-day drone pilot training with boarding, lodging and travel (as reported).",
+      "note": "Applications for the 2026 round closed on 15-08-2026. No later round was shown on the HSFDC portal as of 02-12-2026.",
+      "note_hi": "2026 के चरण के आवेदन 15-08-2026 को बंद हो गए। 02-12-2026 तक HSFDC पोर्टल पर अगला चरण नहीं दिखा।"
+    }
+  },
+  "slabs": {
+    "DIC-003a": {
+      "label": "Second loan to expand or upgrade a unit already financed under PMEGP / REGP / MUDRA",
+      "benefit": "15% subsidy; project cost up to ₹1 crore (manufacturing, subsidy up to ₹15 lakh) or ₹25 lakh (service, subsidy up to ₹3.75 lakh)"
+    }
+  },
+  "corrections": [
+    {"id": "FOR-001", "set": {"btype": "Student", "cls": ["c6", "c7", "c8", "c9", "c10", "c11", "c12"]},
+     "why": "Eligibility text: school children of class 6–12. Was shown as eligible to every adult.", "source": "sheet text; DATA-ISSUES.md"},
+    {"id": "SEWA-007", "set": {"age_max": 18}, "why": "Eligibility text: children 0–18 years.", "source": "sheet text; DATA-ISSUES.md"},
+    {"id": "HLTH-003", "set": {"age_max": 18}, "why": "Eligibility text: children 0–18 years.", "source": "sheet text; DATA-ISSUES.md"},
+    {"id": "SEWA-006", "set": {"special": ["widower"]}, "why": "Widower aged 40+ or never-married 45–60; without the marker every man aged 40–60 was shown it.", "source": "sheet text; DATA-ISSUES.md"}
+  ]
+}
