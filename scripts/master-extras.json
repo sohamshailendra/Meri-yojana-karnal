@@ -133,7 +133,7 @@
         "level": "Central"
       },
       "why": "PMEGP is a Central Sector scheme run through KVIC; the sheet's own remark on DIC-003a says the parent row is to be corrected.",
-      "source": "Schemes Master v5.11, DIC-003a Remarks (opened 02-12-2026)"
+      "source": "Schemes Master v5.11, DIC-003a Remarks"
     },
     {
       "id": "SEWA-018",
@@ -222,7 +222,7 @@
         "note_hi": "निपटान की अवधि 31-03-2026 को समाप्त बताई गई है और कोई विस्तार नहीं मिला। अपनी PACS या सहायक रजिस्ट्रार, सहकारी समितियाँ से पूछें।"
       },
       "why": "Sheet's own change log records the window as reported to 31-03-2026; no extension found in the Budget 2026-27 papers or press.",
-      "source": "Schemes Master v5.11 change log; Haryana Budget Speech 2026-27 (opened 02-12-2026)"
+      "source": "Schemes Master v5.11 change log; Haryana Budget Speech 2026-27"
     },
     {
       "id": "WCD-009",

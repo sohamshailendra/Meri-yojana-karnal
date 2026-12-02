@@ -4,7 +4,7 @@ Covers the 105 citizen-facing rows of `Karnal_Schemes_Master_v5_11_Dec2026.xlsx`
 
 ## How far to trust this
 
-- **Read on the official page**: the page or PDF was opened and the figure read there. 45 rows were re-checked this way (marked "page" below).
+- **Read on the official page**: the page or PDF was opened and the figure read there. 41 rows were re-checked this way (marked "page" below).
 - **Search snippet only**: the first pass could not open government sites, so the finding rests on the snippet a search engine showed, even where the snippet came from an official site. Treat as a lead, not as verified.
 - Sites that refuse connections from outside India could not be opened at all: hrylabour.gov.in, saralharyana.gov.in, dbtharyana.gov.in, agriharyana.gov.in, haryanascbc.gov.in, itiharyana.gov.in, pashudhanharyana.gov.in, hslsa.gov.in. myscheme.gov.in pages load empty without a browser. All labour-board rows (BOCW, HLWB) are therefore snippet-only.
 - Some official PDFs are scans and were read as images (WCD-015 advertisement, TECH-001 letter). Re-read before quoting.
@@ -15,7 +15,7 @@ Only what was read on an opened official page, or what the sheet itself already 
 
 | Scheme | Changed | Why | Source |
 |---|---|---|---|
-| DIC-003 PMEGP scheme | level | PMEGP is a Central Sector scheme run through KVIC; the sheet's own remark on DIC-003a says the parent row is to be corrected. | Schemes Master v5.11, DIC-003a Remarks (opened 02-12-2026) |
+| DIC-003 PMEGP scheme | level | PMEGP is a Central Sector scheme run through KVIC; the sheet's own remark on DIC-003a says the parent row is to be corrected. | Schemes Master v5.11, DIC-003a Remarks |
 | SEWA-018 Financial Assistance to Kashmiri Migrant Families | benefit, benefit_short, link, verif_raw, verified | Sheet listed three conflicting rates (₹1,250 / ₹1,500 / ₹1,700). The department page states ₹1,700. | socialjusticehry.gov.in/financial-assistance-to-kasmiri-migrants-families-schemes/ (opened 02-12-2026) |
 | SCI-002 Promotion of Science Education (POSE) Scholarship | benefit, benefit_short, elig_text, link, verif_raw, verified, note, note_hi | Sheet had no amount ('to be confirmed'). | harchhatravratti.highereduhry.ac.in/Notices/POSEGuidelinesandAnnesures2026.pdf (opened 02-12-2026) |
 | EDU-006 Grand Son & Grand Daughter of freedom fighter | gender | The department's notification is titled 'Monthly Stipend to Grandson and Granddaughter of Freedom Fighters studying in classes Ist to XIIth' (boys and girls); the sheet's Gender = F hid it from boys. The SC/BC-A condition is also not in the notification but is left for the DEO to confirm. | Directorate of School Education memo dated 24-08-2021, cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2021/08/2021082523.pdf (opened 02-12-2026) |
@@ -23,7 +23,7 @@ Only what was read on an opened official page, or what the sheet itself already 
 | TECH-001 Merit Scholarship in Government and Govt-aided Pol | benefit, benefit_short, link, verif_raw, note, note_hi | Sheet had 'Scholarship as notified (confirm)'. | harchhatravratti.highereduhry.ac.in/Notices/Merit_cum_means_2024.pdf (opened 02-12-2026) |
 | FOR-006 Van Mitra Scheme (Gazette Notification 30.07.2024) | link, note, note_hi | Scheme page with the gazette notification found; registration status stated there. | haryanaforest.gov.in/van-mitra-scheme/ (opened 02-12-2026) |
 | RD-006 Pradhan Mantri Krishi Sinchayee Yojana – Watershed | link, note, note_hi | Area scheme; the department page names the project districts. | haryanarural.gov.in PMKSY watershed page (opened 02-12-2026) |
-| COOP-002 Ekmusht Niptan Yojana – one-time settlement of PAC | note, note_hi | Sheet's own change log records the window as reported to 31-03-2026; no extension found in the Budget 2026-27 papers or press. | Schemes Master v5.11 change log; Haryana Budget Speech 2026-27 (opened 02-12-2026) |
+| COOP-002 Ekmusht Niptan Yojana – one-time settlement of PAC | note, note_hi | Sheet's own change log records the window as reported to 31-03-2026; no extension found in the Budget 2026-27 papers or press. | Schemes Master v5.11 change log; Haryana Budget Speech 2026-27 |
 | WCD-009 Mukhyamantri Doodh Uphar Yojana | link | A page specific to the scheme, in place of no link or the department home page. | wcdhry.gov.in/schemes-for-children/poshan-abhiyan/ – department page describing the fortified milk scheme (opened 02-12-2026) |
 | WCD-014 State After Care Home for Girls (Nari Niketan) | link | A page specific to the scheme, in place of no link or the department home page. | wcdhry.gov.in/dbt-schemes/ – department DBT scheme list naming the scheme (opened 02-12-2026) |
 | WCD-015 Widows and Destitute Women Homes (Mahila Ashram) | link | A page specific to the scheme, in place of no link or the department home page. | wcdhry.gov.in/mahila-ashram-karnal/ – department notice of 07-07-2026 with the admission advertisement and guidelines (opened 02-12-2026) |
