@@ -2,12 +2,12 @@
    Page, code and the scheme list: network first (always the latest when online), saved copy when offline.
    Fonts and icons: saved copy first. */
 'use strict';
-var VERSION = 'meri-yojana-v5';
-var CORE = ['./', 'index.html', 'style.css', 'engine.js', 'app.js', 'data.json', 'manifest.webmanifest',
+var VERSION = 'meri-yojana-v6';
+var CORE = ['./', 'index.html', 'style.css', 'engine.js', 'app.js', 'data.json', 'text-en.json', 'text-hi.json', 'manifest.webmanifest',
   'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'emblem.png',
   'fonts/baloo2-700-devanagari.woff2', 'fonts/baloo2-700-latin.woff2',
   'fonts/mukta-400-devanagari.woff2', 'fonts/mukta-400-latin.woff2', 'fonts/mukta-700-devanagari.woff2', 'fonts/mukta-700-latin.woff2'];
-var FRESH = /\/(index\.html|style\.css|engine\.js|app\.js|data\.json)$/;
+var FRESH = /\/(index\.html|style\.css|engine\.js|app\.js|data\.json|text-en\.json|text-hi\.json)$/;
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));

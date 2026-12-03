@@ -1,0 +1,601 @@
+[
+ {
+  "id": "AGR-005",
+  "benefit_short": "Insurance for crop loss (due to natural risks from pre-sowing to post-harvest), income stabilization, support for replanting, add-on covers (wild animal attack,…",
+  "benefit": "Insurance for crop loss (due to natural risks from pre-sowing to post-harvest), income stabilization, support for replanting, add-on covers (wild animal attack, post-harvest loss, etc.) ; 1.50% for rabi; 2 for kharif and 5 for others. Intimation time within 72 hours; claim will be calculated by CCE. Threshold Yield = Average Yield (best 5 of last 7 years) × Indemnity Level(shows how much avg. yield is protected)",
+  "elig_text": "All farmers including sharecroppers, tenant farmers, in notified areas/crops; both loanee and non loanee farmers eligible;",
+  "docs": [
+   "Aadhaar, land records, loan docs, tenancy docs, crop sown certificate, bank a/c detail"
+  ],
+  "how": "Scheme work on the \"opt-out\"\nmode; Loanee: automatic via bank unless opted out; Non-loanee: via CSC/BC/NCIP portal.",
+  "exclusions": ""
+ },
+ {
+  "id": "AGR-008",
+  "benefit_short": "₹8,000 per acre incentive (raised from ₹7,000 w.e.f. Kharif 2025) for diversification from paddy to alternative crops (maize, cotton, Kharif",
+  "benefit": "₹8,000 per acre incentive (raised from ₹7,000 w.e.f. Kharif 2025) for diversification from paddy to alternative crops (maize, cotton, Kharif\nOilseed, Kharif Pulses, Kharif onion, Fodder crops, Horticulture crops) Incentive in 2 installment (2k on registration and 5k on maturity)",
+  "elig_text": "1. Registered farmers in notified water-stressed blocks opting for crops other than paddy. 2. All\npaddy grown districts of the State have been included under this scheme; registered on MFMB; sows notified alternative crops on land previously under paddy",
+  "docs": [
+   "Aadhaar",
+   "PPP ID",
+   "bank account",
+   "land records (Jamabandi/Khasra)",
+   "MFMB registration details. Verified by team of ADO, Patwari",
+   "Numberdar and farmer concerned"
+  ],
+  "how": "Apply on MFMB portal under MPMV; submit crop choice; Aadhaar/eKYC and bank details must be seeded; verification by department",
+  "exclusions": ""
+ },
+ {
+  "id": "AGR-020",
+  "benefit_short": "Assistance for improved varieties/seed, trench planting, intercropping and mechanisation as notified (confirm).",
+  "benefit": "Assistance for improved varieties/seed, trench planting, intercropping and mechanisation as notified (confirm).",
+  "elig_text": "Target: Sugarcane growers.",
+  "docs": [
+   "MFMB registration, cane-grower code, PPP"
+  ],
+  "how": "Through DDA / cooperative sugar mill cane staff.",
+  "exclusions": ""
+ },
+ {
+  "id": "AH-007",
+  "benefit_short": "Murrah buffalo: ₹15,000–₹30,000 cash incentive. Indigenous cows: ₹5,000–₹20,000. Animal ear-tagged and insured; owner must not sell the animal or progeny for 1 year.",
+  "benefit": "Murrah buffalo: ₹15,000–₹30,000 cash incentive. Indigenous cows: ₹5,000–₹20,000. Animal ear-tagged and insured; owner must not sell the animal or progeny for 1 year.",
+  "elig_text": "Target: Owners of high-yielding Murrah buffaloes and Hariana / Sahiwal / Belahi cows.\nEligibility: Animal meets peak-yield benchmark in departmental milk recording – Murrah 18 kg/day; Hariana 8 kg; Sahiwal 10 kg; Belahi 5 kg.",
+  "docs": [
+   "Animal ear-tag, milk-recording report, PPP, bank account"
+  ],
+  "how": "Request milk recording at the veterinary hospital → recording by department team → incentive sanctioned.",
+  "exclusions": ""
+ },
+ {
+  "id": "BOCW-001",
+  "benefit_short": "Rs 1100 once in a lifetime",
+  "benefit": "Rs 1100 once in a lifetime",
+  "elig_text": "Target: Registered Construction Worker\nEligibility: 1. The worker should be registered for the first time in H.B.O.C.W.W. Board.\n2. This facility will be payable from the date of registration.\n3. This facility will be payable only once in lifetime.",
+  "docs": [
+   "Not Required any documents",
+   "just an undertaking is required"
+  ],
+  "how": "Only by on line mode web site (https://hrylabour.gov.in)",
+  "exclusions": "This facility will be payable only once in lifetime"
+ },
+ {
+  "id": "BOCW-009",
+  "benefit_short": "वर्ष में एक बार श्रमिक सहित परिवार के 5 सदस्यों को अपने पैतृक घर जाने पर वास्तविक रेल (द्वितीय श्रेणी)/बस (साधारण) किराए की भरपाई/प्रतिपूर्ति बोर्ड द्वारा की जाती है।",
+  "benefit": "वर्ष में एक बार श्रमिक सहित परिवार के 5 सदस्यों को अपने पैतृक घर जाने पर वास्तविक रेल (द्वितीय श्रेणी)/बस (साधारण) किराए की भरपाई/प्रतिपूर्ति बोर्ड द्वारा की जाती है।",
+  "elig_text": "Target: Registered Construction Worker\nEligibility: 1. The registered worker must have minimum two year’s regular membership.\n2. Enclosure of original travelling ticket is mandatory.",
+  "docs": [
+   "bill or ticket"
+  ],
+  "how": "Only by on line mode web site (https://hrylabour.gov.in)",
+  "exclusions": ""
+ },
+ {
+  "id": "BOCW-020",
+  "benefit_short": "5 lakh one time and Rs. 15K for funeral rites fo accident related deaths and for normal death- 2.15 lakh to nominee.",
+  "benefit": "5 lakh one time and Rs. 15K for funeral rites fo accident related deaths and for normal death- 2.15 lakh to nominee.",
+  "elig_text": "Target: Registered Construction Worker\nEligibility: 1. The deceased must be a registered beneficiary of the Board.\n2. Copy of FIR in regard to the accident.\n3. Post –mortem Report.\n4. Death Certificate.\n5. Inquiry report from concerned area officer\n6. Proof of nominee/legal heir\n-----------------------------------------------",
+  "docs": [
+   "1.Copy of FIR in regard to the accident. 2. Post –mortem Report.3. Death Certificate. 4. Inquiry report from concerned area officer. 5. Proof of nominee/legal heir"
+  ],
+  "how": "Only by on line mode web site (https://hrylabour.gov.in)",
+  "exclusions": ""
+ },
+ {
+  "id": "BOCW-022",
+  "benefit_short": "rs 20 k for medical, engineering, management, mca, law, Fashion designing coaching and Rs. 1 lakh for UPSC/HPSC mains coaching.",
+  "benefit": "rs 20 k for medical, engineering, management, mca, law, Fashion designing coaching and Rs. 1 lakh for UPSC/HPSC mains coaching.",
+  "elig_text": "Target: Registered Construction Worker\nEligibility: 1. on year membership; coaching continuation certificate; financial assistance for three children only; once in a lifetime",
+  "docs": [
+   "Standard Haryana set (confirm with dept): Parivar Pehchan Patra (Family ID) / Aadhaar",
+   "bank passbook (Aadhaar-seeded)",
+   "caste / income / disability certificate as applicable",
+   "residence proof",
+   "photograph"
+  ],
+  "how": "",
+  "exclusions": ""
+ },
+ {
+  "id": "BOCW-023",
+  "benefit_short": "Interest-free loan up to ₹2,00,000 for purchase/construction of a house (repay within 8 years), once in lifetime. PMAY beneficiaries: interest compensation up to…",
+  "benefit": "Interest-free loan up to ₹2,00,000 for purchase/construction of a house (repay within 8 years), once in lifetime. PMAY beneficiaries: interest compensation up to ₹1,00,000 through banks instead.",
+  "elig_text": "Target: Registered Construction Worker\nEligibility: 1. The registered worker must have minimum five year’s regular membership and he should be of max. 52 years so that he can repay loan in next 8 years.\n2. This facility is available once in lifetime.",
+  "docs": [
+   "1.Location Certificate 2.Land tax receipt 3. Plan and estimate(approved) 4. Attested copies of identity card and passbook and others"
+  ],
+  "how": "Only by on line mode web site (https://hrylabour.gov.in)",
+  "exclusions": ""
+ },
+ {
+  "id": "DC-005",
+  "benefit_short": "Age-wise one-time assistance: up to 12 yrs ₹1 lakh; 12–18 ₹2 lakh; 18–25 ₹3 lakh; 25–40 ₹5 lakh; above 40 ₹2 lakh. Partial-disability compensation as per approved %…",
+  "benefit": "Age-wise one-time assistance: up to 12 yrs ₹1 lakh; 12–18 ₹2 lakh; 18–25 ₹3 lakh; 25–40 ₹5 lakh; above 40 ₹2 lakh. Partial-disability compensation as per approved % (below 70%).",
+  "elig_text": "Target: Any Haryana resident with a PPP family ID (no income bar).\nEligibility: Accidental death or permanent disability (≥70%, certified by Medical Board) caused by stray cattle/animal (cow, bull, ox, buffalo, donkey, mule, nilgai) or dog bite; incident on/after 24-05-2023; claim within 3 months; paid to head of family (PPP-linked account) in case of death.",
+  "docs": [
+   "PPP family ID, death certificate / disability certificate (Medical Board)",
+   "FIR/DDR or medical record of the incident, bank passbook"
+  ],
+  "how": "Claim online on dapsy.finhry.gov.in or via the Jan Sahayak app; verification by Tehsil/CPO office",
+  "exclusions": "Incidents before 24-05-2023"
+ },
+ {
+  "id": "DIC-030",
+  "benefit_short": "Recognition (certificate + ID card); 5–7 day basic training with ₹500/day stipend; ₹15,000 toolkit e-voucher; collateral-free loan ₹1 lakh (18 months) and then ₹2 lakh…",
+  "benefit": "Recognition (certificate + ID card); 5–7 day basic training with ₹500/day stipend; ₹15,000 toolkit e-voucher; collateral-free loan ₹1 lakh (18 months) and then ₹2 lakh (30 months) at 5% (Govt bears the rest up to 8%); ₹1 per digital transaction incentive (max 100/month); marketing support.",
+  "elig_text": "Target: Traditional artisans in the unorganised sector.\nEligibility: Artisan/craftsperson working with hands & tools in one of 18 notified family-based trades (carpenter, boat-maker, armourer, blacksmith, hammer/tool-kit maker, locksmith, goldsmith, potter, sculptor/stone-breaker, cobbler, mason, basket/mat/broom/coir weaver, doll & toy maker, barber, garland maker, washerman, tailor, fishing-net maker); age ≥18; not availed PMEGP/PM SVANidhi/MUDRA loan in last 5 years; one member per family; not a Govt employee family.",
+  "docs": [
+   "Aadhaar",
+   "mobile",
+   "bank account",
+   "ration card/PPP",
+   "trade self-declaration (verified in 3 stages – Gram Panchayat/ULB → District → State)"
+  ],
+  "how": "Register at CSC (biometric) on pmvishwakarma.gov.in → Stage-1 verification by Sarpanch/ULB → Stage-2 District Implementation Committee (DC/DIC) → Stage-3 State → training → toolkit → loan via bank.",
+  "exclusions": "one member per family; not a Govt employee family",
+  "slabs": [
+   {
+    "id": "DIC-035",
+    "label": "Mukhyamantri Vishwakarma Samman Yojana – ₹5,000 State top-up for PM Vishwakarma artisans",
+    "benefit": "One-time ₹5,000 to buy upgraded toolkits/resources, in addition to central PM Vishwakarma benefits."
+   }
+  ]
+ },
+ {
+  "id": "DIC-036",
+  "benefit_short": "Subsidy on the cost of ZED certification and a ₹10,000 joining reward (Bronze becomes free).",
+  "benefit": "Cost of Certification:\n• Certification Level 1: BRONZE: ₹ 10,000/-\n• Certification Level 2: SILVER: ₹ 40,000/-\n• Certification Level 3: GOLD: ₹ 90,000/-\nSubsidy on cost of ZED certification:\n• Joining Reward of ₹ 10,000/- (Bronze will become free if availed)\n• 80-60-50% for Micro, Small & Medium Enterprises Additional subsidy:\n• 10% for Women/SC/ST owned MSMEs OR MSMEs in North Eastern Region (NER)/Himalayan/Left Wing Extremism(LWE)/Island territories/aspirational districts.\n• 5% for MSMEs which are also a part of the SFURTI OR Micro & Small Enterprises - Cluster Development Programme (MSE-CDP) of the Ministry\nAdditional subsidy:\n• 10% for Women/SC/ST owned MSMEs OR MSMEs in NER/Himalayan/LWE/Island territories/aspirational districts.\n• 5% for MSMEs which are also a part of the SFURTI OR Micro & Small Enterprises - Cluster Development Programme (MSE-CDP) of the Ministry.\nFinancial Assistance in Testing/Quality/Product Certification:\n• Up to 75% of the total cost of Testing/Certification, with the maximum ceiling of subsidy being ₹. 50,000/-.\nHandholding Support :\n• Up-to ₹ 2,000,00/- for consultancy for all ZED certified\nMSMEs.\nSupport in Technology Upgradation for Zero Effect Solutions:\n• Up-to ₹ 3,000,00/- lakhs for all ZED certified MSMEs.\nMSME KAWACH (Knowledge Acquisition through WASH for an Accelerated COVID-19 Handling) Certification:\n• After taking ZED Pledge, MSMEs can avail support for their preparedness to mitigate COVID 19 risks after obtaining Certification based on WASH Standard.\nGraded incentives:\n… (see source for full text)",
+  "elig_text": "• Should be a Micro, Small and Medium Enterprises (MSMEs) unit.\n• Should be registered in Udyam portal.",
+  "docs": [
+   "Udyam Registration Number of the Enterprise",
+   "Mobile Number that is associated with the Udyam Registration",
+   "Valid Email ID (Login credentials and information/document will be sent on the Unit Email ID)"
+  ],
+  "how": "[Online] Registration:\nStep 01: Visit the official website. \nStep 02: Click on Register Now button under Zed Certification window.\nStep 03: First time user click on Register Now button to register.\nStep 04: Click on Proceed.\nStep 05: Provide Udyam Registration Number and associated Mobile Number for Validation then Click on Proceed button.\nStep 06: Select Plant Location and its Associated Plant Activity then Click on Proceed.\nStep 07: Provide and Confirm Email ID, then Click on proceed.\nStep 08: Click on Proceed to take pledge.\nStep 09: ZED ID & Password and ZED Pledge Certificate will be sent on the email ID provided.\nLogin:\nStep 01: Visit the official website. \nStep 02: Click on Register Now button under Zed Certification window.\nStep 03: Click on Log In button.\nStep 04: Provide login credentials which has already been sent to the registered Email ID , and click on Log In.\nStep 05: Access to user dashboard and collect various joining rewards.",
+  "exclusions": ""
+ },
+ {
+  "id": "DWO-018",
+  "benefit_short": "Interest on an education loan up to ₹20 lakh for study abroad paid by the Government during the moratorium.",
+  "benefit": "Interest on IBA-model education loans for the moratorium period (course + 1 year, or 6 months after getting a job, whichever earlier) borne by GoI; eligible loan up to ₹20 lakh. For OBC/EBC students admitted to approved Masters, M.Phil or PhD courses abroad.",
+  "elig_text": "Target: The scheme provides interest subsidy to the students belonging to the OBCs and EBCs on the interest payable for the period of the moratorium for the Education Loans for overseas studies to pursue approved courses of studies abroad at Masters, M.Phil. and PhD level.",
+  "docs": [
+   "To be confirmed from the official page"
+  ],
+  "how": "See official page.",
+  "exclusions": ""
+ },
+ {
+  "id": "EDU-010",
+  "benefit_short": "",
+  "benefit": "",
+  "elig_text": "Target: All SC students of class 1 to 8\nEligibility: Govt. School Student belongs to SC Category",
+  "docs": [
+   "Standard Haryana set (confirm with dept): Parivar Pehchan Patra (Family ID) / Aadhaar",
+   "bank passbook (Aadhaar-seeded)",
+   "caste / income / disability certificate as applicable",
+   "residence proof",
+   "photograph"
+  ],
+  "how": "",
+  "exclusions": "",
+  "slabs": [
+   {
+    "id": "EDU-010a",
+    "label": "Class 1 to Class 5 (Boys)",
+    "benefit": "₹150 monthly"
+   },
+   {
+    "id": "EDU-010b",
+    "label": "Class 1 to Class 5 (Girls)",
+    "benefit": "₹225 monthly"
+   },
+   {
+    "id": "EDU-010c",
+    "label": "Class 6 to Class 8 (Boys)",
+    "benefit": "₹200 monthly"
+   },
+   {
+    "id": "EDU-010d",
+    "label": "Class 6 to Class 8 (Girls)",
+    "benefit": "₹300 monthly"
+   }
+  ]
+ },
+ {
+  "id": "EDU-011",
+  "benefit_short": "Monthly stipend via DBT (paid quarterly), ≥50% attendance: Girls – ₹150 (Class 1–5), ₹200 (6–8), ₹300 (9–12), ₹400 (11–12 Science); Boys – ₹75 (1–5), ₹100 (6–8), ₹150…",
+  "benefit": "Monthly stipend via DBT (paid quarterly), ≥50% attendance: Girls – ₹150 (Class 1–5), ₹200 (6–8), ₹300 (9–12), ₹400 (11–12 Science); Boys – ₹75 (1–5), ₹100 (6–8), ₹150 (9–12), ₹200 (11–12 Science). Slab rows below give the Class 1–8 figures.",
+  "elig_text": "Target: All BC-A students class 1 to 8\nEligibility: Govt. School Student belongs to BC-A",
+  "docs": [
+   "Standard Haryana set (confirm with dept): Parivar Pehchan Patra (Family ID) / Aadhaar",
+   "bank passbook (Aadhaar-seeded)",
+   "caste / income / disability certificate as applicable",
+   "residence proof",
+   "photograph"
+  ],
+  "how": "",
+  "exclusions": "Attendance below 50% stops the next instalment",
+  "slabs": [
+   {
+    "id": "EDU-011a",
+    "label": "Class 1 to Class 5 (Boys)",
+    "benefit": "₹75 monthly"
+   },
+   {
+    "id": "EDU-011b",
+    "label": "Class 1 to Class 5 (Girls)",
+    "benefit": "₹150 monthly"
+   },
+   {
+    "id": "EDU-011c",
+    "label": "Class 6 to Class 8 (Boys)",
+    "benefit": "₹100 monthly"
+   },
+   {
+    "id": "EDU-011d",
+    "label": "Class 6 to Class 8 (Girls)",
+    "benefit": "₹200 monthly"
+   }
+  ]
+ },
+ {
+  "id": "HFA-001",
+  "benefit_short": "Four verticals (2024–29): (1) BLC – up to ₹2.5 lakh per unit to EWS families (income ≤ ₹3 lakh) to build a 30–45 sqm pucca house on own land; (2) AHP – ₹2.5 lakh per…",
+  "benefit": "Four verticals (2024–29): (1) BLC – up to ₹2.5 lakh per unit to EWS families (income ≤ ₹3 lakh) to build a 30–45 sqm pucca house on own land; (2) AHP – ₹2.5 lakh per unit for EWS allotment in partnership projects; in Haryana the ₹2.5 lakh = ₹1.5 lakh Centre + minimum ₹1.0 lakh State; (3) ARH – rental housing for EWS/LIG migrants, workers, working women; (4) ISS – 4% interest subsidy on first ₹8 lakh of a home loan up to ₹25 lakh (house value ≤ ₹35 lakh), max ₹1.80 lakh, for EWS/LIG/MIG (income ≤ ₹3/6/9 lakh) on loans sanctioned from 01-09-2024. No pucca house anywhere in India; female (co-)ownership for EWS.",
+  "elig_text": "Urban EWS/LIG/MIG families; no pucca house anywhere in India; one-time benefit under any PMAY-U 2.0 vertical. Income limits: EWS ≤ ₹3,00,000; LIG ≤ ₹6,00,000; MIG ≤ ₹9,00,000 per year. Family = husband, wife, unmarried sons/daughters. Not allotted a house under any Central/State/ULB housing scheme in last 20 years. BLC requires clear land title. Aadhaar seeding mandatory; selection by District/ULB Committee. Preference to Widows, single women, PwD, Senior Citizens, Transgenders,SCs, Minorities and other weaker sections.",
+  "docs": [
+   "Online: pmaymis.gov.in (Apply for PMAY-U 2.0) or via ULB/CSC facilitation",
+   "City-wise Housing Plans entered by ULB on Unified Web-Portal"
+  ],
+  "how": "Centre→SNA; release to beneficiaries/ULBs within 15 days. BLC instalments: 40% (sanction) → 40% (Lintel Stage) → 20% (Completion) based on geo-tagging. BLC completion by beneficiary within 12 months of first instalment. affordable house- having carpet area up to 60 sqm in Metros and 90 sqm in non-metro value up to ₹45 L. AHP:-where at least 25% of the houses are\nless than 45 sqm for EWS category+ be completed within 24-36 month. Technology Innovation Grant to push faster, greener, disaster-resilient construction by offsetting the extra cost of innovative technologies/materials. CNA = MoHUA-designated agency that routes funds. PLI = borrower’s bank/HFC that sanctions the loan, files the claim, receives subsidy from CNA",
+  "exclusions": ""
+ },
+ {
+  "id": "HLTH-005",
+  "benefit_short": "Cashless secondary & tertiary hospitalisation cover of ₹5 lakh per family per year at empanelled Govt & private hospitals (~1,900+ packages); 70+ members get a…",
+  "benefit": "Cashless secondary & tertiary hospitalisation cover of ₹5 lakh per family per year at empanelled Govt & private hospitals (~1,900+ packages); 70+ members get a separate/top-up ₹5 lakh cover. No enrolment cost for income ≤ ₹1.8 lakh.",
+  "elig_text": "Target: Antyodaya families; middle-income families (contributory); all senior citizens 70+.\nEligibility: (a) PM-JAY: SECC-2011 deprived families; (b) CHIRAYU: all PPP-verified families with annual income ≤ ₹1,80,000 (free); (c) CHIRAYU-Extension: families with income ₹1.80–3 lakh on annual contribution of ₹1,500, and ₹3–6 lakh on annual contribution (₹4,000–5,000 – confirm current slab with Civil Surgeon); (d) Ayushman Vay Vandana: every citizen aged 70+ irrespective of income (Central, from Oct-2024).",
+  "docs": [
+   "PPP (Family ID) mandatory",
+   "Aadhaar",
+   "mobile",
+   "for contributory slabs – online payment receipt",
+   "for Vay Vandana – Aadhaar only (age from Aadhaar)"
+  ],
+  "how": "Card generation on chirayuayushmanharyana.in / beneficiary.nha.gov.in or Ayushman App (self e-KYC); Antyodaya SARAL Kendras and CSCs assist; hospital Ayushman Mitra desk for admission.",
+  "exclusions": "Families above ₹1.80 lakh join on contribution (₹1,500 / ₹4,000 / ₹5,000 slabs)"
+ },
+ {
+  "id": "HLTH-011",
+  "benefit_short": "Acceptor compensation (public facility): Vasectomy ₹1,100; Tubectomy ₹600 (BPL/SC/ST), ₹250 (APL). No acceptor compensation in accredited private facilities (service is…",
+  "benefit": "Acceptor compensation (public facility): Vasectomy ₹1,100; Tubectomy ₹600 (BPL/SC/ST), ₹250 (APL). No acceptor compensation in accredited private facilities (service is free).",
+  "elig_text": "Target: Persons undergoing sterilisation at public health facilities.\nEligibility: Vasectomy – all; tubectomy – BPL and SC/ST at higher rate, APL at lower rate (Haryana is a non-high-focus State).",
+  "docs": [
+   "Identity, BPL/SC proof where applicable, bank account"
+  ],
+  "how": "Undergo procedure at Govt facility; compensation paid by DBT.",
+  "exclusions": ""
+ },
+ {
+  "id": "HLWB-004",
+  "benefit_short": "Under the scheme, financial assistance in the form of prize money rs. 2000 to 31000 is given to the children of workers",
+  "benefit": "Under the scheme, financial assistance in the form of prize money rs. 2000 to 31000 is given to the children of workers",
+  "elig_text": "Target: Under the scheme, financial assistance in the form of prize money is given to the children of workers working in industrial and commercial institutions of Haryana State for participating in cultural competitions.\nEligibility: Conditions set for eligibility:-\n1. It is mandatory to complete the cultural competition within one year from the date of issue of the certificate.\n2. Service period is not fixed in the scheme.\n3. Monthly salary is not fixed in the scheme.",
+  "docs": [
+   "Employee Salary Slip 2 Employer Certificate 3 Education Certificate 4 Employee Certificate 5 Ration Card/ESI Card/PPP"
+  ],
+  "how": "Only By online mode https://hrylabour.gov.in/welfare/users/welfare_terms",
+  "exclusions": ""
+ },
+ {
+  "id": "HLWB-010",
+  "benefit_short": "Under the scheme, women workers working in industrial and commercial institutions of Haryana state and wives of male workers are given financial assistance of Rs.…",
+  "benefit": "Under the scheme, women workers working in industrial and commercial institutions of Haryana state and wives of male workers are given financial assistance of Rs. 15,000/- on the birth of a girl child and Rs. 12,000/- on the birth of a boy child.",
+  "elig_text": "Target: Under the scheme, women workers working in industrial and commercial institutions of Haryana state and wives of male workers are given financial assistance of Rs. 15,000/- on the birth of a girl child and Rs. 12,000/- on the birth of a boy child.\nEligibility: Conditions set for eligibility:-\n1. The application form must be submitted within 1 year from the date of birth of the child.\n2. The first two children of the worker (boy or girl) or only three girls of the worker (in case there is no boy) will be provided.\n3. The service period in the scheme is 1 year.\n4. The monthly salary in the scheme is fixed at Rs 27,000/-.",
+  "docs": [
+   "1 Employee Salary Slip 2 Employer Certificate 3 Birth Certificate 4 Medical Certificate 5 Ration Card/ESI Card/PPP 6 Employee Certificate"
+  ],
+  "how": "Only By online mode https://hrylabour.gov.in/welfare/users/welfare_terms",
+  "exclusions": ""
+ },
+ {
+  "id": "HLWB-014",
+  "benefit_short": "Under the scheme, workers working in industrial and commercial institutions of Haryana state and their dependents are given financial assistance of Rs. 10,000 to buy…",
+  "benefit": "Under the scheme, workers working in industrial and commercial institutions of Haryana state and their dependents are given financial assistance of Rs. 10,000 to buy hearing aids in case they lose their hearing ability due to any accident or other reason.",
+  "elig_text": "Target: Under the scheme, workers working in industrial and commercial institutions of Haryana state and their dependents are given financial assistance of Rs. 10,000 to buy hearing aids in case they lose their hearing ability due to any accident or other reason.\nEligibility: Eligibility Criteria:-\n1. The benefit of the scheme will be available only once in 5 years for purchasing a hearing aid amounting to Rs 10,000.\n2. The minimum service period should be 1 year.\n3. The maximum monthly salary should be ₹27,000/-.\n4. The application form must be submitted within 3 months from the date of the doctor's prescription.",
+  "docs": [
+   "1 Affidavit 2 Employee Salary Slip 3 Employer Certificate 4 Ration Card/ESI Card/PPP 5 Medical Certificate 6 Doctor's Slip 7 Employee Certificate"
+  ],
+  "how": "Only By online mode https://hrylabour.gov.in/welfare/users/welfare_terms",
+  "exclusions": "The benefit of the scheme will be available only once in 5 years for purchasing a hearing aid amounting to Rs 10,000"
+ },
+ {
+  "id": "HSFDC-009",
+  "benefit_short": "Loan up to ₹1 lakh at 7%, with subsidy up to ₹50,000.",
+  "benefit": "• Loan up to ₹1,00,000 at 7% p.a. (penal interest 4% on default).\n• Subsidy up to 50% of project cost, maximum ₹50,000.\n• HSFDC share up to 10%.\n• Moratorium 90 days; repayment in 36 months.\n• Released in two equal instalments.",
+  "elig_text": "Target: Safai karamcharis (sanitation workers) and their dependants.\nEligibility: • Resident of Haryana. • Age 18–55. • Sanitation-worker certificate from the competent authority. • No income limit (eligibility is occupation-based).",
+  "docs": [
+   "Aadhaar",
+   "caste certificate",
+   "Family ID (PPP)",
+   "PAN",
+   "sanitation-worker (safai karamchari) certificate from the competent authority",
+   "bank passbook or cancelled cheque",
+   "Loans above ₹1 lakh: project report and guarantee (mortgage of immovable property or Government-employee surety)"
+  ],
+  "how": "Apply online on hscfdc.org.in or Antyodaya-SARAL → verification by District Manager → scrutiny at HSFDC head office → sanction by NSKFDC → loan released in two equal instalments (subsidy with the second).",
+  "exclusions": ""
+ },
+ {
+  "id": "HSFDC-015",
+  "benefit_short": "Up to ₹1,50,000 /-.",
+  "benefit": "Project Cost Ceiling:\n• Up to ₹1,50,000 /-.\nSubsidy:\n• Subsidy @ 50% of the total project cost (Maximum amount of subsidy is ₹10,000/-)  \nBank Loan:\n• Besides subsidy, the composite loan i.e. subsidy, and the balance amount of the bank loan is provided by the banks to the seller of the assets on behalf of the beneficiaries.\nInterest criteria for the loan amount recoverable by HSFDC:\nUpto Amount (₹) | Interest % P.A. | Penal Interest % P.A.\n₹1,50,000 /- |            4 |             4\nInterest Starts on | Penalty Start After  | Principal Recovery Starts After | Installment Starts After | Installment Period\nSame Day |      180 Days |      360 Days |       180 Days\n            180 Days",
+  "elig_text": "• The applicant should be a resident of Haryana.\n• The applicant should belong to the Scheduled Caste Category.\n• The applicant should belong to the Below Poverty Line (BPL) family.\n• The applicant's annual family income should not exceed ₹1,80,000/- in both rural and urban areas.\n• The applicant's annual family income should not exceed the BPL limit.\n• The applicant's name should be included in the BPL Survey List.\nNote: The eligibility of the applicant is verified by the field staff before sponsoring the same to the bank for sanction.",
+  "docs": [
+   "Aadhaar Card",
+   "Passport-size photograph",
+   "Ration Card",
+   "Voter Card or any valid identity proof",
+   "Scheduled Caste Certificate",
+   "BPL Card/document proof",
+   "Proof of income",
+   "Any other documents as required"
+  ],
+  "how": "[Online] Registration Process on Haryana Scheduled Castes Finance and Development Corporation:\nStep 1: Visit the official website of Haryana Scheduled Castes Finance and Development Corporation and select the scheme under ‘Bank Tie-up Scheme’.\nStep 2: Click on \"Apply for Loan\" to begin the registration process.\nStep 3: Fill in your details, including your name, Aadhaar number, email, mobile number, and captcha code, then click \"Register\".\nStep 4: Enter the OTP sent to your mobile and click \"Submit\".\nStep 5: The application form will open.\nStep 6: Enter your details and upload the required documents.\nStep 7: Click \"Submit\" to complete your application, and you will receive your user ID and password.\nLogin to apply for the scheme:\nStep 1: Visit the official website of the Haryana Scheduled Castes Finance and Development Corporation and on the home page, click on ‘Login’ option.\nStep 2: Enter your user ID/Username, password, and captcha code.\nStep 3: Click \"Login\".\nStep 4: Once logged in, the dashboard will open in front of you Click on \"Edit Profile\".\nStep 5: Fill in surety details, upload required documents, and update other details.\nStep 6: Click \"Final Submit\".\n… (see source for full text)\n… (see source for full text)",
+  "exclusions": ""
+ },
+ {
+  "id": "IPR-003",
+  "benefit_short": "₹5,000 a month for two years for advanced training in music, dance, theatre or art.",
+  "benefit": "• Under the scheme, total number of scholarships is 400.\n• Each scholar will be paid ₹5000/- per month for a period of two years to cover his/ her living expenses on travel, books, art material, or other equipment and tuition or training charges, if any.\n• The scholarships are provided in the field of Indian Classical Music, Classical Dances, Light Classical Music, Theatre, Visual Arts, and Folk/ Traditional and Indigenous Arts.",
+  "elig_text": "• Candidates should be Indian Nationals.\n• Candidates should have adequate general education to pursue their training effectively.\n• Candidates must give evidence of their desire to make the pursuit of their training effectively.\n• As the scholarships are meant for advanced training and not for beginners, candidates must have already acquired a degree of proficiency in the chosen field.\n• The candidate should have undergone a minimum of 5 years of training with their Guru/Institutes. The Certificate duly signed by the present Guru / Institute and former Guru/ Institute (if any) should be submitted along with the application.\n• Candidates should have adequate knowledge of the connected arts/ disciplines.\n• The candidate's age should not be less than 18 years and not more than 25 years as of 1st April of the year in which the application is being made. Age relaxation is not permissible.",
+  "docs": [
+   "Identity Proof",
+   "One self-attested copy of Education Qualifications (Degrees, Diplomas, etc.), experiences, etc",
+   "One self-attested copy of the Matriculation or equivalent certificate or other admissible evidence of age",
+   "One Passport size recent photograph",
+   "Bank account details",
+   "Caste certificate (If applicable)",
+   "Residence proof (If applicable)",
+   "In the case of candidates applying for scholarships in the field of Painting, Sculpture, and Applied Arts, they are required to come with self-attested copies of photographs of the Original works",
+   "The minimum qualification for Visual Arts is BFA or equivalent",
+   "As the scholarships are awarded for advanced training, the candidates should have undergone a minimum of 5 years of training with their Gurus/Institutes",
+   "The certificates to this effect duly signed by the present Guru/ Institute and former Guru/ Institute (if any) should be submitted along with the application"
+  ],
+  "how": "[Online] Application Process:\nStep 01: An advertisement inviting applications will be issued by the Centre for Cultural Resources and Training (CCRT), New Delhi.\nStep 02: Applicants are required to submit online applications on the CSMS Portal which is made available on the website of the Ministry of Culture & CCRT.\nStep 03: The applicant needs to visit the official website and click on “MOC Schemes Application”.\nStep 04: Click on Registration and fill up the registration form.\nStep 05: Get Username and Password for Login\nStep 06: Go to the current scheme status and click on the appropriate scheme.\nStep 07: Fill up the form and submit it.\nPost-Application Process:\nStep 01: The shortlisted applicants after the process of scrutiny which is done through the software made available by NIC on the CSMS portal, are called for an Interview/Test before the Expert Committee constituted by the Ministry of Culture.\n… (see source for full text)",
+  "exclusions": ""
+ },
+ {
+  "id": "ITI-002",
+  "benefit_short": "Reimbursement of the actual passport application fee as per MEA schedule for a fresh passport (normal) upon submission through the ITI; amount released to the ITI via…",
+  "benefit": "Reimbursement of the actual passport application fee as per MEA schedule for a fresh passport (normal) upon submission through the ITI; amount released to the ITI via SDIT sanction orders and disbursed to trainees.",
+  "elig_text": "Target: All eligible trainees of Govt. ITIs; special sanctions issued for SC/ST trainees from time to time\nEligibility: Must be a bona fide trainee of a Govt. ITI of Haryana; Haryana domicile; application for fresh passport (normal) submitted; fee paid and receipt available; category-wise sanction subject to departmental orders/sanctions for the session.",
+  "docs": [
+   "Passport application receipt",
+   "Acknowledgement/ARN",
+   "Aadhaar-linked bank passbook",
+   "Bonafide certificate from ITI",
+   "Family ID (PPP)",
+   "Category certificate if applicable",
+   "Copy of appointment/biometrics slip (if asked)"
+  ],
+  "how": "Through concerned Govt. ITI (accounts branch) against SDIT sanction order; institute submits utilization to Directorate.",
+  "exclusions": ""
+ },
+ {
+  "id": "ITI-005",
+  "benefit_short": "Free short-term training (STT), Recognition of Prior Learning (RPL) and special projects in NSQF-aligned job roles; assessment & certification; placement assistance;…",
+  "benefit": "Free short-term training (STT), Recognition of Prior Learning (RPL) and special projects in NSQF-aligned job roles; assessment & certification; placement assistance; one-time uniform/travel support in some courses.",
+  "elig_text": "Target: Unemployed youth and school/college dropouts seeking skill certification.\nEligibility: Indian national aged 15–59 (short-term training usually 15–45; RPL up to 59); Aadhaar-linked bank account; for RPL – existing workers with prior experience in the job role.",
+  "docs": [
+   "Aadhaar, education certificate, bank passbook"
+  ],
+  "how": "Register on skillindiadigital.gov.in → choose a training centre/course in Karnal",
+  "exclusions": ""
+ },
+ {
+  "id": "ITI-007",
+  "benefit_short": "₹200 per month scholarship plus ₹15 per month tuition-fee reimbursement; paid in two instalments (on admission; after attendance criteria met) via DBT.",
+  "benefit": "₹200 per month scholarship plus ₹15 per month tuition-fee reimbursement; paid in two instalments (on admission; after attendance criteria met) via DBT.",
+  "elig_text": "Target: SC trainees in Govt ITIs.\nEligibility: Haryana resident; SC; not availing any other State/Central scholarship; passed qualifying exam.",
+  "docs": [
+   "Caste & domicile certificate, photo, affidavit of no other scholarship, bank account"
+  ],
+  "how": "Apply through the ITI principal.",
+  "exclusions": ""
+ },
+ {
+  "id": "ITI-008",
+  "benefit_short": "One year of apprenticeship with a monthly stipend of ₹2,758 to ₹4,984.",
+  "benefit": "• The apprentices undergo a one-year Apprenticeship Training period.\n• Apprentices receive a monthly stipend during their training.\n• Engineering Graduate: ₹4,984 per month\n• Technicians: ₹3,542 per month\n• 10+2 Vocational pass-outs: ₹2,758 per month\n• The stipend is shared equally between the Central Government and the employer, with the employer initially paying the full stipend and later claiming 50% reimbursement from the Central Government through the respective Boards of Apprenticeship/Practical (BOATs/BOPT).",
+  "elig_text": "The applicant should be one of the following - \n• Graduate Engineers\n• Diploma Holders (Technicians)\n• 10+2 Vocational Passouts",
+  "docs": [
+   "Aadhaar card",
+   "Valid Personal Email ID",
+   "Mobile number",
+   "Passport size photograph (Format: JPEG, Size: Less than 1 MB)",
+   "Aadhaar seeded/mapped Bank account details",
+   "Qualifying Degree / Provisional Certificate (Format: PDF, Size: Less than 1 MB)",
+   "First page of Bank passbook / Bank account statement (Format: PDF, Size: Less than 1 MB)"
+  ],
+  "how": "[Online] Step 1: Registration\nVisit the Official Portal of the National Apprenticeship Training Scheme. In the top ribbon, click \"Student\". On the next page, click \"Student Register\". You will be redirected to the Registration Page.\nStep 2: Basic Profile\nIn the registration page, fill in the following mandatory fields: Basic Details (Name, Father/mother's Name, Aadhar Number), Educational Details (Course/Institute Details), Communication Information (Address, Mobile Number), Bank Details For Stipend Reception, Training Preferences (Field and Location for Apprenticeship).\nStep 3: Review and Submit\nAfter filling in all the mandatory fields, scroll to the bottom of the page, review the details, and click \"SUBMIT\".\nStep 4: Contract Management\nYou can find apprenticeship advertisements on the dashboard. The details like title, description, duration, location, skills required, and qualifications needed to apply are visible to the student. Apply for a suitable apprenticeship opportunity.\nStep 5: Track the Application Status\nApplication status can be checked in the application management section.\nStep 6: Contract Acceptance\n… (see source for full text)",
+  "exclusions": ""
+ },
+ {
+  "id": "LAB-003",
+  "benefit_short": "Up to ₹15,000 in two instalments to a person joining a first job covered by EPF.",
+  "benefit": "##### Part A: *First-Timer Benefits*\n• The scheme provides a one-time incentive of up to ₹15,000/- to assist first-time employees.\n• The first installment is up to a maximum of ₹7,500/-, calculated as half of the average Employees' Provident Fund wage for six continuous completed months.\n• The second installment is equal to the average of the twelve completed months' Employees' Provident Fund wage reduced by the first installment, restricted to a total incentive of ₹15,000/-.\n• The second installment will be kept in an appropriate saving instrument or deposit account for a specified period.\n• The incentives to the employees shall be paid through Direct Benefit Transfer using the Aadhaar Bridge Payment System to their Aadhaar-seeded bank accounts.\n• The incentive shall be disbursed within 45 days after fulfilling the eligibility condition and filing of the paid Electronic Challan-cum-Return.\n##### Part B: *Support to Employers*\n• The scheme provides incentives to the employer for two years in respect of employment generated over and above the baseline.\n• For the manufacturing sector, the incentive to the employer will continue for the third and the fourth year.\n• For additional employees with an Employees' Provident Fund wage less than or equal to ₹10,000/-, the benefit to the employer is up to ₹1,000/- per additional employment per month.\n• In respect of employees getting Employees' Provident Fund wages below ₹10,000/-, the incentive at the rate of 10 percent of the Employees' Provident Fund wage will be provided as an additional risk mitigation measure.\n… (see source for full text)",
+  "elig_text": "##### *Eligibility for Employees (First Timers)*\n• The applicant must not have been a contributing member of the Employees' Provident Fund Organisation or an Exempted Trust prior to the commencement of the scheme.\n• The applicant must join an establishment during the scheme registration period from 01.08.2025 to 31.07.2027.\n• The applicant must have their Universal Account Number authenticated by Face Authentication Technology on the UMANG Application.\n• The applicant must have gross wages up to ₹1,00,000/- per month at the time of joining the establishment.\n• The applicant must have Electronic Challan-cum-Returns along with contributions filed for six continuous months.\n• The applicant must continue with the same establishment for the entire period of six months if they are employed in a seasonal industry.\n##### *Eligibility for Employees (Re-joinees)*\n• The applicant must have a previous contributory membership of the Employees' Provident Fund.\n• The applicant must join an establishment registered with the Employees' Provident Fund Organisation or an exempted trust during the scheme registration period.\n• The applicant must have a Universal Account Number, which is Aadhaar-authenticated using biometric or face authentication technology.\n##### *Eligibility for Establishments (Employers)*\n• The applicant must be covered under the Employees' Provident Funds and Miscellaneous Provisions Act, 1952.\n• The applicant must have a unique Permanent Account Number.\n• The applicant must file the Electronic Challan-cum-Return along with contributions regularly.\n… (see source for full text)",
+  "docs": [
+   "##### *Documents Required at Application and Registration Stage*",
+   "Unique Permanent Account Number (PAN) Details",
+   "Goods and Services Tax Network (GSTN) Details",
+   "Registration Certificate of the Establishment (to Verify Manufacturing Status)",
+   "##### *Documents Required for Benefit Disbursal Stage*",
+   "Monthly Electronic Challan-Cum-Return (ECR) with the Prescribed Amount of Contributions",
+   "Permanent Account Number (PAN) Linked Bank Account Details (for Establishment Disbursement)",
+   "Aadhaar Seeded Bank Account Details (for Employee Disbursement)",
+   "Aadhaar Authenticated Universal Account Number (UAN) Details",
+   "Facial Authentication Technology (FAT) Registration on the UMANG Application (for First Timers)"
+  ],
+  "how": "[Online] ##### *Registration Process For Establishments*\nStep 1: The employer must access the official portal of the Employees' Provident Fund Organisation to initiate the deemed registration process for their existing or newly covered establishment. The establishment must ensure its standard records are fully compliant with current statutory mandates. \nStep 2: The employer must update and accurately provide their unique Permanent Account Number, Goods and Services Tax Network details, and a Permanent Account Number linked Bank Account Number within the portal to facilitate direct benefit transfers.\n##### *Registration Process For Employees* \nStep 1: The employee must download and access the official UMANG Mobile Application on their smartphone to begin the registration process and securely generate a Universal Account Number for the scheme. \nStep 2: The employee must utilize the Facial Authentication Technology facility provided within the UMANG Application to authenticate their identity and successfully link their Aadhaar to the new Universal Account Number.\n##### *Application Process For Benefits Disbursement*\n… (see source for full text)",
+  "exclusions": "• The applicant must not have pending inquiries under Section 7A, 7B, or 7C of the Employees' Provident Funds and Miscellaneous Provisions Act, 1952.\n• The applicant must not have a First Information Report filed against them by the Employees' Provident Fund Organisation for fraudulent practices.\n• The applicant must not have pending or decided inquiries relating to irregularities under the Atmanirbhar Bharat Rojgar Yojana scheme."
+ },
+ {
+  "id": "LAB-004",
+  "benefit_short": "Half of average daily wages for up to 90 days to an ESI-insured worker who loses the job.",
+  "benefit": "• The scheme provides relief to the extent of 50% of the average per day earnings of employees during their last employment.\n• The relief amount to be paid up to a maximum of 90 days of unemployment (once in a lifetime) subject to conditions that the employee should have completed two years of Insurable employment and has contributed not less than Seventy-Eight (78) days in each of the three consecutive contribution periods.\n• The IP will be eligible for Medical benefits as provided under the Act for the period he is availing this relief.\nNote 01: The Insured Person should have been in insurable employment for a minimum period of two years immediately before his/her unemployment and should have contributed for not less than 78 days in the contribution period immediately preceding the unemployment and a minimum of 78 days in one of the remaining three contribution periods in two years prior to unemployment.\nNote 02: Claim shall become due 30 days after the date of unemployment. Earlier this period was 90 days.",
+  "elig_text": "• The Insured Person (IP) should have been rendered unemployed during the period the relief is claimed.\n• The Insured Person should have been in insurable employment for a minimum period of two years.\n• The Insured Person should have contributed not less than 78 days during each of the preceding three contribution periods.\n• The contribution in respect of him/her should have been paid or payable by the employer.\n• The unemployment contingency should not have resulted from any punishment for misconduct, superannuation, or voluntary retirement.\n• The Aadhaar and Bank Account of the Insured Person should be linked with the insured person database.\nNote: All the Insured Persons covered under the ESI Act are entitled under the scheme and no separate registration is required.\nOther conditions for the administration of the scheme:\n• In case the IP is working for more than one employer and is covered under the ESI scheme he will be considered unemployed only in case he is rendered unemployed with all employers.\n• As specified in Section 65 of the ESI Act, an IP shall not be entitled to any other cash compensation and Relief under ABVKY simultaneously for the same period. However, periodical payments of Permanent Disability Benefit (PDB) under the ESI Act and Regulations shall continue.\n• As specified under Section 61 of the ESI Act, an IP who is in receipt of Relief under ABVKY shall not be entitled to receive any similar benefit admissible under the provisions of any other enactment.\nDisqualification/Termination of relief under ABVKY:\n• During lockout\n… (see source for full text)",
+  "docs": [
+   "Aadhaar card",
+   "Bank passbook/cancelled cheque leaf (Account number, IFSC code, Branch name)",
+   "Insurance detail",
+   "Address proof",
+   "Employer detail",
+   "An affidavit",
+   "Salary Slip for last two months",
+   "Attendance sheet of the applicant",
+   "Any other relevant documents, if required"
+  ],
+  "how": "[Online] Application Process:\nStep 01: To submit an online claim, the application can be made online at the website: https://esic.gov.in/\nStep 02: On the home page of the official website: Services-->Employees -->IP Portal -->Select Insured Person -->Sign Up.\nStep 03: For new users ‘Sign-Up’ is required to fill Insurance Number, Date of Birth, and Mobile Number after that get the User Name and password.\nStep 04: Now, the applicant can login through his/her credentials and select the scheme to claim the benefits.\nStep 05: Fill in all the mandatory details in the form including bank details etc.\nStep 06: Download the AB-1 Form and fill in all the details wherever required. The scanned copy of the completely filled AB-1 Form and Aadhaar Card can be uploaded on the website.\nStep 07: After uploading all the required documents, the application form can be submitted.\nStep 08: Now, the applicant will take the printouts of the claim submitted above and the letter to the employer thus generated by the system and submit the duly signed claim in an affidavit along with the required forwarding by the employer to his designated ESIC Branch Office.\n… (see source for full text)",
+  "exclusions": ""
+ },
+ {
+  "id": "NRE-006",
+  "benefit_short": "Subsidy of ₹6,000 (320 W) or ₹10,000 (640 W) on a solar charger for a home inverter.",
+  "benefit": "• For 320-watt Solar Inverter Charger System: A subsidy of ₹6,000/- is provided. - For 640-watt Solar Inverter Charger System: A subsidy of ₹10,000/- is provided.",
+  "elig_text": "• Any resident family of Haryana with Pariwar Pahichan Patra (PPP) to apply.\n• All the households who have domestic inverter and not installed solar inverter charger on his/her existing inverter.\n• Applicants who have not installed Solar Inverter Charger in past 5 years under the Department Scheme.",
+  "docs": [
+   "Pariwar Pahichan Patra (PPP)"
+  ],
+  "how": "[Online] Registration Process on Antyodaya-SARAL Portal:\nStep 1: Visit the Official Portal: Antyodaya-SARAL Portal.\nStep 2: For registration, click on “New User/Register Here” and fill in all the mandatory details i.e. Name, Email ID, Mobile Number & password. Click on ‘Submit’.\nStep 3: Verify the OTP received in the provided Email and Mobile Number. Alternatively, click on the Verification Link to activate the profile.\nLogin to Apply for the Scheme:\nStep 1: Visit the Official Portal: Antyodaya-SARAL Portal.\nStep 2: The “Sign in here” option is available on the right side of the screen. Fill in the required credentials and click on the ‘Login’ button.\nStep 3: In the opened window, click on “Scheme/Services list”, and a list of schemes will appear on the screen.\nStep 4: Now, select the scheme and click on “Apply for Service/Scheme”.\nStep 5: Fill in all the details in the online application form and click on \"Submit\".\nTrack Your Service Online:\n• Track Application/Appeal: Click here. - Track Ticket: Click here.\nTrack Your Service Through SMS:\n… (see source for full text)",
+  "exclusions": "• The applicant should not have installed a Solar Inverter Charger in the past 5 years under the Department Scheme."
+ },
+ {
+  "id": "RD-002",
+  "benefit_short": "₹12,000 per IHHL to eligible households; DBT on verification.",
+  "benefit": "• ₹12,000 per IHHL to eligible households; DBT on verification.\n• Community Sanitary Complex (CSC) capital support up to ₹3 lakh per complex; O&M through GP/community arrangement.\n• SLWM: unit costs as per guidelines (plastic waste, greywater, faecal sludge; village and cluster level).\n• Revolving Fund: up to 5% of project outlay, cap ₹1.5 crore per district for sanitation credit and supply chain.",
+  "elig_text": "Target: • Rural households without toilets (new/left-out) for IHHL.\n• Entire GPs for Solid & Liquid Waste Management (SLWM) and ODF-Plus interventions (Community Sanitary Complexes, plastic/greywater/faecal sludge management).\nEligibility: • IHHL incentive for eligible rural households (left-out/new): BPL and specified APL categories (SC/ST, Persons with Disabilities, landless with homestead, small/marginal farmers, women-headed households, etc.).\n• Priority order within eligible APL categories and vulnerable sub-groups as per guidelines.",
+  "docs": [
+   "Identification at GP level and entry in SBM(G) MIS",
+   "Aadhaar seeding of beneficiaries",
+   "approvals at Block and District",
+   "GP resolution/plan for CSC/SLWM assets with O&M arrangements"
+  ],
+  "how": "• Household identified/verified by GP → details entered in SBM(G) MIS with Aadhaar → sanction → DBT of ₹12,000 released in stages on verification of construction.\n• For CSC/SLWM: GP proposes as per VAP/GPDP → approval by Block/District/State; implement through GP/User Agency with defined O&M.",
+  "exclusions": ""
+ },
+ {
+  "id": "RD-020",
+  "benefit_short": "Free 100 sq. yd residential plot (50 sq. yd in Mahagram villages) with basic amenities; where Panchayat land not available, financial assistance up to ₹1 lakh to…",
+  "benefit": "Free 100 sq. yd residential plot (50 sq. yd in Mahagram villages) with basic amenities; where Panchayat land not available, financial assistance up to ₹1 lakh to purchase a plot (as under MGGBY).",
+  "elig_text": "Target: Rural landless Antyodaya families.\nEligibility: Rural families in PPP with verified annual income ≤ ₹1,80,000 (BPL/Antyodaya); no house/plot in the family; applied on HFA portal in the notified window; plot allotted from Panchayat land where available.",
+  "docs": [
+   "Aadhaar",
+   "'no plot/house' affidavit",
+   "bank passbook",
+   "Gram Sabha resolution/beneficiary list"
+  ],
+  "how": "Registration on hfa.haryana.gov.in (rural) → verification by BDPO/GP → allotment by DC → possession certificate.",
+  "exclusions": ""
+ },
+ {
+  "id": "SAI-002",
+  "benefit_short": "₹3,000 per month to each category, with annual increase of ₹400 every November w.e.f. 01-11-2017 (current rate to be confirmed with ZSB). Additional Pension amount for…",
+  "benefit": "₹3,000 per month to each category, with annual increase of ₹400 every November w.e.f. 01-11-2017 (current rate to be confirmed with ZSB). Additional Pension amount for 100% disabled ESM with children – confirm with ZSB.",
+  "elig_text": "Target: Ex-servicemen who are (a) 100% permanently blind, (b) discharged on medical grounds with disability not attributable to service, or (c) paraplegic, tetraplegic or hemiplegic.\nEligibility: • Bona fide resident of Haryana. • Not receiving any pension/financial assistance from Haryana Govt or any Govt of India department/body (blind category). • Separate Additional Pension for ESM released due to 100% service-attributable disability who have children.",
+  "docs": [
+   "Discharge book, medical board / disability certificate, domicile, bank passbook, PPP",
+   "annual survival proof"
+  ],
+  "how": "Apply at Zila Sainik Board → sanction by Rajya Sainik Board (w.e.f. first day of the month following sanction).",
+  "exclusions": "Other govt pension/assistance (blind category)"
+ },
+ {
+  "id": "SAI-009",
+  "benefit_short": "₹3,000 a month, rising ₹400 every year, to widows of soldiers killed in the 1962, 1965 or 1971 wars.",
+  "benefit": "• Under the scheme, financial assistance of ₹3,000/- per month is given to the widow of an ex-serviceman whose husband died in action during the declared wars of 1962, 1965, and 1971, with an annual increase of ₹400/- w.e.f. 01.11.2017 every year in November.\nNote: This financial assistance is provided in addition to the family pension already getting from the Government of India.",
+  "elig_text": "• The applicant must be a bona fide resident of Haryana.\n• The applicant must be the widow of Defence Force personnel (Army, Navy, or Air Force) who was killed in action during the declared wars of 1962, 1965, or 1971.",
+  "docs": [
+   "Copy of Ex-serviceman Identity Card",
+   "Parivar Pehchan Patra",
+   "Aadhaar Card",
+   "Original Discharge Book (Complete)",
+   "Haryana Resident Certificate",
+   "Certificate of Liberalized Family Pension",
+   "Revenue Report verified from Tehsildar",
+   "Copy of Bank Passbook linked with Aadhaar Number",
+   "Non-Employment Certificate",
+   "Casualty Certificate from the concerned record office",
+   "Applicant’s Photo ID card (Ration Card/Driving License/ Voter ID Card/PAN Card etc.)",
+   "NOC from the concerned District Social Welfare Department regarding not receiving any Financial Assistance/Pension",
+   "Death Certificate of Ex-serviceman",
+   "Non-remarriage Certificate of the widow",
+   "Delay Report",
+   "Affidavit for verifying the particulars given by the widow of Ex-serviceman",
+   "Any other documents as required"
+  ],
+  "how": "[Online] Registration Process on Antyodaya-SARAL Portal:\nStep 1: The eligible applicant may apply online through the Official Portal- Antyodaya-SARAL Portal. \nStep 2: If the applicant is not registered on the portal, he/she gets registered there. \nStep 3: For registration, click “New User” under ‘Sign In Here’ and fill in all the mandatory details i.e. Name, Email ID, Mobile Number, Password & State. Click on ‘Submit’.\nStep 4: Verify your mobile number and email ID through the received OTP and complete the registration process.\nLogin to apply for the scheme:\nStep 1: To avail the benefits of the scheme, visit the Official Antyodaya-SARAL Portal and log in through the email ID used while registering.\nStep 2: Enter Password & Captcha and click on ‘Login’.\nStep 3: After successful login, click on ‘Apply for Services’ and then ‘View all Available Services’.\nStep 4: Now, you can search for the scheme and download the pre-defined documents form/template and you will need to upload the filled-in/signed form/template in the 'Attach Enclosures' screen.\n… (see source for full text)",
+  "exclusions": ""
+ },
+ {
+  "id": "SEWA-012",
+  "benefit_short": "₹3,200/month (equal to Old Age Samman Allowance; w.e.f. 01-11-2025) via DBT.",
+  "benefit": "₹3,200/month (equal to Old Age Samman Allowance; w.e.f. 01-11-2025) via DBT.",
+  "elig_text": "Target: Stage III & IV cancer patients.\nEligibility: Haryana domicile (PPP); Stage III/IV cancer; family income < ₹3,00,000 p.a.",
+  "docs": [
+   "PPP Family ID",
+   "Aadhaar",
+   "PPP income",
+   "Residential proof (issued prior to 15 years) Govt facility diagnosis",
+   "bank details"
+  ],
+  "how": "Apply through Antyodaya/SARAL portal or SJE office; verification; DBT.",
+  "exclusions": ""
+ },
+ {
+  "id": "SEWA-035",
+  "benefit_short": "Certificate for a GST concession on buying a car, for persons with 40% or more orthopaedic disability.",
+  "benefit": "• A concession of 10% on GST can be availed through this certificate and zero cess would be applicable. A person availing of this certificate will have to pay 18% GST & no cess instead of 28% GST & applicable cess on the purchase of a car. \n• The certificate is issued within a month of receipt of the application complete in all respects.\n• The certificate is valid for a period of 6 months from the date of issuance.",
+  "elig_text": "• Any Orthopedic Physically handicapped person having a permanent disability of 40% & above can apply for the benefit under the scheme, irrespective of whether the applicant drives the vehicle himself or otherwise.\n• Cars (automatic or manual) having a length less than or equal to 4m and engine capacity of not more than 1200 cc (petrol, Liquefied Petroleum Gases (LPG) or compressed natural gas (CNG) or 1500 cc (diesel) qualify for purchase under this scheme.\n• The said Certificate for availing the GST concession would be valid for a period of three months from the date of issue of the certificate and the vehicle would have to be purchased by the applicant within this three-month period to avail the concession.",
+  "docs": [
+   "Aadhar Card",
+   "PAN Card",
+   "Unique Disability ID card (UDID) (issued by the Ministry of Social Justice and Empowerment, Govt. of India) or Disability certificate (issued by Central Govt./State Govt./District Govt. bearing the proper signature and seal of the issuing authority wherein their name and registration no. should be mentioned)",
+   "Income Tax Return filed for the last three years",
+   "Self-Declaration stating that he has not availed this concession in the last five years and he will not dispose of the vehicle after availing the GST concession for a period of 5 years from the date of purchase in the prescribed format placed in Annexure C",
+   "Details of the Vehicle Model they intend to purchase along with the name of the dealer from whom the vehicle will be purchased and the name of RTO, where the vehicle will be registered",
+   "… (see source for full text)"
+  ],
+  "how": "[Offline] • Interested and eligible applicants may send their applications in the prescribed format.pdf) along with all required documents to the following address: The Under Secretary (AEI Section), Department of Heavy Industry, Udyog Bhavan, Room No 428, New Delhi 110011, Tel: 011-230614901. The applicant would inform DHI about the purchase of the vehicle and the Registration number of the vehicle to the Department of Heavy Industry within a period of 30 days from the date of registration of the vehicle.\n[Online] Step 1: Home Page\nVisit the official website at https://dhigecs.heavyindustry.gov.in/ using any web browser or device.\nStep 2: Login and Registration\nIf you are not registered, click the \"REGISTER\" button on the home page. Follow the registration process, which includes providing your full name, valid email ID, mobile number, and Aadhar number. An OTP will be sent to your registered mobile number for verification. You will also need to specify if you have a UDID number. If you do, provide the UDID number and validate it.\nStep 3: Create Password\nCreate a password that meets the specified criteria (at least one lowercase letter, one uppercase letter, one number, one special character, and a minimum length of 8 characters). Confirm your password and enter the captcha code. Agree to the terms and conditions, and click \"REGISTER.\"\nStep 4: Activate Your Account\n… (see source for full text)",
+  "exclusions": ""
+ },
+ {
+  "id": "SPT-003",
+  "benefit_short": "Cash awards credited to beneficiary bank account post verification by NSF/SSA. Award slabs up to ₹6 cr (Olympic/Paralympic Gold), ₹4cr (Silver), ₹2.5cr (Bronze).…",
+  "benefit": "Cash awards credited to beneficiary bank account post verification by NSF/SSA. Award slabs up to ₹6 cr (Olympic/Paralympic Gold), ₹4cr (Silver), ₹2.5cr (Bronze). Asian/Para-Asian Games: ₹3 cr / ₹1.5 cr / ₹75 lakh. Commonwealth Games: ₹1.5 cr / ₹75 lakh / ₹50 lakh; CWG participants ₹7.5 lakh.",
+  "elig_text": "Target: Senior State, National & International Sports tournament medalist\nEligibility: Domicile of Haryana; must not have represented another State/UT at National level (relaxed for Olympics/Asian/Youth Olympics/Worlds etc. if playing for Central org. due to job/training). Events restricted to Olympic/Asian/Commonwealth disciplines + Chess; Para/Deaflympics/IBSA/Special Olympics as notified.",
+  "docs": [
+   "PPP Family ID (required on portal)",
+   "Bank account details",
+   "Sports achievement certificates/results",
+   "Verification by NSF/State Sports Association (President/Secretary)"
+  ],
+  "how": "Online – CAMS (Cash Awards Management System) https://haryanakhelcashaward.in/ (Apply For Cash Award). Applications invited for achievements on/after 01-04-2024.",
+  "exclusions": ""
+ },
+ {
+  "id": "TPT-001",
+  "benefit_short": "Free/concessional travel in eligible services.",
+  "benefit": "Free/concessional travel in eligible services.",
+  "elig_text": "Target: Cancer patients (with attendant).\nEligibility: Resident cancer patients travelling for treatment on Haryana Roadways buses as per circular.",
+  "docs": [
+   "Medical certificate or Cancer ID/authorization from Govt hospital/Civil Surgeon",
+   "photos for pass"
+  ],
+  "how": "Get a Cancer ID Card; Approach Roadways for countersign for pass as per circular.",
+  "exclusions": ""
+ }
+]

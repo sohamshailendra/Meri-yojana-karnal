@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update public/data.json straight from the district workbook (Karnal_Schemes_Master_vX_Y.xlsx).
+"""Update data/master.json (and, through build-site-data.py, the files in public/) straight from the district workbook (Karnal_Schemes_Master_vX_Y.xlsx).
 
     python3 scripts/import-master.py path/to/Karnal_Schemes_Master_v5_11_Dec2026.xlsx
 
@@ -24,7 +24,7 @@ What it does
 import json, os, re, sys, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, '..', 'public', 'data.json')
+OUT = os.path.join(HERE, '..', 'data', 'master.json')
 EXTRAS = os.path.join(HERE, 'master-extras.json')
 
 RAW = {  # data.json key -> sheet column
@@ -384,7 +384,9 @@ def main():
         f.write(json.dumps({'meta': meta, 'schemes': schemes}, ensure_ascii=False) + '\n')
 
     removed = [i for i in old_by_id if i not in by_id]
-    print('public/data.json: %d schemes, %d slab rows, from %s' % (len(schemes), slab_rows, meta['source']))
+    print('data/master.json: %d schemes, %d slab rows, from %s' % (len(schemes), slab_rows, meta['source']))
+    import subprocess
+    subprocess.check_call([sys.executable, os.path.join(HERE, 'build-site-data.py')])
     print('corrections applied: %d of %d' % (applied, len(extras.get('corrections', []))))
     if added:
         print('added: ' + ', '.join(added))

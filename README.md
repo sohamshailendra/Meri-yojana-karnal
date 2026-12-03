@@ -11,12 +11,16 @@ documents checklist. Nothing is saved or sent anywhere: all matching runs in the
 | `public/emblem.png` | Government of Haryana emblem (header, footer, preview image) |
 | `public/engine.js` | Matching and question engine (`YojanaEngine`); also loads in Node for the tests |
 | `public/app.js` | Interface: words in both languages, questions, results, history, print, WhatsApp |
-| `public/data.json` | The 398 schemes, from the `District Admin – Processable` sheet of `Karnal_Schemes_Master_v5_21_Dec2026.xlsx` (see **Updating the data**) |
+| `data/master.json` | The full record of the 398 schemes, from the `District Admin – Processable` sheet of `Karnal_Schemes_Master_v5_21_Dec2026.xlsx` (see **Updating the data**). Not served |
+| `public/data.json` | What the questions, matching and cards need, plus Hindi for offices, modes, departments and conditions (built from `data/master.json`) |
+| `public/text-en.json`, `public/text-hi.json` | The long text behind "How to apply, documents, full rules", one file per language, downloaded only when a card is opened |
+| `i18n/src/`, `i18n/hi/` | The English each Hindi text was translated from, and the Hindi (see **Hindi text**) |
 | `public/sw.js`, `manifest.webmanifest`, `icon*`, `fonts/` | Install-as-app, offline use, fonts |
 | `test/check.js` | Sanity checks; the Render build command, so a broken update never goes live |
 | `test/engine.test.js` | Snapshot of the engine's verdicts for 40 answer profiles |
-| `scripts/import-export.js` | Pulls a new scheme list out of an exported page into `data.json` |
-| `scripts/import-master.py` | Updates `data.json` straight from the district workbook (`.xlsx`), without the kit |
+| `scripts/import-export.js` | Pulls a new scheme list out of an exported page into `data/master.json` |
+| `scripts/import-master.py` | Updates `data/master.json` straight from the district workbook (`.xlsx`), without the kit |
+| `scripts/build-site-data.py` | Splits `data/master.json` and the Hindi into the three files in `public/`; both importers run it |
 | `scripts/master-extras.json` | What the workbook does not carry for new schemes (Hindi name, one-line benefit, caution note) and the corrections applied after every import |
 | `AUDIT.md`, `DATA-ISSUES.md`, `prompts/` | The audit this work started from, data questions for the district team, the improvement prompt |
 
@@ -66,7 +70,7 @@ import. Rows that are Superseded, Discontinued or "Searched – not found online
    ```bash
    node scripts/import-export.js path/to/schemes.json        # or the exported Karnal_Yojana_App.html
    ```
-   It rewrites `public/data.json` and lists schemes added or removed.
+   It rewrites `data/master.json`, rebuilds the files in `public/` and lists schemes added or removed.
 2. Re-apply the corrections listed under *Corrections already made in the page* in `DATA-ISSUES.md`, unless the
    master sheet already has them.
 3. `node test/check.js`. If the engine's verdicts changed, it prints every difference; when they are intended,
@@ -74,8 +78,17 @@ import. Rows that are Superseded, Discontinued or "Searched – not found online
 4. Push. Render redeploys; visitors see "the scheme list was updated on …" on their next online visit, and
    the installed app refreshes itself.
 
-If the master sheet gains Hindi columns, export them as `benefit_hi`, `benefit_short_hi`, `how_hi`, `docs_hi`
-(list) and `nodal_hi`; the page will prefer them automatically.
+## Hindi text
+
+Every scheme's benefit, eligibility rules, documents, steps, exclusions and rate table, and every office,
+mode, department and condition line, has Hindi in `i18n/hi/`. **It is a machine translation**: the page says
+so on each card ("हिंदी अनुवाद सुविधा के लिए है…") and the district team should review it, starting with the
+items listed in `DATA-ISSUES.md` under *Hindi translation*. Corrections are made straight in the files in
+`i18n/hi/` (same keys as `i18n/src/`), then `python3 scripts/build-site-data.py`.
+
+When the sheet text of a field changes, its old Hindi no longer matches `i18n/src/` and is dropped; the card
+shows the English for that field until it is translated again. `build-site-data.py` prints how many fields
+are waiting. To translate them, regenerate `i18n/src/` for those schemes, translate, and rebuild.
 
 ## Design
 

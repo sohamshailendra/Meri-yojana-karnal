@@ -137,3 +137,24 @@ page now lists them last under "For everyone in Karnal" instead of at the top of
 DLSA-002 (free legal aid) lists women, children, SC/ST, victims, persons with disability, industrial
 workers and an income cap in one row. It lands in "check" for nearly everyone, which is acceptable, but
 separate rows per entitlement category would let the site say "you qualify" outright.
+
+## Hindi translation – check these first (Dec 2026)
+
+All long text was machine translated from the English in the sheet. Where the English itself is garbled,
+truncated or contradictory, the Hindi follows it literally rather than guessing; those are the places most
+worth a reviewer's eye, and most of them are really fixes for the sheet:
+
+- Amounts written oddly in the sheet and kept as written: DIC-036 (₹2,000,00/-, ₹3,000,00/- lakhs),
+  HBCKN-003b (₹10,000,00/-), DIC-043c (₹15,000,00/-), HED-010 (₹2,0000 / ₹2,4000), FCS-001 (litre rates).
+- Self-contradicting text: HLWB-002 ("two boys and all girls" vs "two sons and three daughters"),
+  SEWA-035 (6 months vs three months validity), SEWA-009 (gender line), TECH-003 ("a–c" but four slabs),
+  EDU-017 (22"/24" labels vs 20/22-inch benefit), HLWB-012 ("Rs 4,000 or Rs 10,000, whichever is less").
+- Garbled or truncated English: DIC-003, DIC-044, AGR-001, AGR-007, AGR-012, RD-007, SEWA-029, SEWA-008,
+  SEWA-012, SEWA-014, HSFDC-018, HSFDC-021, HSFDC-023, HLWB-001, HLWB-010, DWO-005, DWO-013, DWO-025,
+  WCD-007, WCD-017, SPT-008, HLTH-012, EDU-028 ("Divisional Gead"), SAI-008 ("Raiya Sainik Board").
+- Internal notes that reach citizens: AH-008, EDU-006, EDU-009, EDU-018 and HLTH-005 say "confirm current
+  slab / components"; these should be resolved in the sheet, not translated.
+- Terms to confirm: HLWB-009 "dowry" (दहेज; the department may use कन्यादान), DWO-011 "Harijan Widow",
+  SEWA-011 (किन्नर), "District Elementary Education Officer" (ज़िला मौलिक शिक्षा अधिकारी).
+- Already in Hindi in the sheet and left unchanged: BOCW-004, BOCW-009, BOCW-010, BOCW-019.
+- Benefit lines that end in "…" in the sheet (about 25) cut at a slightly different word in Hindi.

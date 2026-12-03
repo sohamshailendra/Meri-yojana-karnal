@@ -1,0 +1,735 @@
+[
+ {
+  "id": "AH-003",
+  "benefit_short": "Premium: ₹100 per large animal/year; ₹25 per small animal/year; SC: ₹0; Cover: 100% of sum insured (= animal’s certified market/Dept unit cost) on death; Limit: up to 5…",
+  "benefit": "Premium: ₹100 per large animal/year; ₹25 per small animal/year; SC: ₹0; Cover: 100% of sum insured (= animal’s certified market/Dept unit cost) on death; Limit: up to 5 large or 50 small animals/household; Term: 1 year (renewable); integration with PPP for beneficiary authentication. | Verified 22-09-2026: APL premium is ₹100/₹200/₹300 per large animal by milk yield (not flat ₹100); up to 5 large animals (or equivalent small) per household; non-accidental death covered after 21-day waiting period.",
+  "elig_text": "Target: Cattle/buffalo owners, including beneficiaries of departmental livestock units; coverage to be availed for animals purchased under state schemes.\nEligibility: Livestock owners in notified districts/coverage as per approved guidelines; integration with PPP and state livestock insurance portal.",
+  "docs": [
+   "PPP ID",
+   "Aadhaar",
+   "animal identification (ear tag details)",
+   "purchase/health certificates",
+   "photographs",
+   "bank details",
+   "claim documents (vet post-mortem/ death certificate) as per SOP"
+  ],
+  "how": "Enrollment through integrated Livestock Insurance portal/empanelled insurer as notified by the Department; workflow per departmental DNIT/SOP; claims to be lodged within prescribed timelines on the portal.",
+  "exclusions": ""
+ },
+ {
+  "id": "AH-008",
+  "benefit_short": "Free vaccination (FMD, brucellosis, HS/BQ etc.), disease surveillance, mobile veterinary units (1962) – confirm current Haryana components.",
+  "benefit": "Free vaccination (FMD, brucellosis, HS/BQ etc.), disease surveillance, mobile veterinary units (1962) – confirm current Haryana components.",
+  "elig_text": "Target: All livestock owners.",
+  "docs": [
+   "Animal tag / owner details"
+  ],
+  "how": "Through the nearest veterinary hospital or vaccination campaign.",
+  "exclusions": ""
+ },
+ {
+  "id": "COOP-002",
+  "benefit_short": "Full waiver of interest and penal interest on deposit of the entire principal; no application required.",
+  "benefit": "Full waiver of interest and penal interest on deposit of the entire principal; no application required.",
+  "elig_text": "Target: Haryana farmers with overdue agricultural loans from PACS (including legal heirs of deceased farmers).\nEligibility: Permanent resident farmer; loan from PACS; deposits full principal within the scheme window.",
+  "docs": [
+   "PACS loan account details, PPP"
+  ],
+  "how": "Deposit principal at the PACS within the window; waiver applied automatically.",
+  "exclusions": ""
+ },
+ {
+  "id": "DC-009",
+  "benefit_short": "₹3,000 a month for girls and ₹2,500 for boys in a first professional degree.",
+  "benefit": "The benefits under the scheme is a follows:\nAmount of Scholarship:\n• ₹3,000/- per month for girls.\n• ₹2,500/- per month for boys \nNote: The above scholarship amount is to be paid annually after selection @ ₹36,000/- to each girl & ₹30,000/- to each boy.\nDuration of Scholarship:\nUp to 5 years (depending upon the duration of the course being pursued by the applicant and as approved by the respective regulatory body).",
+  "elig_text": "Dependent wards of States/UTs Police Personnel who are martyred during Terror/Naxal attacks are eligible under this category subject to the following:-\n• Pursuing first professional degree programme in the field of Engineering, Medicine, Dental, Veterinary, BBA, BCA, B. Pharma, B.SC (Nursing, Agriculture, etc.), MBA and MCA, etc. in accordance with the guidelines as mentioned in Para- 8 (B). 1. Having a minimum of 60% marks in Minimum Entry Qualification (MEQ) i.e. 10+2/Diploma/Graduation or equivalent in case of a new applicant. (OR) For applicants applying under the renewal category, it is mandatory to pass each subsequent academic year of the professional courses being pursued by them with a minimum of 50% marks.\n• A grace period of one year only for cases, where there is a delay on the part of the candidate for submission of application for renewal of scholarship may be entertained.\nNote:\n• Wards of deceased State Police Force personnel Martyred in terror/Naxalite violence will be considered.\n• There will be no rank restriction for the dependent wards of States/UTs Police personnel who are martyred during Terror/Naxal attacks.\n• This scholarship is admissible for only two Children per family and should be ensured by the beneficiaries as well as by the respective States/UTs Govt.\n• The applicants irrespective of his /her marital status are eligible for PMSS.\nMinimum Entry Qualification (MEQ):\n… (see source for full text)",
+  "docs": [
+   "For Fresh Applicant:",
+   "Aadhaar Card",
+   "Passport-size photograph",
+   "A certificate issued by the State Govt. concerned indicating that the State/UTs Police personnel was killed in terror/naxal violence is required to be uploaded",
+   "This is a mandatory requirement for applying scholarship under PMSS",
+   "Applicants are required to upload duly attested scanned copy of the Mark sheet MEQ i.e",
+   "XII/Diploma/Graduation or equivalent",
+   "Disability Certificate, if applicable",
+   "Death Certificate",
+   "Bank account details",
+   "Any other relevant documents, as required",
+   "For Renewal:",
+   "The certificate issued by the educational institution",
+   "Note: Submission of bank particulars including the account number of the nationalized bank by the applicant duly seeded with an Aadhaar Number is mandatory"
+  ],
+  "how": "[Online] Online submission for the scholarship can be done through the website of the National Scholarship Portal with the required documents: https://scholarships.gov.in/ \nRegistration for New Applicant\nStep 01: Open the official NSP website and click on 'New Registration' under Applicant Corner.\nStep 02: Read the Instruction /Guidelines, provide the undertaking by clicking on the Check box then click on Continue.\nStep 03: Start the registration by providing the required details.\n Registered Applicant\nStep 01: Open the official NSP website and click on 'Fresh Application' under Applicant Corner\nStep 02: Login with your application ID & password.\nStep 03: Select the Scholarship.\nStep 04: Fill out the applicant form.\nStep 05: Upload the required documents and Submit.\nLetter from Hon’ble Prime Minister:\nAll applicants selected under the new category will be given personal letters from the Hon’ble Prime Minister in appropriate language.\nPayment of Scholarship:\n… (see source for full text)",
+  "exclusions": "The following applicants NOT eligible under PMSS are:\n• Wards of civilian employees of States/UTs Police personnel.\n• Applicants pursuing professional courses through correspondence/distance learning.\n• Applicants availing the benefit of other scholarship schemes/getting stipend and financial assistance.\n• Applicants already availed scholarship under PMSS.\n• Applicants pursuing courses, such as Diploma courses, not leading to the award of a degree or pursuing master's degree programme except MBA, MCA subject to first professional course.\n… (see source for full text)"
+ },
+ {
+  "id": "DC-012",
+  "benefit_short": "Insurance cover of ₹10 lakh for emigrant workers on accidental death or permanent disability.",
+  "benefit": "• The Insured person shall be covered for a sum of ₹10 Lakh in the event of accidental death or permanent disability leading to loss of employment while in employment abroad, irrespective of change of employer/location of insured person.\n• Certification of accidental death or permanent disability by Indian Missions and Posts abroad shall be accepted by the insurance companies.\n• Medical insurance cover including injuries / sickness / ailment / diseases available up to ₹1,00,000/- (up to ₹50,000 per hospitalization).\n• Repatriation cover for medically unfit/premature termination of employment: Actual one-way economy class air fare to the nearest international airport in India.\n• Family Hospitalization in India is available up to ₹50,000/- for Spouse and first two children up to 21 years of age.\n• Maternity expenses benefit to women emigrants available up to ₹50,000/-.\n• Reimbursement of return economy class air fare to the nearest international airport to one attendant in case of emigrant’s accidental death or permanent disability.\n• Legal expenses on litigation related to emigrant’s overseas employment admissible up to ₹45,000/-.\n• Provision for online renewal of PBBY policy.",
+  "elig_text": "• The applicant must be an Overseas Indian (cleared emigration)\n• The age of the applicant must be between 18 - 65 Years (Maximum entry age is subject to emigration clearance).",
+  "docs": [
+   "In case of death due to accident:",
+   "Police Report confirming accidental death",
+   "Post Mortem Report",
+   "Certificate / Report from concerned Indian Embassy",
+   "Duly attested copy of passport (all pages)",
+   "Permanent Total Disability:",
+   "Medical records pertaining to treatment following the accident",
+   "Disability certificate issued by the competent medical authority",
+   "In case of permanent total disability, documents depending on the nature of claim as may be sought by the Company, inter alia –",
+   "Original insurance certificate / policy",
+   "Application form for compensation duly filled in all respects and signed by the claimant",
+   "Copy of passport (all pages) duly attested, if death occurs outside India"
+  ],
+  "how": "[Online] (The purchase of PBBY can be done online. Entities such as IFFCO-TOKIO General Insurance and Oriental Insurance offer multiple online channels from where you can buy the PBBY policy.)\nBefore starting with your application, you must keep all your travel-related documents such as Passport, Visa, Work Permit No. etc. ready with you.\nStep 1: If you are a new customer, then you first need to fill in all the relevant details in the online form, and then you shall be automatically taken to the payment page.\nStep 2: When prompted on the screen fill in all the mandatory details correctly.\nStep 3: You will be directed to the premium payment page, where you can select from any of the acceptable modes of payment and make the payment as per your policy premium. You can select the most suitable payment option for you and make the payment accordingly. \nAccepted Modes of Payment: UPI, Internet Banking, Debit Card, Online Wallets, Credit Card (Master card, Visa and American Express).\nStep 4: After the payment has been successfully processed, you will be directed to the confirmation page. You must download the receipt for future reference.",
+  "exclusions": "NA"
+ },
+ {
+  "id": "DIC-003",
+  "benefit_short": "Subsidy rates on project cost: General category – 15% (urban) / 25% (rural); Special categories (Scheduled Caste/Scheduled Tribe/Other Backward…",
+  "benefit": "Subsidy rates on project cost: General category – 15% (urban) / 25% (rural); Special categories (Scheduled Caste/Scheduled Tribe/Other Backward Classes/Minorities/Women/Ex-Servicemen/Persons with Disabilities/ North-Eastern Region/Hill and Border areas) – 25% (urban) / 35% (rural). Beneficiary contribution: 10% (general) / 5% (special categories). Balance via bank term loan.",
+  "elig_text": "Target: Individuals (≥18 years), Self-Help Groups (SHG), Institutions registered under the Societies Registration Act, Production Co-operative Societies and Charitable Trusts. For projects above ₹10 lakh (manufacturing) and above ₹5 lakh (service), minimum educational qualification is Class VIII pass. Existing units or units already availed subsidy under other schemes are ineligible.\nEligibility: i. Any individual, above 18 years of age ii. There will be no income ceiling for assistance for setting up projects under PMEGP. iii. For setting up of project costing above Rs.10 lakh in the Manufacturing sector and above Rs. 5 lakh in the Business /Service sector, the beneficiaries should possess at least VIII standard pass educational qualification. iv. Assistance under the scheme is available only for new projects sanctioned specifically under the PMEGP.v. Existing Units (under PMRY, REGP or any other scheme of Government of\nIndia or State Government) and the units that have already availed\nGovernment Subsidy under any other scheme of Government of India or State Government are not eligible. For up-gradation of existing PMEGPIREGPIMUDRA units:\ni. Margin Money(subsidy)claimed under PMEGP has to be successfully adjusted\non the completion of lock in period of 3 years.\nii. First loan under PMEGP/REGP/MUDRA has to be successfully repaid in\nstipulated time.\niii. The unit is profit making with good turnover and having potential for further\ngrowth in turnover and profit with modernization/upgrading the technology.",
+  "docs": [],
+  "how": "Applicant required to apply online on the Web portal https://kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+  "exclusions": "Existing units or units already availed subsidy under other schemes are ineligible; Existing Units (under PMRY, REGP or any other scheme of Government of; Government Subsidy under any other scheme of Government of India or State Government are not eligible",
+  "slabs": [
+   {
+    "id": "DIC-003a",
+    "label": "Second loan to expand or upgrade a unit already financed under PMEGP / REGP / MUDRA",
+    "benefit": "15% subsidy; project cost up to ₹1 crore (manufacturing, subsidy up to ₹15 lakh) or ₹25 lakh (service, subsidy up to ₹3.75 lakh)"
+   }
+  ]
+ },
+ {
+  "id": "DWO-014",
+  "benefit_short": "₹1,000 or the second-class return train fare, whichever is less, once.",
+  "benefit": "• Reimbursement of ₹1,000/- or the actual cost of a second-class train ticket (to and fro) per person, whichever is less, will be provided.\nNote: This facility will be given one time only.\nExpected Time of Disbursement: Reimbursement will be made after the journey on the submission of railway tickets.\nMode of Disbursement: Payment will be made directly into the bank account of the beneficiary.",
+  "elig_text": "• The applicant should be a resident of Haryana.\n• The applicant should belong to the Scheduled Caste.\n• This facility will be given one time only.",
+  "docs": [
+   "Copy of Scheduled Castes Certificate (along with original)",
+   "Residence Proof/Ration Card/Voter Card",
+   "Undertaking Regarding Non-Government Employee (including Boards/Corporations/Authorities/Government Undertakings and such Establishments)"
+  ],
+  "how": "[Offline] The applicant shall contact the concerned Antodaya Bhawan for registration, along with the required documents and intimation of the expected date of journey for this purpose.\nNotes:\n• The number of persons are fixed for registration, i.e. 100 per constituency. Registration will be done on a first-come, first-served basis.\n• Reimbursement will be made after journey on the submission of railway tickets.\n• The budget will be allotted to the District Welfare officers for this purpose.",
+  "exclusions": "• The applicant should not be a Government Employee (including Boards/Corporations/Authorities/Government Undertakings and such Establishments)."
+ },
+ {
+  "id": "DWO-023",
+  "benefit_short": "School and hostel fees in good private residential schools, from ₹1,00,000 a year in Class 9.",
+  "benefit": "Scholarship Coverage\nSchool fee including tuition fee and hostel fee including mess charges as per following limits:\n• Class 9th: ₹1,00,000/- per student per annum.\n• Class 10th: ₹1,10,000/- per student per annum.\n• Class 11th: ₹1,25,000/- per student per annum.\n• Class 12th: ₹1,35,000/- per student per annum.\nBridge Course Support\n• Up to 10% of annual fee provided separately for bridge course extending up to 3 months.\nMode of Disbursement\n• Direct transfer to school accounts through e-Anudaan portal.\n• Within 30 days from date of confirmation of admission on Information Technology portal.\nAdditional Benefits\n• _Automatic Progression:_ Students admitted in Class 9 or 11 shall automatically be funded for next classes till they complete 12th class.- _Bridge Course_: Conducted outside school hours covering academic topics and personality development.- _Counsellor Support_: Schools designate one teacher as counsellor to resolve difficulties faced by students.- _Future Connectivity_: Students may be connected to Post Matric Scholarship Scheme or Top-Class Education Scheme for further studies.\n_The applicant must pass the exams of the previous class to continue receiving funding for subsequent years._\n_The applicant must maintain enrollment in the assigned SHRESHTA school._\n_If student leaves after admission and payment of fee, it must be brought to notice of Central Government immediately and fees paid should be refunded to Consolidated Fund of India._",
+  "elig_text": "• The applicant must belong to Scheduled Caste community.\n• The applicant must be studying in recognized schools - Private or Government or Local Body schools.\n• The income of the parents of the applicant must not exceed ₹2,50,000/- per year.\n• The applicant seeking admission in Class 9th must have passed Class 8th in the academic year immediately preceding the year of admission.\n• The applicant seeking admission in Class 11th must have passed Class 10th in the academic year immediately preceding the year of admission.\n• The applicant must qualify in National Entrance Test for SHRESHTA conducted by National Testing Agency.",
+  "docs": [
+   "During Application",
+   "Caste Certificate",
+   "Income Certificate",
+   "Previous Class Mark Sheet",
+   "School Leaving Certificate or Transfer Certificate from Current School",
+   "During Admission",
+   "National Entrance Test for SHRESHTA Score Card",
+   "Admission Confirmation from Selected SHRESHTA School"
+  ],
+  "how": "[Online] Step 1: Access the official National Testing Agency portal and register for National Entrance Test for SHRESHTA. Complete the registration process by providing personal details, educational qualifications, and uploading required documents including caste certificate and income certificate.\nStep 2: Take the National Entrance Test for SHRESHTA conducted by National Testing Agency across the country. The test will assess merit for admission to SHRESHTA schools and results will determine eligibility for school selection process.\nStep 3: After the examination, check the results on National Testing Agency portal to verify qualification status and merit position. Qualified candidates will be eligible to participate in the web counselling process for school selection.\nStep 4: Access the web counselling system developed by National Informatics Centre to exercise choice of SHRESHTA schools. Select preferred schools from the available options based on merit rank and availability of seats in chosen institutions.\n… (see source for full text)",
+  "exclusions": "The applicant should not be covered under Pre-Matric Scholarship Scheme of the Department."
+ },
+ {
+  "id": "EDU-005",
+  "benefit_short": "₹1,11,000 one time for SC students who scored 90% or more in Class 12.",
+  "benefit": "Rs.1,11,000/- one time",
+  "elig_text": "For SC Students who obtained 90% & above marks in 12th class",
+  "docs": [
+   "10+2 Result"
+  ],
+  "how": "As per list provided by the HBSE",
+  "exclusions": ""
+ },
+ {
+  "id": "EDU-006",
+  "benefit_short": "Rs.1000/- per month",
+  "benefit": "Rs.1000/- per month",
+  "elig_text": "Target: Grandsons and granddaughters of freedom fighters studying in Government schools, Classes 1 to 12 (Directorate of School Education notification of 09-08-2021 covers boys and girls).\nEligibility: Sheet earlier said 'SC BC A students' and Classes 9 to 12 – neither limit is in the notification; DEO to confirm.",
+  "docs": [
+   "Proof of Grand Son & Grand daughter of freedom fighter"
+  ],
+  "how": "Data provided by the school",
+  "exclusions": ""
+ },
+ {
+  "id": "EDU-009",
+  "benefit_short": "",
+  "benefit": "",
+  "elig_text": "Target: All SC students of class 1 to 8\nEligibility: Govt. School Student belongs to SC Category",
+  "docs": [
+   "Standard Haryana set (confirm with dept): Parivar Pehchan Patra (Family ID) / Aadhaar",
+   "bank passbook (Aadhaar-seeded)",
+   "caste / income / disability certificate as applicable",
+   "residence proof",
+   "photograph"
+  ],
+  "how": "",
+  "exclusions": "",
+  "slabs": [
+   {
+    "id": "EDU-009a",
+    "label": "Class 1",
+    "benefit": "₹740"
+   },
+   {
+    "id": "EDU-009b",
+    "label": "Class 2",
+    "benefit": "₹750"
+   },
+   {
+    "id": "EDU-009c",
+    "label": "Class 3",
+    "benefit": "₹960"
+   },
+   {
+    "id": "EDU-009d",
+    "label": "Class 4",
+    "benefit": "₹970"
+   },
+   {
+    "id": "EDU-009e",
+    "label": "Class 5",
+    "benefit": "₹980"
+   },
+   {
+    "id": "EDU-009f",
+    "label": "Class 6",
+    "benefit": "₹1250"
+   },
+   {
+    "id": "EDU-009g",
+    "label": "Class 7",
+    "benefit": "₹1250"
+   },
+   {
+    "id": "EDU-009h",
+    "label": "Class 8",
+    "benefit": "₹1250"
+   }
+  ]
+ },
+ {
+  "id": "EDU-018",
+  "benefit_short": "",
+  "benefit": "",
+  "elig_text": "Target: 3 year scholarship for top 1500 students\nEligibility: Govt. School Student",
+  "docs": [
+   "Standard Haryana set (confirm with dept): Parivar Pehchan Patra (Family ID) / Aadhaar",
+   "bank passbook (Aadhaar-seeded)",
+   "caste / income / disability certificate as applicable",
+   "residence proof",
+   "photograph"
+  ],
+  "how": "To score over 80% consistently in SAT exam of class 6th and 7th",
+  "exclusions": "",
+  "slabs": [
+   {
+    "id": "EDU-018a",
+    "label": "Class 6th",
+    "benefit": ""
+   },
+   {
+    "id": "EDU-018b",
+    "label": "Top 500 students",
+    "benefit": "₹6000 per year"
+   },
+   {
+    "id": "EDU-018c",
+    "label": "Next 500 students",
+    "benefit": "₹3000 per year"
+   },
+   {
+    "id": "EDU-018d",
+    "label": "Next 500 students",
+    "benefit": "₹1500 per year"
+   },
+   {
+    "id": "EDU-018e",
+    "label": "Class 7th",
+    "benefit": ""
+   },
+   {
+    "id": "EDU-018f",
+    "label": "Top 500 students",
+    "benefit": "₹6000 per year"
+   },
+   {
+    "id": "EDU-018g",
+    "label": "Next 500 students",
+    "benefit": "₹3000 per year"
+   },
+   {
+    "id": "EDU-018h",
+    "label": "Next 500 students",
+    "benefit": "₹1500 per year"
+   }
+  ]
+ },
+ {
+  "id": "EDU-025",
+  "benefit_short": "₹50 per month (Class IX–X) and ₹75 per month (Class XI–XII) to students who secured merit in Punjabi in the Class 8 / Class 10 HBSE exam and continue Punjabi;…",
+  "benefit": "₹50 per month (Class IX–X) and ₹75 per month (Class XI–XII) to students who secured merit in Punjabi in the Class 8 / Class 10 HBSE exam and continue Punjabi; DBT monthly, renewed on satisfactory performance.",
+  "elig_text": "Target: Students who studied Punjabi as second language and scored well in the Board Matric exam, now in Classes 11–12.",
+  "docs": [
+   "Board marksheet, school certificate"
+  ],
+  "how": "Through school / DEO.",
+  "exclusions": ""
+ },
+ {
+  "id": "HBCKN-003",
+  "benefit_short": "Loans for business, vehicle, farming, assistive devices and education for persons with 40% or more disability.",
+  "benefit": "Business, vehicle, premises, agriculture, assistive devices, small industry and education loans – sub-rows HBCKN-003a–h.",
+  "elig_text": "See sub-rows.",
+  "docs": [
+   "See sub-rows"
+  ],
+  "how": "See sub-rows.",
+  "exclusions": "",
+  "slabs": [
+   {
+    "id": "HBCKN-003a",
+    "label": "Small Business in Service/Trading Sector for Persons with Disabilities (Divyangjan Swavalamban Yojana)",
+    "benefit": "Loans up to ₹50,00,000/- are offered for self-employment to Persons with Disabilities across a wide range of income-generating activities, including Agricultu…"
+   },
+   {
+    "id": "HBCKN-003b",
+    "label": "Purchase of Vehicle for Commercial Hiring Purpose for Persons with Disabilities",
+    "benefit": "Loans are provided to differently abled persons for commercial hiring up to ₹10,000,00/- and for purchasing special category vehicles such as JCB, Trucks, Roa…"
+   },
+   {
+    "id": "HBCKN-003c",
+    "label": "Subsidy for Developing Business Premises for Persons with Disabilities",
+    "benefit": "Loans up to ₹3 lakh are provided to persons with disabilities to develop business premises on their own land and start self-employment activities."
+   },
+   {
+    "id": "HBCKN-003d",
+    "label": "Agricultural Activities for Persons with Disabilities",
+    "benefit": "Loans up to ₹10,00,000/- are provided to persons with disabilities for agricultural production, irrigation, horticulture, sericulture, purchasing agricultural…"
+   },
+   {
+    "id": "HBCKN-003e",
+    "label": "Financial Assistive Devices for Persons with Disabilities",
+    "benefit": "Loans of up to ₹5 lakhs are provided to the target group for the purchase of assistive devices such as screen readers, motorized tricycles, scooty, hearing ai…"
+   },
+   {
+    "id": "HBCKN-003f",
+    "label": "Small Industries Unit for Persons with Disabilities",
+    "benefit": "Loan assistance of up to ₹25,00,000/- is provided to differently-abled persons for setting up manufacturing, fabrication, and production units."
+   },
+   {
+    "id": "HBCKN-003g",
+    "label": "Education Loan for Persons with Disabilities",
+    "benefit": "Education loans of up to ₹50 lakhs are provided to persons with disabilities (OH/VH/HH/MR) for pursuing professional and technical education both in India and…"
+   },
+   {
+    "id": "HBCKN-003h",
+    "label": "Subsidy for Disabled Young Professionals",
+    "benefit": "Loans up to ₹25,00,000/- are provided to professionally educated unemployed disabled youth who fall under the OH, VH, HH, or MR categories."
+   }
+  ]
+ },
+ {
+  "id": "HED-008",
+  "benefit_short": "Annual incentive equal to actual School/College fee paid by the student, payable each year till completion of degree up to Graduation level. fee paid by the State until…",
+  "benefit": "Annual incentive equal to actual School/College fee paid by the student, payable each year till completion of degree up to Graduation level. fee paid by the State until graduation, not exceeding ₹25,000 per year for 10+2, and up to ₹1,00,000 per year during degree.",
+  "elig_text": "Target: boy and girl from any caste, any family and they should be topper in 10th and 12th @state level.\nEligibility: One boy & one girl (Haryana domicile) who stood first in CBSE 10th/12th annual exams @state level; Must pursue studies as regular student in institutions situated in Haryana; No income limit. Minimum 92 % in class 10 and Min. 90% in class 12.",
+  "docs": [
+   "CBSE merit certificate/mark-sheet showing top position",
+   "Haryana domicile certificate"
+  ],
+  "how": "Three-tier verification on Har-Chhatravratti: Institute → University/Nodal Body → Head Office; PPP mandatory; Aadhaar-based attendance/ekyc as per portal instructions",
+  "exclusions": ""
+ },
+ {
+  "id": "HED-012",
+  "benefit_short": "₹12,000 per year for UG (years 1–3); ₹20,000 per year for PG/professional (years 4–5). Renewal on ≥50% marks and attendance.",
+  "benefit": "₹12,000 per year for UG (years 1–3); ₹20,000 per year for PG/professional (years 4–5). Renewal on ≥50% marks and attendance.",
+  "elig_text": "Target: Meritorious students from low-income families pursuing regular UG/PG/professional degrees.\nEligibility: • Above 80th percentile in Class 12 in own stream/board. • Family income ≤ ₹4.5 lakh. • Regular (not distance) degree course. • Not availing any other scholarship/fee waiver.",
+  "docs": [
+   "Class 12 marksheet, income certificate (fresh applicants)",
+   "Aadhaar, bank account, admission proof"
+  ],
+  "how": "Apply on National Scholarship Portal (OTR) → institute and State verification → DBT.",
+  "exclusions": ""
+ },
+ {
+  "id": "HLTH-007",
+  "benefit_short": "Free OPD/IPD services: consultation, surgeries, medicines (EDL), lab tests, X-ray/ultrasound/CT-MRI (referral), ambulance (108/102), dialysis, cataract etc.;…",
+  "benefit": "Free OPD/IPD services: consultation, surgeries, medicines (EDL), lab tests, X-ray/ultrasound/CT-MRI (referral), ambulance (108/102), dialysis, cataract etc.; road-accident victims: PM-RAHAT cashless treatment up to ₹1.5 lakh for 7 days at PM-JAY hospitals (call 112).",
+  "elig_text": "Target: General public.\nEligibility: All citizens visiting Govt health institutions of Haryana (PHC to Medical College).",
+  "docs": [
+   "None (OPD card/ID)"
+  ],
+  "how": "Walk in to Govt health facility.",
+  "exclusions": ""
+ },
+ {
+  "id": "HLWB-001",
+  "benefit_short": "Annual scholarship (two sons + three dependent daughters of contributing worker): Class 9–10 ₹10,000; ITI (each year) ₹10,000; Class 11–12 ₹12,000; graduation…",
+  "benefit": "Annual scholarship (two sons + three dependent daughters of contributing worker): Class 9–10 ₹10,000; ITI (each year) ₹10,000; Class 11–12 ₹12,000; graduation (each year) ₹15,000; polytechnic diploma / D.Pharm / ANM / GNM & other UG diplomas ₹15,000; engineering degree / B.Pharm ₹20,000; PG degree/diploma / B.Sc Nursing ₹20,000; medical degrees (MBBS, BDS, BAMS etc.) ₹21,000. Apply by 31 December of the academic year; can be held with other scholarships.",
+  "elig_text": "Target: Under this scheme, financial assistance in the form of scholarship is given to two boys and three dependent girls of the workers working in the industrial and commercial institutions of Haryana state for continuing their studies.\nEligibility: Conditions set for eligibility:-\n1. The last date for submitting application for the benefit of the scheme is 31 December.\n2. Even if the student is taking scholarship from any other institution, he/she can still take benefit of the scheme.\n3. If the student obtains scholarship by submitting false certificate, he/she will never be given scholarship in future and the amount of scholarship given will be taken back.\n4. Dependent children of workers who are self employed or employed are not covered under this scheme.\n5. Those children of workers who leave their studies for some reason and resume their studies will also get the benefit of this scheme.\n6. Students cannot take benefit of the scheme if they have to re-appear/compartment.\n7. The service period of the worker is fixed at 1 year in the scheme. 8. The monthly salary in the scheme is fixed at Rs. 27,000/-.",
+  "docs": [
+   "1. Employee Salary Slip 2 Employer Certificate 3 Education Certificate 4 Employee Certificate 5 Ration Card/ESI Card/PPP"
+  ],
+  "how": "Only By online mode https://hrylabour.gov.in/welfare/users/welfare_terms",
+  "exclusions": ""
+ },
+ {
+  "id": "HLWB-019",
+  "benefit_short": "Under the scheme, in case of death of a worker working in industrial and commercial institutions of Haryana state due to any reason outside the workplace, financial…",
+  "benefit": "Under the scheme, in case of death of a worker working in industrial and commercial institutions of Haryana state due to any reason outside the workplace, financial assistance of Rs. 3,00,000 is given to the widow or dependent of the deceased worker.",
+  "elig_text": "Target: Under the scheme, in case of death of a worker working in industrial and commercial institutions of Haryana state due to any reason outside the workplace, financial assistance of Rs. 3,00,000 is given to the widow or dependent of the deceased worker.\nEligibility: Conditions prescribed for eligibility:-\n1. Service period is not prescribed in the scheme.\n2. Monthly salary is not prescribed in the scheme.\n3. Widows/dependents must submit the application form within two years of death.",
+  "docs": [
+   "1 Employee Salary Slip 2 Employer Certificate 3 Death Certificate 4 Smart Card/Office ID Proof 5 Ration Card/ESI Card/PPP 6 Employee Certificate"
+  ],
+  "how": "Only By online mode https://hrylabour.gov.in/welfare/users/welfare_terms",
+  "exclusions": ""
+ },
+ {
+  "id": "HORT-001",
+  "benefit_short": "Assistance: As per component-wise cost norms notified for FY 2024-25; paid via DBT after physical verification.",
+  "benefit": "Assistance: As per component-wise cost norms notified for FY 2024-25; paid via DBT after physical verification.\nIllustrative cost norms:\n• Greenhouse – Fan & Pad: ₹1,650/sq.m; Naturally Ventilated: ₹1,400/sq.m.\n• Shade-net house tubular: ₹710/sq.m.\nPattern of assistance generally 40%–50% (higher for eligible categories/components) as notified.",
+  "elig_text": "Farmers/entrepreneurs producing in Haryana; age ≥18 years.",
+  "docs": [
+   "Aadhaar & PPP, PAN, bank details (seeded with Aadhaar)",
+   "Land records (Jamabandi/Fard/lease)",
+   "site photos, component-specific estimates/invoices",
+   "Category certificate where applicable (e.g., SC for SCSP)"
+  ],
+  "how": "HORTNET (https://hortnet.hortharyana.gov.in) – online application & workflow . First-come-first-served, subject to budget availability and component-wise eligibility.",
+  "exclusions": ""
+ },
+ {
+  "id": "HSFDC-002",
+  "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan.",
+  "benefit": "• Project cost up to ₹1.50 lakh.\n• Subsidy: 50% of project cost, maximum ₹50,000.\n• Margin money: 10% from HSFDC at 4% p.a. (penal interest 4%); balance as bank loan at the bank's own rate.\n• HSFDC margin-money loan: interest from disbursement, 180-day moratorium, repayment over 1,826 days (5 years).",
+  "elig_text": "Target: Scheduled Caste families of Haryana setting up a small income-generating unit in the industrial sector.\nEligibility: • Permanent resident of Haryana belonging to a Scheduled Caste. • Age 18–55. • Annual family income up to ₹3 lakh (as verified in Family ID / PPP). • Not a defaulter of HSFDC or any bank. • Should not already be running a similar unit; new applicants get priority.\nActivities: carpentry, leather goods, handloom, atta chakki, welding, soap and candle making and similar viable units.",
+  "docs": [
+   "Aadhaar",
+   "Scheduled Caste certificate",
+   "Family ID (PPP)",
+   "PAN",
+   "bank passbook or cancelled cheque"
+  ],
+  "how": "Register and apply online on hscfdc.org.in (Registration → Bank Tie-up scheme) → field staff verify eligibility → approval at District Manager level → case sponsored to the bank → bank sanctions the loan; HSFDC releases subsidy and margin money. Applications are also collected at credit camps / open courts.",
+  "exclusions": "Defaulters of HSFDC or banks; applicants already running a similar unit; family income above ₹3 lakh"
+ },
+ {
+  "id": "HSFDC-007",
+  "benefit_short": "Loan up to ₹1 lakh at 6% for women, with subsidy up to 50% of the project cost.",
+  "benefit": "• Loan up to ₹1,00,000 at 6% p.a. (penal interest 4% on default).\n• Subsidy up to 50% of project cost (no cap stated on the portal for this scheme).\n• HSFDC share up to 10%.\n• Moratorium 90 days; repayment in 36 months.\n• Released in two equal instalments.",
+  "elig_text": "Target: Safai karamcharis (sanitation workers) and their dependants – women only.\nEligibility: • Resident of Haryana. • Age 18–55. • Sanitation-worker certificate from the competent authority. • No income limit (eligibility is occupation-based). • Woman applicant.",
+  "docs": [
+   "Aadhaar",
+   "caste certificate",
+   "Family ID (PPP)",
+   "PAN",
+   "sanitation-worker (safai karamchari) certificate from the competent authority",
+   "bank passbook or cancelled cheque",
+   "Loans above ₹1 lakh: project report and guarantee (mortgage of immovable property or Government-employee surety)"
+  ],
+  "how": "Apply online on hscfdc.org.in or Antyodaya-SARAL → verification by District Manager → scrutiny at HSFDC head office → sanction by NSKFDC → loan released in two equal instalments (subsidy with the second).",
+  "exclusions": ""
+ },
+ {
+  "id": "HSFDC-011",
+  "benefit_short": "Loan up to ₹1.4 lakh at 6.5%, with 50% subsidy (up to ₹50,000).",
+  "benefit": "• Loan up to ₹1,40,000 at 6.5% p.a. for men and women (penal interest 4%).\n• Subsidy: 50% of project cost, maximum ₹50,000.\n• HSFDC margin money up to 10%.\n• Moratorium 90 days; repayment in 36 months.",
+  "elig_text": "Target: Scheduled Caste families of Haryana for self-employment / income-generating units.\nEligibility: • Permanent resident of Haryana belonging to a Scheduled Caste. • Age 18–45. • Annual family income up to ₹3 lakh. • New applicants get priority.",
+  "docs": [
+   "Aadhaar",
+   "Scheduled Caste certificate",
+   "Family ID (PPP)",
+   "PAN",
+   "bank passbook or cancelled cheque",
+   "Guarantee required",
+   "project report for loans above ₹1 lakh"
+  ],
+  "how": "Apply online on hscfdc.org.in or Antyodaya-SARAL → scrutiny by District Manager → HSFDC head office → sanction by NSFDC.",
+  "exclusions": "Family income above ₹3 lakh"
+ },
+ {
+  "id": "LAB-002",
+  "benefit_short": "₹4,000 monthly pension, ₹5 lakh one-time help, and family, death, education and marriage assistance.",
+  "benefit": "Sub-rows LAB-002a–h list the individual benefits (rehabilitation pension, family pension, rehabilitation assistance, death and funeral assistance, education, marriage).",
+  "elig_text": "See sub-rows.",
+  "docs": [
+   "See sub-rows"
+  ],
+  "how": "See sub-rows.",
+  "exclusions": "",
+  "slabs": [
+   {
+    "id": "LAB-002a",
+    "label": "Silicosis Rehabilitation Pension",
+    "benefit": "A monthly pension of ₹4,000/- is given to the Silicosis-affected worker categorized as category (A, B, or C) according to the ILO Classification, until he/she…"
+   },
+   {
+    "id": "LAB-002b",
+    "label": "Family Pension",
+    "benefit": "Financial assistance of ₹3,500/- per month will be given after the death of the worker due to Silicosis."
+   },
+   {
+    "id": "LAB-002c",
+    "label": "Rehabilitation Assistance",
+    "benefit": "A one-time assistance of ₹5,00,000/- will be given to silicosis-affected workers upon confirmation by the Silicosis Diagnosis Board."
+   },
+   {
+    "id": "LAB-002d",
+    "label": "Assistance on Death",
+    "benefit": "In the event of the death of a Silicosis victim, financial assistance of ₹1,00,000/- will be provided."
+   },
+   {
+    "id": "LAB-002e",
+    "label": "Funeral Assistance",
+    "benefit": "Financial assistance of ₹15,000/- is given to the dependent/nominee of the deceased worker for performing the funerary rituals."
+   },
+   {
+    "id": "LAB-002f",
+    "label": "Financial Assistance for Education",
+    "benefit": "For workers' children, per year: Class 1–5 ₹5,000; 6–8 ₹6,000; 9–10 ₹8,000; 11–12 ₹10,000; ITI / diploma / degree ₹12,000."
+   },
+   {
+    "id": "LAB-002g",
+    "label": "Financial Assistance (Kanyadaan) on the Occasion of Marriage of Daughter",
+    "benefit": "Financial assistance of ₹51,000/- is provided to workers suffering from silicosis for the marriage of up to three daughters."
+   },
+   {
+    "id": "LAB-002h",
+    "label": "Financial Assistance on Marriage of Sons",
+    "benefit": "Financial assistance of ₹11,000/- is provided to workers suffering from silicosis for the marriage of up to two sons."
+   }
+  ]
+ },
+ {
+  "id": "LDM-002",
+  "benefit_short": "Short-term crop/working-capital loan at 7% with 1.5% subvention to banks + 3% Prompt Repayment Incentive → effective 4% p.a. for loans up to ₹3 lakh (limit raised to ₹5…",
+  "benefit": "Short-term crop/working-capital loan at 7% with 1.5% subvention to banks + 3% Prompt Repayment Incentive → effective 4% p.a. for loans up to ₹3 lakh (limit raised to ₹5 lakh from 2025-26 per Union Budget); collateral-free up to ₹2 lakh; PMFBY & PAIS linkage. | Verified 22-09-2026: concessional (MISS) loan limit is ₹5 lakh from Budget 2025-26 (earlier ₹3 lakh); effective 4% on prompt repayment; collateral-free up to ₹2 lakh.",
+  "elig_text": "Target: All farmers; livestock & fishery farmers (separate ₹2 lakh sub-limit).\nEligibility: Farmers (owner/tenant/sharecropper), animal-husbandry & fisheries farmers; KCC limit as per scale of finance; prompt repayment for 3% PRI.",
+  "docs": [
+   "Land record (Jamabandi)/ tenancy proof",
+   "Aadhaar",
+   "photos",
+   "for AH – animal ownership/ Pashu KCC form"
+  ],
+  "how": "Apply at bank branch / PACS / online (Jansamarth); KCC saturation camps by Agriculture Dept & LDM.",
+  "exclusions": ""
+ },
+ {
+  "id": "LDM-003",
+  "benefit_short": "Zero-balance BSBD account; RuPay debit card with ₹2 lakh accident insurance (accounts opened after 28-08-2018; ₹1 lakh earlier); overdraft up to ₹10,000 after 6 months…",
+  "benefit": "Zero-balance BSBD account; RuPay debit card with ₹2 lakh accident insurance (accounts opened after 28-08-2018; ₹1 lakh earlier); overdraft up to ₹10,000 after 6 months of satisfactory operation (age 18–65); DBT channel for all Govt benefits.",
+  "elig_text": "Target: Every unbanked adult.\nEligibility: Indian resident aged 10+ (minors via guardian); no existing basic savings account; KYC via Aadhaar/officially valid document; small account possible without full KYC.",
+  "docs": [
+   "Aadhaar / any officially valid document",
+   "photograph"
+  ],
+  "how": "Walk into any bank branch or Bank Mitra (BC) outlet",
+  "exclusions": "Persons already holding a basic savings account"
+ },
+ {
+  "id": "LDM-007",
+  "benefit_short": "Collateral-free, guarantor-free loan covering tuition, hostel, books, laptop etc.",
+  "benefit": "• Collateral-free, guarantor-free loan covering tuition, hostel, books, laptop etc.\n• 75% Government credit guarantee on loans up to ₹7.5 lakh.\n• 3% interest subvention during moratorium on loans up to ₹10 lakh (income ≤ ₹8 lakh); full subvention for income ≤ ₹4.5 lakh in technical/professional courses under PM-USP CSIS.\n• Repayment up to 15 years after moratorium.",
+  "elig_text": "Target: Students admitted on merit to one of the ~860 Quality Higher Education Institutions (NIRF-based list).\nEligibility: • Interest subvention only if family income ≤ ₹8 lakh. • Not availing any other Central/State scholarship, fee reimbursement or interest subvention.",
+  "docs": [
+   "Admission letter, fee structure, marksheets, income certificate, Aadhaar, PAN, bank details"
+  ],
+  "how": "Apply on pmvidyalaxmi.co.in → choose bank → bank sanctions; subvention credited via CBDC wallet.",
+  "exclusions": ""
+ },
+ {
+  "id": "RD-021",
+  "benefit_short": "80% Central assistance on drone package (up to ₹8 lakh); balance through AIF loan at 3% interest subvention; free training for pilot & co-pilot; SHG earns rental income…",
+  "benefit": "80% Central assistance on drone package (up to ₹8 lakh); balance through AIF loan at 3% interest subvention; free training for pilot & co-pilot; SHG earns rental income by spraying nano-urea/pesticides.",
+  "elig_text": "Target: 15,000 women SHGs nationally; Haryana SHGs selected through HSRLM.\nEligibility: Women SHG under DAY-NRLM selected by the cluster/CLF; one member (Drone Pilot) trained (15 days, DGCA-certified RPTO); progressive SHG with agri activities.",
+  "docs": [
+   "SHG bank account",
+   "pilot's Aadhaar, 10th certificate, medical fitness",
+   "SHG resolution"
+  ],
+  "how": "Selection by HSRLM/State Mission → training → drone delivery by LFCs (IFFCO/NFL etc.).",
+  "exclusions": ""
+ },
+ {
+  "id": "SAI-003",
+  "benefit_short": "₹3,000 per month.",
+  "benefit": "₹3,000 per month.",
+  "elig_text": "Target: Orphan children of ex-servicemen.\nEligibility: • Bona fide resident of Haryana. • Not receiving any financial assistance from any department of Haryana Government.",
+  "docs": [
+   "Death certificates of parents, ESM discharge documents, domicile, bank account, PPP"
+  ],
+  "how": "Apply through guardian at Zila Sainik Board, Karnal.",
+  "exclusions": ""
+ },
+ {
+  "id": "SAI-005",
+  "benefit_short": "War-time: Param Vir Chakra ₹2 crore; Mahavir Chakra ₹1 crore; Vir Chakra ₹50 lakh; Sena Medal & equivalent ₹21 lakh; Mention-in-Despatches ₹10 lakh.",
+  "benefit": "War-time: Param Vir Chakra ₹2 crore; Mahavir Chakra ₹1 crore; Vir Chakra ₹50 lakh; Sena Medal & equivalent ₹21 lakh; Mention-in-Despatches ₹10 lakh.\nPeace-time: Ashok Chakra ₹1 crore; Kirti Chakra ₹51 lakh; Shaurya Chakra ₹31 lakh.",
+  "elig_text": "Target: Haryana-domiciled Armed Forces personnel who receive gallantry awards.\nEligibility: • War-time awards apply to awards made during a declared war; previous cases not reopened.",
+  "docs": [
+   "Award citation / gazette notification, domicile proof, bank details"
+  ],
+  "how": "Through Zila Sainik Board → Sainik & Ardh Sainik Welfare Dept.",
+  "exclusions": ""
+ },
+ {
+  "id": "SEWA-013",
+  "benefit_short": "₹3,200 per month (w.e.f. 01-11-2025; earlier ₹3,000) DBT; benefits aligned with NPRD-2021 via CoE.",
+  "benefit": "₹3,200 per month (w.e.f. 01-11-2025; earlier ₹3,000) DBT; benefits aligned with NPRD-2021 via CoE.",
+  "elig_text": "Target: Persons with notified rare diseases in Haryana.\nEligibility: Haryana domicile (PPP); diagnosed per NPRD-2021; registered at MoHFW CoE; family income < ₹3,00,000 p.a.",
+  "docs": [
+   "PPP Family ID",
+   "Aadhaar",
+   "bank",
+   "diagnosis & verification from CoE",
+   "income verification"
+  ],
+  "how": "Register at any notified CoE for diagnosis; Register with the Civil Surgeon for district; apply online on saral> forwarded to civil surgeon> then to DSWO for PPP check and then sanction.",
+  "exclusions": ""
+ },
+ {
+  "id": "SEWA-016",
+  "benefit_short": "Free rail/bus travel, stay and food for pilgrimage to notified destinations (Ayodhya, Varanasi, Mathura-Vrindavan etc.); ~₹5,000–6,000 per person borne by State.",
+  "benefit": "Free rail/bus travel, stay and food for pilgrimage to notified destinations (Ayodhya, Varanasi, Mathura-Vrindavan etc.); ~₹5,000–6,000 per person borne by State.",
+  "elig_text": "Target: Antyodaya senior citizens.\nEligibility: Haryana resident aged 60+ with PPP-verified family income ≤ ₹1,80,000; one attendant allowed for 80+; first-come/lottery within district quota.",
+  "docs": [
+   "Aadhaar",
+   "medical fitness certificate",
+   "photo"
+  ],
+  "how": "Apply on SARAL / Tirth Yatra portal when trips are notified; district quota drawn by DC office.",
+  "exclusions": "Once in 3 years"
+ },
+ {
+  "id": "SEWA-021",
+  "benefit_short": "₹20,000 one time to a BPL family.",
+  "benefit": "• Monetary Benefit: ₹20,000/- (one-time assistance).",
+  "elig_text": "• The applicant should be a permanent resident of Haryana.\n• The applicant's name should be registered in the BPL list or classified as destitute.\n• The applicant should be between 18 and 59 years of age.\n• The applicant should not have any other source of income.\n• If eligible, both husband and wife are entitled to receive the benefit individually.\n• The applicant should not be receiving assistance or pension under any other government scheme.\n• The application must be submitted within one year from the date of death of the breadwinner.\n• The applicant must be the head of the family or a surviving family member considered the head after investigation.\nNote:\n• Benefit will be given to such surviving members in the family of the deceased, who after investigation, will be considered as the head of the family.\n• The word family means husband/wife/minor children/unmarried daughters and dependent parents.\n• If any woman's parents are also living in house of her daughter and son-in-law, then that too will be considered part of the family.",
+  "docs": [
+   "Voter ID",
+   "Ration Card",
+   "Residence Certificate of the Deceased",
+   "Death Certificate",
+   "Applicant's Mobile Number",
+   "Applicant's Photo",
+   "Identity/Citizenship Proof: Aadhaar Card",
+   "Saving Bank account details of the applicant with a Photocopy of the Passbook",
+   "Family ID of the Applicant"
+  ],
+  "how": "[Online] Registration Process on Antyodaya-SARAL Portal:\nStep 1: Visit the Official Portal: Antyodaya-SARAL Portal.\nStep 2: For registration, click on “New User/Register Here” and fill in all the mandatory details i.e. Name, Email ID, Mobile Number & password. Click on ‘Submit’.\nStep 3: Verify the OTP received in the provided Email and Mobile Number. Alternatively, click on the Verification Link to activate the profile.\nLogin to Apply for the Scheme:\nStep 1: Visit the Official Portal: Antyodaya-SARAL Portal.\nStep 2: The “Sign in here” option is available on the right side of the screen. Fill in the required credentials and click on the ‘Login’ button.\nStep 3: In the opened window, click on “Scheme/Services list” and a list of schemes will appear on the screen.\nStep 4: Now, select the scheme and click on “Apply for Service/Scheme”.\nStep 5: Fill in all the details in the online application form and click on \"Submit\".\nTrack Your Service Online:\n• Track Application/Appeal: Click here. - Track Ticket: Click here.\nTrack Your Service Through SMS:\n… (see source for full text)",
+  "exclusions": "• The applicant is ineligible if any child is a Class-I/Class-II Gazetted Officer or earns an equivalent salary.\n• The applicant is ineligible if the deceased's parents are income tax payers.\n• The applicant is ineligible if the deceased or their children are former or current MPs, MLAs, or Chairpersons of Boards/Corporations.\n• The applicant is ineligible if any child is a professional such as a doctor, advocate, CA, IT consultant, financial or management consultant, engineer, or architect."
+ },
+ {
+  "id": "SEWA-024",
+  "benefit_short": "Free stay, daily help and medical care in a registered old age home.",
+  "benefit": "• Free admission to registered old age homes: safe accommodation, help with daily activities, medical and nursing care, recreation and companionship.\n• No admission fee.",
+  "elig_text": "Target: Senior citizens needing residential care; NGOs/agencies running registered senior-citizen homes.\nEligibility (residents): • Age 60 years or above • Permanent resident of Haryana • Has PPP (Family ID).",
+  "docs": [
+   "Application form",
+   "PPP ID",
+   "age proof"
+  ],
+  "how": "Submit the admission form with PPP ID to the implementing agency (registered home). Homes register with the Department in the prescribed form.",
+  "exclusions": ""
+ },
+ {
+  "id": "SEWA-027",
+  "benefit_short": "Free stay and care in aided senior-citizen homes for those with no means of support.",
+  "benefit": "Grant-in-Aid (GIA) for Senior Citizen Homes (25 beneficiaries)\nAnnual recurring expenditure grants are provided based on the classification of the city (X, Y, or Z), ranging from ₹25,04,355/- (X Category) to ₹24,38,355/- (Z Category).\nGrant-in-Aid (GIA) for Senior Citizen Homes (50 beneficiaries/50 elderly women only)\nAnnual recurring expenditure grants range from ₹42,11,228/- (X Category) to ₹41,12,228/- (Z Category).\nGrant-in-Aid (GIA) for Continuous Care Homes (minimum 20 beneficiaries)\nAnnual recurring expenditure grants range from ₹30,77,310/- (X Category) to ₹30,11,310/- (Z Category).\nNon-Recurring Grant for Senior Citizen Homes (25 indigent)\nA grant of ₹3,09,105/- is admissible every five years, which includes the cost of Closed-Circuit Television (CCTV) cameras and website development charges.\nNon-Recurring Grant for Senior Citizen Homes (50 indigent)\nA grant of ₹4,12,140/- is admissible every five years.\nNon-Recurring Grant for Continuous Care Homes (20 indigent)\nA grant of ₹3,09,105/- is admissible every five years.\nFuneral Expenses\nReimbursement of funeral expenses is provided at ₹10,000/- per person or the actual expenses incurred, whichever is less, in case of the demise of any inmate.\nState Action Plan for Senior Citizens (SAPSrC) Funding\nFinancial support equivalent to 90% of the project cost is provided for admissible programmes proposed under State Action Plans.\n##### *Disbursal Mode, Frequency, and Conditions*\n… (see source for full text)",
+  "elig_text": "##### *For Senior Citizens*\n• The applicant must be a Senior Citizen.\n• The applicant must be one of the following:\n• Indigent, having no sufficient means to maintain himself/herself, as determined by the State Government.\n• Afflicted with Alzheimer's disease/Dementia or seriously ill requiring continuous nursing care, for admittance into Continuous Care Homes.\n##### *For Implementing Agencies (General)*\n• The applicant must be one of the following:\n• State/Union Territory Government.\n• Panchayati Raj Institution (PRI).\n• Urban Local Body (ULB).\n• An Institution or Organization set up by the Government as autonomous/subordinate bodies.\n• A Government Recognized Educational Institution.\n• A recognized youth organization such as Nehru Yuva Kendra Sangathan (NYKS).\n##### *For Implementing Agencies (Non-Governmental Organizations/Voluntary Organizations)*\n• The applicant must be registered under the Societies Registration Act, 1860 (XXI of 1860) or any relevant Act of the State/Union Territory.\n• The applicant must be one of the following:\n• A Public Trust registered under the law for the time being in force.\n• A charitable company licensed under Section 25 of the Companies Act, 1958.\n• Indian Red Cross Society or its branches.\n• Any other public body or institution having a legal status of its own.\n• Any other organization of repute, which may be approved by the Secretary, Department of Social Justice and Empowerment.\n• The applicant (Voluntary Organization) should have been registered for at least two years.\n… (see source for full text)",
+  "docs": [
+   "##### *Organizational/Legal Documents*",
+   "Certified Copy of the Registration Certificate Under Societies Registration Act, 1860 Or Charitable Trust Act Etc",
+   "Non-Governmental Organization Memorandum of Association (MOA)",
+   "Valid Registration Certificate for the Project (License From the District Authorities)",
+   "Copies of Rules, Aims, And Objectives of the Organization",
+   "List of Management/Managing Committee Members",
+   "Valid Managing Committee Details of the Project",
+   "Copy of Permanent Account Number (PAN) Card of the Organization",
+   "Bond Execution, Rule 231(2) & 3 (Required for Implementing Agencies, Not Quasi-Government Institutions, Central Autonomous Organisations, Or Institutions With Government-Approved Budgets)",
+   "##### *Financial and Annual Reporting Documents*",
+   "Annual Report for the Year for Which Grant-In-Aid Is Sought",
+   "Annual Report for Last Two Years (If Non-Governmental Organization)",
+   "… (see source for full text)"
+  ],
+  "how": "[Online] ##### *Step 1: Survey and Notification*\n• The State/Union Territory Government must first conduct a district-wise survey of existing homes and upload the details of Gap Districts or Districts of having insufficient capacity onto the E-anudaan Portal.- If the State/Union Territory Government records that it is unable to establish the Home on its own, the Central Government publishes an open notification inviting applications with wide publicity.\n##### *Step 2: Submission of Proposal*\n• New Proposals: All fresh proposals for project sanction must be submitted online on the E-anudaan portal in the prescribed proforma along with relevant documents within the stipulated timeline.- On-going/Renewal Proposals: Applications for the release of grants must be made in the prescribed proforma along with relevant documents and the Utilization Certificate of expenditure from the previous Financial Year before April 30th each year.\n##### *Step 3: Verification and Approval*\n… (see source for full text)",
+  "exclusions": "• New Mobile Medicare Units shall not be supported under the Integrated Programme for Senior Citizens (IPSrC) scheme.\n• No Grant-in-Aid shall be released for new Physiotherapy Clinics under State Action Plan for Senior Citizens (SAPSrC)."
+ },
+ {
+  "id": "SPT-002",
+  "benefit_short": "Annual scholarship (per year): International – ₹84,000/₹72,000/₹60,000 (Gold/Silver/Bronze); National – ₹60,000/₹48,000/₹36,000; State – ₹42,000/₹36,000/₹30,000. Female…",
+  "benefit": "Annual scholarship (per year): International – ₹84,000/₹72,000/₹60,000 (Gold/Silver/Bronze); National – ₹60,000/₹48,000/₹36,000; State – ₹42,000/₹36,000/₹30,000. Female sportspersons: +₹1,000 per month. | Girl students get an additional ₹1,000 per month; SC sportspersons get ₹18,000 for State-level participation (no medal). Awarded for achievement in the preceding year, for one financial year; Haryana domicile and representation of Haryana required; PPP ID mandatory.",
+  "elig_text": "Target: Senior State, National & International Sports tournament medalist\nEligibility: Domicile of Haryana; enrolled student; achievement in preceding year in eligible games. Family ID income ≤ ₹1.80 lakh (other categories).",
+  "docs": [
+   "PPP Family ID",
+   "Domicile",
+   "Income Certificate (≤₹1.80 lakh)",
+   "Bank account details",
+   "Sports achievement certificates/results",
+   "Academic bonafide proof of being a student",
+   "Self-attested copies"
+  ],
+  "how": "Online – Scholarship Management System (https://haryanakhelcashaward.in/ → Apply For Scholarship).",
+  "exclusions": ""
+ },
+ {
+  "id": "TOUR-001",
+  "benefit_short": "Up to ₹50,000 or half the cost of the yatra, whichever is less, once.",
+  "benefit": "• The financial assistance will be provided up to the extent of ₹50,000/- or 50% of the actual expenditure per person whichever is less.\n• Financial assistance shall be provided to a maximum of 50 (fifty) numbers of pilgrims.",
+  "elig_text": "• The applicant should be a permanent resident of the Haryana State.\n• The applicant/pilgrim should complete the Yatra through the Ministry of External Affairs, Govt. of India and the completion certificate in this regard must be obtained from the Ministry of External Affairs, Govt. of India.\n• The financial assistance shall be given only once to a pilgrim.",
+  "docs": [
+   "Identity proof",
+   "Passport-size photographs",
+   "Attested Copy of the Permanent Residential Certificate (Domicile) of Haryana",
+   "Resident Proof/Address Proof",
+   "Attested Copy of the Yatra Completion Certificate from the Ministry of External Affairs, Govt. of India",
+   "Attested copy of required Visa and Passport",
+   "Declaration from the pilgrim that he/she never claim this Financial Assistance earlier and would not claim it in the future"
+  ],
+  "how": "[Offline] Step 01: A pilgrim who has completed the Kailash Mansarovar Yatra shall submit the application within two months after completion of the Yatra through the Ministry of External Affairs, Govt. of India to the Director of Tourism Department, Haryana.\nStep 02: The application form in the prescribed format (Annexure “A”) shall be required to submit to the Director, along with all the relevant documents.\nStep 03: After scrutiny of the documents received from the pilgrims, the Director of Tourism Department Haryana shall submit the same within 15 (fifteen) days to the Administrative Secretary Government of Haryana, Tourism Department for approval.\nStep 04: Thereafter, the requisite sanction shall be issued for payment for financial assistance through a Demand Draft.\n[Online] Apply for Scheme: Registration Process on Antyodaya-SARAL Portal:\nStep 01: To avail of the benefits of the scheme, the applicant needs to visit Official Portal -Antyodaya-SARAL Portal\nStep 02: If the applicant is not registered on the portal, then he/she gets registered on the portal. \nStep 03: For registration, click on “New User/Register Here” and fill in all the mandatory details i.e. Name, Email ID, Mobile Number & password. Click on ‘Submit’.\nStep 04: Applicant will receive the login ID on their mobile number.\nLogin to Apply for the Scheme:\nStep 01: Visit the Official Portal -Antyodaya-SARAL Portal\n… (see source for full text)",
+  "exclusions": ""
+ },
+ {
+  "id": "WCD-006",
+  "benefit_short": "PMMVY 2.0 (Mission Shakti, from 01-04-2022): first living child ₹5,000 in two instalments – ₹3,000 on pregnancy registration + ≥1 ANC within 6 months of LMP; ₹2,000…",
+  "benefit": "PMMVY 2.0 (Mission Shakti, from 01-04-2022): first living child ₹5,000 in two instalments – ₹3,000 on pregnancy registration + ≥1 ANC within 6 months of LMP; ₹2,000 after birth registration and immunisation up to 14 weeks. Second child ₹6,000 in one instalment only if the child is a girl. Plus JSY on institutional delivery (average ~₹6,000 total for first child). Miscarriage/stillbirth → treated as fresh case.",
+  "elig_text": "Target: PW&LM across Haryana meeting PMMVY conditions.\nEligibility: Pregnant Women & Lactating Mothers for the first living child only (subject to conditions); Under PMMVY 2.0 (Mission Shakti), additional cash incentive for the second child if the child is a girl (as per MoWCD/PIB)- to prevent wage loss.",
+  "docs": [
+   "Means of Verification: MCP(Mother and Child Protection) card entries (ANC, immunization)",
+   "Child Birth Certificate, bank details, Aadhaar/PPP as per portal"
+  ],
+  "how": "Enroll via AWW/ANM/ASHA; verified by field functionaries; processed on PMMVY portal; amount credited to bank account (DBT).",
+  "exclusions": "Regular Govt employees; those getting similar benefits under other law"
+ },
+ {
+  "id": "WCD-012",
+  "benefit_short": "Matrushakti Udyamita (HWDC): collateral-free loan up to ₹5 lakh, 7% interest subvention for 3 years on timely repayment, 3-month moratorium (women 18–60, PPP…",
+  "benefit": "Matrushakti Udyamita (HWDC): collateral-free loan up to ₹5 lakh, 7% interest subvention for 3 years on timely repayment, 3-month moratorium (women 18–60, PPP family income ≤ ₹5 lakh). HWDC Individual Loaning: projects up to ₹1.50 lakh; subsidy 25% (max ₹10,000; SC max ₹25,000); beneficiary share 10%; balance bank loan; applicant income < ₹1.50 lakh.",
+  "elig_text": "Target: Women micro-entrepreneurs; SC women.\nEligibility: HWDC: Haryana women aged 18–55 with family income ≤ ₹3 lakh for bank-linked micro-enterprise loans; HMSY (HSFDC): SC women (BPL/income ≤ ₹3 lakh) for micro-enterprise (boutique, dairy, beauty parlour, shop etc.).",
+  "docs": [
+   "Aadhaar",
+   "caste certificate (HSFDC)",
+   "project report/quotation",
+   "bank consent",
+   "photos"
+  ],
+  "how": "Apply on SARAL (HWDC/HSFDC services) or at District Manager HSFDC/HWDC office → bank sanction → subsidy release.",
+  "exclusions": ""
+ },
+ {
+  "id": "WCD-018",
+  "benefit_short": "Counselling, mediation and protection for women facing domestic violence.",
+  "benefit": "• Counseling and Mediation Support: Victims are provided with trained counselors for psychological support and help in mediation between the victim and the perpetrator if required.",
+  "elig_text": "• The applicant should be a female.\n• The applicant should be a resident of Haryana.",
+  "docs": [
+   "Parivar Pehchan Patra Number",
+   "Signed Application for Grievance"
+  ],
+  "how": "[Online] Registration Process on Antyodaya-SARAL Portal:\nStep 1: Visit the Official Portal: Antyodaya-SARAL Portal.\nStep 2: For registration, click on “New User/Register Here” and fill in all the mandatory details i.e. Name, Email ID, Mobile Number & password. Click on ‘Submit’.\nStep 3: Verify the OTP received in the provided Email and Mobile Number. Alternatively, click on the Verification Link to activate the profile.\nLogin to Apply for the Scheme:\nStep 1: Visit the Official Portal: Antyodaya-SARAL Portal.\nStep 2: The “Sign in here” option is available on the right side of the screen. Fill in the required credentials and click on the ‘Login’ button.\nStep 3: In the opened window, click on “Scheme/Services list” and a list of schemes will appear on the screen.\nStep 4: Now, select the scheme and click on “Apply for Service/Scheme”.\nStep 5: Fill in all the details in the online application form and click on \"Submit\".\nTrack Your Service Online:\n• Track Application/Appeal: Click here. - Track Ticket: Click here.\nTrack Your Service Through SMS:\n… (see source for full text)",
+  "exclusions": ""
+ }
+]

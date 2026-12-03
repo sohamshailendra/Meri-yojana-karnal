@@ -63,6 +63,16 @@ check('index.html references files that exist, and no inline script or style (CS
     var f = m.replace(/'/g, ''); assert(fs.existsSync(path.join(PUB, f)), 'service worker caches missing file ' + f);
   });
 });
+check('site files match data/master.json (run scripts/build-site-data.py after an import)', function () {
+  var M = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'master.json'), 'utf8'));
+  assert.deepStrictEqual(DATA.schemes.map(function (s) { return s.id; }), M.schemes.map(function (s) { return s.id; }), 'scheme list differs from data/master.json');
+  assert.strictEqual(DATA.meta.built, M.meta.built, 'public/data.json was built from an older master');
+  var en = JSON.parse(read('text-en.json')), hi = JSON.parse(read('text-hi.json'));
+  M.schemes.forEach(function (s) {
+    ['benefit', 'how', 'elig_text'].forEach(function (k) { if (s[k]) assert.strictEqual(en[s.id] && en[s.id][k], s[k], s.id + ': text-en.json ' + k + ' out of date'); });
+    if (hi[s.id] && hi[s.id].docs) assert.strictEqual(hi[s.id].docs.length, s.docs.length, s.id + ': Hindi documents list has a different length');
+  });
+});
 check('engine snapshot unchanged', function () {
   var r = require('child_process').spawnSync(process.execPath, [path.join(__dirname, 'engine.test.js')], { encoding: 'utf8' });
   assert.strictEqual(r.status, 0, r.stdout + r.stderr);
