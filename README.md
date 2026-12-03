@@ -1,6 +1,6 @@
 # Meri Yojana – Karnal • मेरी योजना – करनाल
 
-Bilingual (हिन्दी / English) scheme finder for District Karnal. Citizens answer about six questions and see the
+Bilingual (हिन्दी / English) scheme finder for District Karnal. Citizens answer five to eleven questions and see the
 Central and Haryana Government schemes they are eligible for, the ones to check, one next step per scheme and a
 documents checklist. Nothing is saved or sent anywhere: all matching runs in the browser.
 
