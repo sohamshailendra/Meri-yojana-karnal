@@ -31,7 +31,7 @@ var P = {
   dis70:            { types: ['Individual','Household'], gender: 'T', age: 25, cats: ['SC'], income: 'i1', occ: ['none'], dis: 'd4', events: ['none'], res: 'r4' },
   new_resident:     { types: ['Individual','Household'], gender: 'F', age: 35, cats: ['GEN'], income: 'i2', occ: ['none'], dis: 'none', events: ['none'], res: 'r0' },
   every_event:      { types: ['Individual','Household'], gender: 'F', age: 45, cats: ['GEN'], income: 'i2', occ: ['none'], dis: 'none',
-                      events: ['birth','marriage','death','accident','diagnosis','acid','widow','child_care','shelter','victim','unemployed','family_planning','freedom','kashmiri','padma','widower','pilgrim','silicosis','bonded','police_ward'], res: 'r4' },
+                      events: ['birth','marriage','death','accident','diagnosis','acid','widow','child_care','shelter','victim','unemployed','family_planning','freedom','kashmiri','padma','widower','pilgrim','silicosis','bonded','police_ward','overseas','artist','samaritan'], res: 'r4' },
   every_category:   { types: ['Individual','Household'], gender: 'F', age: 45, cats: ['SC','BC-A','BC-B','DNT','ST','MINORITY','EWS','BPL','AAY'], income: 'i1', occ: ['none'], dis: 'none', events: ['none'], res: 'r4' },
   every_occ:        { types: ['Student','Individual','Household','Worker','Farmer','Enterprise'], gender: 'M', age: 30, cats: ['GEN'], income: 'i3',
                       occ: ['bocw','hlwb','unorganised','farmer','livestock','dairy_coop','fish','sports','shg','entrepreneur','jobseeker','journalist','vendor','artisan','exserviceman','esm_child','defence','tree_owner','safai'], cls: 'ug', dis: 'none', events: ['none'], res: 'r4' },
@@ -64,15 +64,30 @@ var P = {
   pilgrim_sc:       { types: ['Individual','Household'], gender: 'M', age: 58, cats: ['SC'], income: 'i2', occ: ['none'], dis: 'none', events: ['pilgrim'], res: 'r4' },
   war_widow:        { types: ['Individual','Household'], gender: 'F', age: 80, cats: ['GEN'], income: 'i1', occ: ['exserviceman'], dis: 'none', events: ['marriage'], res: 'r4' },
   disabled_adult:   { types: ['Individual','Household','Student'], gender: 'M', age: 26, cats: ['GEN'], income: 'i2', occ: ['none'], cls: 'ug', dis: 'd3', events: ['none'], res: 'r4' },
-  senior_no_support: { types: ['Individual','Household'], gender: 'F', age: 70, cats: ['GEN'], income: 'i1', occ: ['none'], dis: 'none', events: ['shelter'], res: 'r4' }
+  senior_no_support: { types: ['Individual','Household'], gender: 'F', age: 70, cats: ['GEN'], income: 'i1', occ: ['none'], dis: 'none', events: ['shelter'], res: 'r4' },
+  startup_owner:    { types: ['Enterprise'], gender: 'M', age: 30, cats: ['GEN'], income: 'i5', occ: ['entrepreneur'], dis: 'none', events: ['none'], res: 'r4' },
+  sc_enterprise:    { types: ['Enterprise','Individual','Household'], gender: 'F', age: 35, cats: ['SC'], income: 'i4', occ: ['entrepreneur'], dis: 'none', events: ['none'], res: 'r4' },
+  weaver_artisan:   { types: ['Individual','Household'], gender: 'F', age: 40, cats: ['BC-A','BPL'], income: 'i1', occ: ['artisan'], dis: 'none', events: ['none'], res: 'r4' },
+  emigrant_worker:  { types: ['Individual','Household'], gender: 'M', age: 27, cats: ['GEN'], income: 'i3', occ: ['none'], dis: 'none', events: ['overseas'], res: 'r4' },
+  veteran_artist:   { types: ['Individual','Household'], gender: 'M', age: 66, cats: ['GEN'], income: 'i1', occ: ['none'], dis: 'none', events: ['artist'], res: 'r4' },
+  capf_ward_ug:     { types: ['Student'], gender: 'F', age: 19, cats: ['GEN'], income: 'i3', occ: ['none'], cls: 'ug', dis: 'none', events: ['police_ward'], res: 'r4' },
+  jobseeker_youth:  { types: ['Individual','Household'], gender: 'M', age: 22, cats: ['EWS'], income: 'i3', occ: ['jobseeker'], dis: 'none', events: ['none'], res: 'r4' }
 };
 
-/* Walk the adaptive flow exactly as the page does, answering from the profile. */
+var SERVICE = { exserviceman: 1, esm_child: 1, defence: 1 }, LIFE = { birth: 1, marriage: 1, death: 1, accident: 1, diagnosis: 1, acid: 1 };
+/* Walk the adaptive flow exactly as the page does, answering from the profile. A profile lists category,
+   occupation and events in one array each; the walker splits them over the two screens each is asked on. */
 function run(full) {
   var ans = { types: full.types }, asked = [], seq = [], q;
   while ((q = E.nextQuestion(S, ans, asked)).next) {
     var k = q.next; asked.push(k); seq.push(k);
     if (k === 'about') { ans.gender = full.gender; ans.age = full.age; ans.about_done = true; ans.dis = full.dis; } // the page asks disability with gender and age
+    else if (k === 'economic') { var e = (full.cats || []).filter(function (c) { return E.ECON[c]; }); ans.econ = e.length ? e : ['none']; }
+    else if (k === 'category') { var c = (full.cats || []).filter(function (x) { return !E.ECON[x]; }); ans.cats = c.length ? c : ['GEN']; }
+    else if (k === 'service') { var sv = (full.occ || []).filter(function (o) { return SERVICE[o]; }); ans.service = sv.length ? sv : ['none']; }
+    else if (k === 'occupation') { var w = (full.occ || []).filter(function (o) { return !SERVICE[o]; }); ans.occ = w.length ? w : ['none']; }
+    else if (k === 'situation') { var si = (full.events || []).filter(function (x) { return !LIFE[x]; }); ans.situ = si.length ? si : ['none']; }
+    else if (k === 'event') { var ev = (full.events || []).filter(function (x) { return LIFE[x]; }); ans.events = ev.length ? ev : ['none']; }
     else ans[KEY[k]] = full[KEY[k]];
   }
   var R = E.results(S, ans, q.skipped), out = {};

@@ -696,6 +696,452 @@
   "DC-010": {
    "name_hi": "परिवार पहचान पत्र (PPP / फैमिली ID) – नामांकन, सुधार, आय सत्यापन एवं शिकायत",
    "benefit_short": "The 8-character Family ID needed for most State schemes; make it or correct it here."
+  },
+  "CEN-002": {
+   "name_hi": "राष्ट्रीय पुरस्कार एवं सम्मान – नामांकन (सारांश)",
+   "benefit_short": "Medal or citation, often with a cash prize; several awards are nominated through the Deputy Commissioner."
+  },
+  "AGR-026": {
+   "name_hi": "नवाचार एवं कृषि-उद्यमिता कार्यक्रम (RKVY)",
+   "benefit_short": "Grant up to ₹5 lakh (pre-seed) and ₹25 lakh (seed stage) with incubation for agri start-ups.",
+   "btype": "Enterprise",
+   "occ": [
+    "entrepreneur"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "AGR-027": {
+   "name_hi": "एग्रीश्योर – स्टार्टअप एवं ग्रामीण उद्यमों के लिए कृषि कोष",
+   "benefit_short": "Equity investment up to ₹25 crore in agri and rural start-ups.",
+   "occ": [
+    "entrepreneur"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "AGR-028": {
+   "name_hi": "कृषि विपणन अवसंरचना (AMI)",
+   "benefit_short": "Subsidy on godowns, storage and farm-produce marketing infrastructure.",
+   "age_min": null
+  },
+  "AGR-029": {
+   "name_hi": "राष्ट्रीय कृषि बाज़ार (e-NAM)",
+   "benefit_short": "Sell produce online to buyers across India with open price discovery and direct payment.",
+   "occ": [
+    "farmer"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "HLTH-014": {
+   "name_hi": "प्रधानमंत्री भारतीय जनऔषधि परियोजना",
+   "benefit_short": "Incentive up to ₹5 lakh and margins for opening a Jan Aushadhi medicine store.",
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "HLTH-015": {
+   "name_hi": "राह-वीर योजना (गुड समैरिटन) – सड़क दुर्घटना के घायल को अस्पताल पहुँचाने पर पुरस्कार",
+   "benefit_short": "₹25,000 for each accident to the person who takes a seriously injured victim to hospital in the golden hour.",
+   "special": [
+    "samaritan"
+   ],
+   "events": []
+  },
+  "DIC-038": {
+   "name_hi": "APEDA की कृषि एवं प्रसंस्कृत खाद्य निर्यात संवर्धन योजना",
+   "benefit_short": "Assistance to APEDA-registered exporters for export infrastructure, quality and market development.",
+   "occ": [
+    "entrepreneur"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "DIC-039": {
+   "name_hi": "स्टार्टअप इंडिया – DPIIT मान्यता प्राप्त स्टार्टअप को सहायता",
+   "benefit_short": "Credit guarantee on loans and seed funding for recognised start-ups.",
+   "btype": "Enterprise",
+   "cat_raw": "Any",
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "DIC-040": {
+   "name_hi": "निर्यातकों के लिए DGFT निर्यात योजनाएँ",
+   "benefit_short": "Duty-free import of inputs (Advance Authorisation) and of capital goods (EPCG) for exporters.",
+   "btype": "Enterprise",
+   "cat_raw": "Any",
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "DIC-041": {
+   "name_hi": "नेशनल SC-ST हब – SC/ST स्वामित्व वाले सूक्ष्म एवं लघु उद्यमों को प्रतिपूर्ति",
+   "benefit_short": "Refund of bank charges, loan processing fee, testing fee and membership fees.",
+   "btype": "Enterprise",
+   "cat_raw": "SC / ST",
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "DIC-042": {
+   "name_hi": "सूक्ष्म एवं लघु उद्यमों के लिए NSIC योजनाएँ",
+   "benefit_short": "Help with tenders, raw material on credit, and single-point registration for government purchase.",
+   "btype": "Enterprise",
+   "cat_raw": "Any",
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "DIC-043": {
+   "name_hi": "MSME इनोवेटिव योजना – डिज़ाइन, IPR एवं इनक्यूबेशन",
+   "benefit_short": "Grants for design work, patents and trademarks, and incubation of new ideas.",
+   "btype": "Enterprise",
+   "cat_raw": "Any",
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "DIC-044": {
+   "name_hi": "उद्यमिता एवं कौशल विकास कार्यक्रम (ESDP)",
+   "benefit_short": "Free entrepreneurship and skill training for those who want to start a business.",
+   "btype": "Individual",
+   "occ": [
+    "entrepreneur",
+    "jobseeker"
+   ],
+   "age_max": null
+  },
+  "DIC-045": {
+   "name_hi": "खादी ग्रामोद्योग विकास योजना – KVIC",
+   "benefit_short": "Tools, training and marketing support for khadi and village-industry artisans.",
+   "btype": "Individual",
+   "cat_raw": "Any",
+   "occ": [
+    "artisan",
+    "entrepreneur"
+   ]
+  },
+  "DIC-046": {
+   "name_hi": "MSME निर्यातकों के लिए अंतरराष्ट्रीय सहयोग योजना",
+   "benefit_short": "Refund of costs for trade fairs abroad and for first-time exporters.",
+   "btype": "Enterprise",
+   "cat_raw": "Any",
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "DIC-048": {
+   "name_hi": "हथकरघा बुनकर एवं हस्तशिल्प कारीगर – वस्त्र मंत्रालय",
+   "benefit_short": "Insurance, help in hardship, Weaver MUDRA loan and children's scholarship for card-holding artisans.",
+   "btype": "Individual",
+   "cat_raw": "Any",
+   "occ": [
+    "artisan"
+   ]
+  },
+  "LDM-009": {
+   "name_hi": "डाकघर लघु बचत योजनाएँ",
+   "benefit_short": "Savings accounts, recurring and time deposits, monthly income and senior-citizen schemes at the post office.",
+   "btype": "Individual",
+   "cat_raw": "Any"
+  },
+  "EDU-028": {
+   "name_hi": "दीन दयाल स्पर्श योजना (डाक टिकट संग्रह छात्रवृत्ति)",
+   "benefit_short": "₹6,000 a year for Class 6–9 students who are members of a school philately club.",
+   "cls": [
+    "c6",
+    "c7",
+    "c8",
+    "c9"
+   ],
+   "age_min": null
+  },
+  "EDU-029": {
+   "name_hi": "CBSE मेरिट छात्रवृत्ति – एकल बालिका",
+   "benefit_short": "₹500 a month in Class 11 and 12 for a single girl child with 60% or more in CBSE Class 10.",
+   "cls": [
+    "c11",
+    "c12"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "IPR-003": {
+   "name_hi": "विभिन्न सांस्कृतिक क्षेत्रों में युवा कलाकारों को छात्रवृत्ति",
+   "benefit_short": "₹5,000 a month for two years for advanced training in music, dance, theatre or art.",
+   "btype": "Individual",
+   "special": [
+    "artist"
+   ]
+  },
+  "IPR-004": {
+   "name_hi": "संस्कृति के क्षेत्र में उत्कृष्ट व्यक्तियों को वरिष्ठ/कनिष्ठ फ़ेलोशिप",
+   "benefit_short": "Fellowship of ₹20,000 a month (senior) or ₹10,000 a month (junior) for two years.",
+   "btype": "Individual",
+   "special": [
+    "artist"
+   ]
+  },
+  "IPR-005": {
+   "name_hi": "वयोवृद्ध कलाकारों को वित्तीय सहायता योजना",
+   "benefit_short": "₹6,000 a month to artists and writers aged 60 or more with small income.",
+   "special": [
+    "artist"
+   ]
+  },
+  "SAI-012": {
+   "name_hi": "अग्निपथ योजना",
+   "benefit_short": "Four years of service in the armed forces with a monthly package and a Seva Nidhi amount at the end.",
+   "occ": [
+    "jobseeker"
+   ]
+  },
+  "DC-011": {
+   "name_hi": "भारतीय समुदाय कल्याण कोष (ICWF)",
+   "benefit_short": "Help through the Indian mission for Indians in distress abroad, including return travel.",
+   "special": [
+    "overseas"
+   ]
+  },
+  "DC-012": {
+   "name_hi": "प्रवासी भारतीय बीमा योजना",
+   "benefit_short": "Insurance cover of ₹10 lakh for emigrant workers on accidental death or permanent disability.",
+   "special": [
+    "overseas"
+   ]
+  },
+  "DC-013": {
+   "name_hi": "प्रधानमंत्री छात्रवृत्ति योजना – केंद्रीय सशस्त्र पुलिस बल एवं असम राइफल्स के आश्रित",
+   "benefit_short": "₹3,000 a month for girls and ₹2,500 for boys in a first professional degree.",
+   "cls": [
+    "ug",
+    "pg"
+   ],
+   "special": [
+    "police_ward"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "DC-014": {
+   "name_hi": "प्रधानमंत्री छात्रवृत्ति योजना – रेलवे सुरक्षा बल (RPF) के आश्रित",
+   "benefit_short": "₹3,000 a month for girls and ₹2,500 for boys in a first professional degree.",
+   "cls": [
+    "ug",
+    "pg"
+   ],
+   "special": [
+    "police_ward"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "DC-015": {
+   "name_hi": "स्वतंत्रता सैनिक सम्मान पेंशन योजना",
+   "benefit_short": "Monthly pension of ₹30,000 or more to freedom fighters and their dependants.",
+   "btype": "Individual",
+   "special": [
+    "freedom"
+   ],
+   "age_min": null
+  },
+  "SEWA-029": {
+   "name_hi": "दिव्यांगजनों के कौशल विकास की राष्ट्रीय कार्य योजना",
+   "benefit_short": "Free vocational training for persons with 40% or more disability."
+  },
+  "SEWA-030": {
+   "name_hi": "दिव्यांगजन कौशल योजना",
+   "benefit_short": "Free skill training suited to each kind of disability, with help in finding work."
+  },
+  "SEWA-031": {
+   "name_hi": "दिव्यांगजनों के लिए राष्ट्रीय निधि से वित्तीय सहायता",
+   "benefit_short": "Support for exhibitions of products made by persons with disabilities and for sports and fine-arts events.",
+   "age_min": null
+  },
+  "SEWA-034": {
+   "name_hi": "प्रधानमंत्री विरासत का संवर्धन (PM VIKAS)",
+   "benefit_short": "Skill training, schooling support and women's leadership training for minority communities.",
+   "cat_raw": "Minority"
+  },
+  "SEWA-035": {
+   "name_hi": "GST रियायत प्रमाणपत्र योजना (अस्थि दिव्यांग)",
+   "benefit_short": "Certificate for a GST concession on buying a car, for persons with 40% or more orthopaedic disability."
+  },
+  "LAB-006": {
+   "name_hi": "कर्मचारी पेंशन योजना (EPS)",
+   "benefit_short": "Monthly pension from age 58 for EPF members with at least 10 years of service.",
+   "occ": [
+    "hlwb"
+   ]
+  },
+  "LAB-007": {
+   "name_hi": "व्यापारियों एवं स्वरोज़गार वालों के लिए राष्ट्रीय पेंशन योजना",
+   "benefit_short": "Assured pension of ₹3,000 a month after 60 for small traders who join between 18 and 40.",
+   "btype": "Individual",
+   "occ": [
+    "vendor",
+    "entrepreneur"
+   ]
+  },
+  "EMP-006": {
+   "name_hi": "SC/ST के लिए राष्ट्रीय करियर सेवा केंद्र",
+   "benefit_short": "Career guidance, typing and shorthand practice and coaching for SC/ST jobseekers.",
+   "btype": "Individual",
+   "cat_raw": "SC / ST",
+   "occ": [
+    "jobseeker"
+   ]
+  },
+  "EMP-007": {
+   "name_hi": "प्रधानमंत्री इंटर्नशिप योजना",
+   "benefit_short": "12-month internship in a top company with ₹5,000 a month and a one-time ₹6,000.",
+   "btype": "Individual",
+   "occ": [
+    "jobseeker"
+   ]
+  },
+  "EMP-008": {
+   "name_hi": "फ़्यूचरस्किल्स प्राइम प्रोत्साहन कार्यक्रम",
+   "benefit_short": "Part of the course fee paid back after completing an approved IT course.",
+   "occ": [
+    "jobseeker"
+   ],
+   "age_min": null
+  },
+  "ITI-009": {
+   "name_hi": "शिल्पकार प्रशिक्षण योजना (CTS)",
+   "benefit_short": "Trade training of six months to two years at an ITI with a national trade certificate.",
+   "occ": [
+    "jobseeker"
+   ]
+  },
+  "DWO-019": {
+   "name_hi": "अनुसूचित जातियों के लिए ऋण वृद्धि गारंटी योजना",
+   "benefit_short": "Guarantee cover on bank loans from ₹15 lakh to ₹5 crore for SC entrepreneurs.",
+   "btype": "Enterprise",
+   "occ": [
+    "entrepreneur"
+   ],
+   "age_min": null
+  },
+  "DWO-020": {
+   "name_hi": "अम्बेडकर सामाजिक नवाचार एवं इनक्यूबेशन मिशन (ASIIM)",
+   "benefit_short": "Equity support up to ₹30 lakh over three years for innovative ideas of SC students.",
+   "cat_raw": "SC",
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "DWO-021": {
+   "name_hi": "पीएम-यशस्वी – OBC, EBC एवं DNT विद्यार्थियों के लिए टॉप क्लास शिक्षा",
+   "benefit_short": "Fees, hostel and books for top-class school and college education.",
+   "btype": "Student",
+   "cat_raw": "BC / EWS / DNT"
+  },
+  "DWO-022": {
+   "name_hi": "विमुक्त, घुमंतू एवं अर्ध-घुमंतू जनजातियों का आर्थिक सशक्तिकरण – शैक्षिक सशक्तिकरण",
+   "benefit_short": "Coaching fee paid for competitive examinations.",
+   "cat_raw": "DNT",
+   "income_cap": 250000
+  },
+  "DWO-023": {
+   "name_hi": "श्रेष्ठ – लक्षित क्षेत्रों के हाई स्कूल विद्यार्थियों के लिए आवासीय शिक्षा",
+   "benefit_short": "School and hostel fees in good private residential schools, from ₹1,00,000 a year in Class 9.",
+   "cat_raw": "SC",
+   "cls": [
+    "c9",
+    "c10",
+    "c11",
+    "c12"
+   ],
+   "income_cap": 250000
+  },
+  "DWO-024": {
+   "name_hi": "अनुसूचित जातियों के लिए वेंचर कैपिटल फंड",
+   "benefit_short": "Finance from ₹10 lakh to ₹15 crore for companies owned by SC entrepreneurs.",
+   "btype": "Enterprise",
+   "occ": [
+    "entrepreneur"
+   ],
+   "age_min": null
+  },
+  "DWO-025": {
+   "name_hi": "विश्वास – SC/OBC स्वयं सहायता समूहों एवं व्यक्तियों के ऋण पर ब्याज छूट",
+   "benefit_short": "5% a year interest subvention on loans up to ₹2 lakh (individual) or ₹4 lakh (self-help group).",
+   "cat_raw": "SC / BC"
+  },
+  "DWO-026": {
+   "name_hi": "सफ़ाई एवं जोखिम भरे कार्य में लगे व्यक्तियों के बच्चों को प्री-मैट्रिक छात्रवृत्ति",
+   "benefit_short": "₹110 a month for day scholars and ₹700 a month for hostellers, Class 1 to 10.",
+   "occ": [
+    "safai"
+   ],
+   "cls": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10"
+   ],
+   "age_min": null
+  },
+  "FCS-005": {
+   "name_hi": "पहल – LPG पर प्रत्यक्ष लाभ अंतरण (DBT)",
+   "benefit_short": "The LPG subsidy comes straight into the bank account.",
+   "btype": "Household",
+   "age_min": null,
+   "age_max": null
+  },
+  "SPT-006": {
+   "name_hi": "अंतरराष्ट्रीय खेल स्पर्धाओं के पदक विजेताओं एवं प्रशिक्षकों को नकद प्रोत्साहन",
+   "benefit_short": "Cash award for medals won at international sports events.",
+   "occ": [
+    "sports"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "SPT-007": {
+   "name_hi": "राष्ट्रीय युवा कोर (NYC)",
+   "benefit_short": "Honorarium of ₹5,000 a month for up to two years of volunteer work, for youth who passed Class 10.",
+   "occ": [
+    "jobseeker"
+   ]
+  },
+  "SPT-008": {
+   "name_hi": "खेलो इंडिया योजना – खेल प्रतियोगिताएँ एवं प्रतिभा विकास",
+   "benefit_short": "Khelo India games every year and training support for selected young players.",
+   "occ": [
+    "sports"
+   ]
+  },
+  "TOUR-004": {
+   "name_hi": "इनक्रेडिबल इंडिया बेड एंड ब्रेकफ़ास्ट प्रतिष्ठान",
+   "benefit_short": "Official Silver or Gold classification for a home that takes paying guests.",
+   "btype": "Enterprise",
+   "occ": [
+    "entrepreneur"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "HED-015": {
+   "name_hi": "कॉलेज एवं विश्वविद्यालय विद्यार्थियों के लिए UGC / AICTE छात्रवृत्तियाँ",
+   "benefit_short": "Postgraduate and technical scholarships applied for on the national scholarship portals.",
+   "btype": "Student",
+   "cat_raw": "Any",
+   "cls": [
+    "ug",
+    "pg",
+    "phd"
+   ]
   }
  },
  "slabs": {
@@ -846,17 +1292,6 @@
    },
    "why": "Sheet listed three conflicting rates (₹1,250 / ₹1,500 / ₹1,700). The department page states ₹1,700.",
    "source": "socialjusticehry.gov.in/financial-assistance-to-kasmiri-migrants-families-schemes/ (opened 02-12-2026)"
-  },
-  {
-   "id": "SCI-002",
-   "set": {
-    "benefit_short": "₹4,000 per month in years 1 to 3 and ₹6,000 per month in years 4 and 5, plus a one-time mentorship grant.",
-    "link": "https://harchhatravratti.highereduhry.ac.in",
-    "note": "Applications for 2026-27 are open on the Har-Chhatravratti portal from 12-11-2026 to 12-01-2027.",
-    "note_hi": "2026-27 के आवेदन हर-छात्रवृत्ति पोर्टल पर 12-11-2026 से 12-01-2027 तक खुले हैं।"
-   },
-   "why": "Sheet had no amount ('to be confirmed').",
-   "source": "harchhatravratti.highereduhry.ac.in/Notices/POSEGuidelinesandAnnesures2026.pdf (opened 02-12-2026)"
   },
   {
    "id": "EDU-006",

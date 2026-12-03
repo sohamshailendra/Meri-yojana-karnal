@@ -15,9 +15,20 @@
   var DIS_BANDS = { none: null, d1: [1, 40], d2: [40, 60], d3: [60, 70], d4: [70, 101] };
   var RES_BANDS = { r0: [0, 1], r1: [1, 3], r2: [3, 5], r3: [5, 15], r4: [15, 200] };
   var SOFT_EVENTS = { admission: 1, retirement: 1 };
-  var MAX_SCREENS = 8;
-  // Order after "Who is this for?". If the path is long, the last ones are skipped (-> Check).
-  var ORDER = ['about', 'category', 'income', 'occupation', 'class', 'disability', 'event', 'residence'];
+  var MAX_SCREENS = 12;
+  /* Order after "Who is this for?". A question is asked only while some scheme still open to the
+     person depends on it, so most people see fewer. If a path is longer than MAX_SCREENS the last
+     ones are skipped (-> Check).
+     Three subjects are asked on two screens each, so that no screen carries a long list:
+       category  (social: SC, BC, DNT, ST, minority)   + economic  (BPL / AAY card, EWS)
+       occupation (the work a person does)              + service   (armed forces family)
+       event     (something that happened recently)     + situation (a standing special situation) */
+  var ORDER = ['about', 'category', 'economic', 'income', 'occupation', 'service', 'class', 'disability', 'event', 'situation', 'residence'];
+  var ECON = { BPL: 1, AAY: 1, EWS: 1 };
+  var SERVICE = { exserviceman: 1, esm_child: 1, defence: 1 };
+  function part(list, set, inside) { return (list || []).filter(function (x) { return !!set[x] === inside; }); }
+  function specials(s) { return s.special || []; }
+  function lifeEvents(s) { return (s.events || []).filter(function (e) { return !SOFT_EVENTS[e]; }); }
 
   function hardEvents(s) { return (s.events || []).filter(function (e) { return !SOFT_EVENTS[e]; }).concat(s.special || []); }
   function inter(a, b) { for (var i = 0; i < a.length; i++) if (b.indexOf(a[i]) >= 0) return true; return false; }
@@ -57,12 +68,17 @@
     // category
     var c = s.cat || { any: true, tokens: [], other: [] };
     if (!c.any && (c.tokens.length || c.other.length)) {
-      if (ans.cats) {
-        if (ans.cats.indexOf('UNK') >= 0) chk('cat_unknown', s.cat_raw);
-        else if (!catMatch(ans.cats, c.tokens)) {
-          if (c.other.length) chk('cat_other', s.cat_raw); else no = true;
-        }
-      } else if (skipped.category) chk('notasked_cat', s.cat_raw);
+      // social tokens are answered on the category screen, BPL / AAY / EWS on the economic screen
+      var soc = part(c.tokens, ECON, false), eco = part(c.tokens, ECON, true);
+      var person = (ans.cats || []).concat(ans.econ || []);
+      var legacy = ans.cats && !ans.econ && inter(ans.cats, ['BPL', 'AAY', 'EWS']);   // answers saved before the screens were split
+      var socOpen = (soc.length || c.other.length) && !ans.cats, ecoOpen = eco.length && !ans.econ && !legacy;
+      if (catMatch(person, c.tokens)) { /* fits */ }
+      else if ((socOpen && !skipped.category) || (ecoOpen && !skipped.economic)) { /* still to be asked */ }
+      else if (socOpen || ecoOpen) chk('notasked_cat', s.cat_raw);
+      else if (person.indexOf('UNK') >= 0) chk('cat_unknown', s.cat_raw);
+      else if (c.other.length) chk('cat_other', s.cat_raw);
+      else no = true;
     }
     if (c.note) chk('cat_note', c.note);
     // income
@@ -76,8 +92,15 @@
     }
     // occupation
     if (s.occ && s.occ.length) {
-      if (ans.occ) { if (!inter(ans.occ, s.occ)) no = true; }
-      else if (skipped.occupation) chk('notasked_occ', s.occ_raw);
+      // the work a person does is one screen, an armed-forces family another
+      var work = part(s.occ, SERVICE, false), serv = part(s.occ, SERVICE, true);
+      var mine = (ans.occ || []).concat(ans.service || []);
+      var legacyOcc = ans.occ && !ans.service && inter(ans.occ, ['exserviceman', 'esm_child', 'defence']);
+      var workOpen = work.length && !ans.occ, servOpen = serv.length && !ans.service && !legacyOcc;
+      if (inter(mine, s.occ)) { /* fits */ }
+      else if ((workOpen && !skipped.occupation) || (servOpen && !skipped.service)) { /* still to be asked */ }
+      else if (workOpen || servOpen) chk('notasked_occ', s.occ_raw);
+      else no = true;
     }
     // class / course – only for Student schemes
     if (s.btype === 'Student' && s.cls && s.cls.length && s.cls.length < LEVELS.length) {
@@ -105,8 +128,9 @@
     // life events
     var he = hardEvents(s);
     if (he.length) {
-      if (ans.events && inter(ans.events, he)) {
-        if (s.window_days && ans.events.some(function (x) { return (s.events || []).indexOf(x) >= 0; })) windowNote = s.window_raw;
+      var happened = (ans.events || []).concat(ans.situ || []);
+      if (inter(happened, he)) {
+        if (s.window_days && happened.some(function (x) { return (s.events || []).indexOf(x) >= 0; })) windowNote = s.window_raw;
       } else eventPending = true;
     }
     // exclusions the app cannot test
@@ -115,7 +139,8 @@
     (s.gaps || []).forEach(function (g) {
       if (g.report_only) return;
       if (g.key === 'category') {
-        if (ans.cats && ans.cats.indexOf('UNK') < 0 && inter(ans.cats.concat(expandBC(ans.cats)), g.hint || [])) return;
+        var pc = (ans.cats || []).concat(ans.econ || []);
+        if (pc.length && pc.indexOf('UNK') < 0 && inter(pc.concat(expandBC(pc)), g.hint || [])) return;
         chk('gap', g.text); return;
       }
       if (g.key === 'disability') { if (ans.dis && ans.dis !== 'none' && ans.dis !== 'UNK') return; chk('gap', g.text); return; }
@@ -153,8 +178,11 @@
     about: function (C) { return C.some(function (s) { return s.gender !== 'Any' || s.age_min != null || s.age_max != null ||
         (s.slabs || []).some(function (x) { return x.gender && x.gender !== 'Any'; }) ||
         (s.gaps || []).some(function (g) { return g.key === 'gender'; }); }); },
-    category: function (C) { return C.some(function (s) { return (s.cat && !s.cat.any && (s.cat.tokens.length || s.cat.other.length)) ||
+    category: function (C) { return C.some(function (s) { return (s.cat && !s.cat.any && (part(s.cat.tokens, ECON, false).length || s.cat.other.length)) ||
         (s.gaps || []).some(function (g) { return g.key === 'category'; }); }); },
+    economic: function (C) { return C.some(function (s) { return s.cat && !s.cat.any && part(s.cat.tokens, ECON, true).length > 0; }); },
+    service: function (C) { return serviceOptions(C).length > 0; },
+    situation: function (C) { return situationOptions(C).length > 0; },
     income: function (C) { return C.some(function (s) { return s.income_cap != null; }); },
     occupation: function (C) { return occOptions(C).length > 0; },
     'class': function (C, ans) { return ans.types && ans.types.indexOf('Student') >= 0 &&
@@ -168,16 +196,27 @@
   var ANSWERED = {
     about: function (a) { return !!a.about_done; }, category: function (a) { return !!a.cats; }, income: function (a) { return !!a.income; },
     occupation: function (a) { return !!a.occ; }, 'class': function (a) { return !!a.cls; }, disability: function (a) { return !!a.dis; },
-    event: function (a) { return !!a.events; }, residence: function (a) { return !!a.res; }
+    event: function (a) { return !!a.events; }, residence: function (a) { return !!a.res; },
+    economic: function (a) { return !!a.econ; }, service: function (a) { return !!a.service; }, situation: function (a) { return !!a.situ; }
   };
   function occOptions(C) {
     var seen = {}, out = [];
-    C.forEach(function (s) { (s.occ || []).forEach(function (o) { if (!seen[o]) { seen[o] = 1; out.push(o); } }); });
+    C.forEach(function (s) { part(s.occ, SERVICE, false).forEach(function (o) { if (!seen[o]) { seen[o] = 1; out.push(o); } }); });
+    return out;
+  }
+  function serviceOptions(C) {
+    var seen = {}, out = [];
+    C.forEach(function (s) { part(s.occ, SERVICE, true).forEach(function (o) { if (!seen[o]) { seen[o] = 1; out.push(o); } }); });
+    return out;
+  }
+  function situationOptions(C) {
+    var seen = {}, out = [];
+    C.forEach(function (s) { specials(s).forEach(function (e) { if (!seen[e]) { seen[e] = 1; out.push(e); } }); });
     return out;
   }
   function eventOptions(C) {
     var seen = {}, out = [];
-    C.forEach(function (s) { hardEvents(s).forEach(function (e) { if (!seen[e]) { seen[e] = 1; out.push(e); } }); });
+    C.forEach(function (s) { lifeEvents(s).forEach(function (e) { if (!seen[e]) { seen[e] = 1; out.push(e); } }); });
     return out;
   }
   /* asked: array of question ids already answered (not counting 'types').
@@ -236,7 +275,7 @@
 
   var API = { LEVELS: LEVELS, INCOME_BANDS: INCOME_BANDS, MAX_SCREENS: MAX_SCREENS, ORDER: ORDER,
     evaluate: evaluate, specificity: specificity, nextQuestion: nextQuestion, remainingEstimate: remainingEstimate,
-    results: results, occOptions: occOptions, eventOptions: eventOptions, candidates: candidates,
+    results: results, occOptions: occOptions, eventOptions: eventOptions, serviceOptions: serviceOptions, situationOptions: situationOptions, ECON: ECON, candidates: candidates,
     docsChecklist: docsChecklist, hardEvents: hardEvents };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.YojanaEngine = API;
 })(this);

@@ -7,7 +7,8 @@ Needs openpyxl (pip install openpyxl). Use this when the district's yojana_kit i
 scripts/import-export.js still takes the kit's schemes.json.
 
 What it does
-  * Reads the "Schemes Master" sheet. A row goes on the site when Citizen-facing = Y, its Status is
+  * Reads the "District Admin – Processable" sheet (schemes an office in the district can process;
+    the "Schemes Master" sheet if the workbook has no such sheet). A row goes on the site when Citizen-facing = Y, its Status is
     not Superseded / Discontinued and its online verification is not "Searched – not found" or
     "Searched – discontinued". Rows with a Parent ID become slabs of their parent.
   * A scheme already in data.json whose sheet text is unchanged is carried over as it is, so the
@@ -38,6 +39,8 @@ RAW = {  # data.json key -> sheet column
 NUM = {'age_min': 'Min age', 'age_max': 'Max age', 'income_cap': 'Income cap (₹ p.a.)',
        'res_years': 'Residence years', 'dis_min': 'Disability % min'}
 GENDER = {'Any': 'Any', 'F': 'F', 'M': 'M', 'Transgender': 'T', 'T': 'T', '': 'Any'}
+PROC, TIER, DCCOL, ROLE = ('District Admin – Processable', 'Processing tier', 'DC / ADC / SDM directly involved',
+                           'Typical district role (inferred – confirm)')
 LEVELS = ['c%d' % i for i in range(1, 13)] + ['iti', 'diploma', 'ug', 'pg', 'phd']
 CAT_TOKENS = ['SC', 'ST', 'BC-A', 'BC-B', 'BC', 'BPL', 'AAY', 'EWS', 'DNT', 'MINORITY']
 OCC_RULES = [  # first match on the lower-cased sheet text; all matches are kept
@@ -215,17 +218,42 @@ def main():
     except ImportError:
         sys.exit('openpyxl is needed: pip install openpyxl')
     src = sys.argv[1]
-    ws = openpyxl.load_workbook(src, read_only=True, data_only=True)['Schemes Master']
-    it = ws.iter_rows(values_only=True)
-    head = [norm(h) for h in next(it)]
-    vcol = next(h for h in head if h.startswith('Online verification'))
-    rows = []
-    for raw in it:
-        r = dict(zip(head, raw))
-        if not norm(r.get('Name of Scheme')) or not norm(r.get('Scheme ID')):
-            continue
-        r['_verif'] = norm(r.get(vcol))
-        rows.append(r)
+    wb = openpyxl.load_workbook(src, read_only=True, data_only=True)
+
+    def sheet_rows(name):
+        it = wb[name].iter_rows(values_only=True)
+        head = [norm(h) for h in next(it)]
+        vcol = next(h for h in head if h.startswith('Online verification'))
+        out = []
+        for raw in it:
+            r = dict(zip(head, raw))
+            if not norm(r.get('Name of Scheme')) or not norm(r.get('Scheme ID')):
+                continue
+            r['_verif'] = norm(r.get(vcol))
+            out.append(r)
+        return out
+
+    # The site lists what an office in the district can process: the 'District Admin – Processable'
+    # sheet when the workbook has it. That sheet leaves out group header rows, so a header is taken
+    # from the Schemes Master when at least one of its sub-rows is processable.
+    rows = sheet_rows('Schemes Master')
+    if PROC in wb.sheetnames:
+        proc = sheet_rows(PROC)
+        ids = {norm(r['Scheme ID']) for r in proc}
+        parents = {norm(r.get('Parent ID')) for r in proc} - ids - {''}
+        heads = {norm(r['Scheme ID']): r for r in rows if norm(r['Scheme ID']) in parents}
+        merged, done = [], set()
+        for r in proc:
+            par = norm(r.get('Parent ID'))
+            if par in heads and par not in done:
+                kids = [k for k in proc if norm(k.get('Parent ID')) == par]
+                h = dict(heads[par])
+                for col in (TIER, DCCOL, ROLE):   # a header takes these from its first sub-row
+                    h[col] = kids[0].get(col)
+                merged.append(h)
+                done.add(par)
+            merged.append(r)
+        rows = merged
 
     extras = json.load(open(EXTRAS, encoding='utf-8'))
     old = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {'schemes': []}
@@ -300,6 +328,12 @@ def main():
                     s['docs'], s['docs_canon'] = split_docs(s['docs_text']), canon_docs(s['docs_text'])
                 if 'cls_raw' in diff:
                     s['cls'] = parse_cls(s['cls_raw'])
+        if TIER in r:
+            m = re.match(r'\s*(\d)', norm(r.get(TIER)))
+            dc = norm(r.get(DCCOL))
+            s['tier'] = int(m.group(1)) if m else None
+            s['dc'] = '' if dc in ('—', '-') else dc
+            s['role'] = norm(r.get(ROLE))
         schemes.append(s)
         by_id[sid] = s
 
@@ -320,6 +354,13 @@ def main():
                 'gender': GENDER.get(norm(r.get('Gender')), 'Any')}
         p.setdefault('slabs', []).append(slab)
         added.append(sid + ' (under ' + parent + ')')
+
+    live = {norm(r['Scheme ID']) for r in rows if norm(r.get('Parent ID')) and on_site(r)}
+    for s in schemes:
+        if s.get('slabs'):
+            s['slabs'] = [z for z in s['slabs'] if z['id'] in live]
+            if not s['slabs']:
+                del s['slabs']
 
     applied = 0
     for c in extras.get('corrections', []):

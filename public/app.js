@@ -14,7 +14,7 @@ var W = {
   tab1:{en:'How it works',hi:'कैसे काम करता है'}, tab2:{en:'All schemes',hi:'सभी योजनाएँ'}, tab3:{en:'Departments',hi:'विभाग'},
   title1:{en:'Your government',hi:'आपकी सरकारी'}, title2:{en:'schemes',hi:'योजनाएँ'},
   closedNow:{en:'Applications are closed at present. Ask the department when they will open again.',hi:'इस समय आवेदन बंद हैं। दोबारा कब खुलेंगे, यह विभाग से पूछें।'},
-  standfirst:{en:'Which of the 347 government schemes in District Karnal are yours: find out in six questions.',hi:'करनाल ज़िले की 347 सरकारी योजनाओं में से आपकी कौन-सी हैं, छह सवालों में जानिए।'},
+  standfirst:{en:'Which of the 398 government schemes in District Karnal are yours: find out in a few questions.',hi:'करनाल ज़िले की 398 सरकारी योजनाओं में से आपकी कौन-सी हैं, कुछ सवालों में जानिए।'},
   browseSee:{en:'See all schemes',hi:'सभी योजनाएँ देखें'},
   whoH:{en:'Who are you looking for?',hi:'किसके लिए देख रहे हैं?'}, deptH:{en:'By department',hi:'विभाग के अनुसार'},
   nSchemes:{en:'{n} schemes',hi:'{n} योजनाएँ'}, nDepts:{en:'{n} departments',hi:'{n} विभाग'},
@@ -25,7 +25,7 @@ var W = {
   qsSelf:{en:'Myself or my family',hi:'स्वयं या परिवार'}, qsSelfS:{en:'Pensions, ration, gas, housing, health, help on a birth, marriage, death or illness.',hi:'पेंशन, राशन, गैस, आवास, स्वास्थ्य; जन्म, विवाह, मृत्यु या बीमारी पर सहायता।'},
   qsNote:{en:'Tap to start with this already ticked',hi:'छूएँ, यह पहले से चुना मिलेगा'},
   homeHowH:{en:'How it works',hi:'कैसे काम करता है'},
-  howL:{en:'Six questions, one list, one slip. No login, no OTP; your answers stay on your phone.',hi:'छह सवाल, एक सूची, एक पर्ची। कोई लॉगिन नहीं, कोई OTP नहीं; आपके जवाब आपके फ़ोन में ही रहते हैं।'},
+  howL:{en:'A few questions, one list, one slip. No login, no OTP; your answers stay on your phone.',hi:'कुछ सवाल, एक सूची, एक पर्ची। कोई लॉगिन नहीं, कोई OTP नहीं; आपके जवाब आपके फ़ोन में ही रहते हैं।'},
   s1h:{en:'Tell us about yourself',hi:'अपने बारे में बताएँ'}, s1p:{en:'Age, category, income, work, disability certificate, a recent event: only what applies, usually six screens.',hi:'उम्र, वर्ग, आय, काम, दिव्यांगता प्रमाणपत्र, हाल की घटना: केवल जो लागू हो, आम तौर पर छह स्क्रीन।'},
   s2h:{en:'See your schemes',hi:'अपनी योजनाएँ देखें'}, s2p:{en:'The ones you appear eligible for come first, then the ones to confirm at the office, then the ones that apply on a birth, marriage, death or illness.',hi:'पहले वे जिनके लिए आप पात्र दिखते हैं, फिर जिनकी कार्यालय से पुष्टि करनी है, फिर जो जन्म, विवाह, मृत्यु या बीमारी पर मिलती हैं।'},
   s3h:{en:'Apply',hi:'आवेदन करें'}, s3p:{en:'Every scheme shows its next step and office. Tick off the documents, print a two-page slip or send the list on WhatsApp.',hi:'हर योजना का अगला कदम और कार्यालय दिखता है। दस्तावेज़ टिक करें, दो पन्नों की पर्ची प्रिंट करें या सूची WhatsApp पर भेजें।'},
@@ -34,11 +34,11 @@ var W = {
   aboutH:{en:'Nothing is saved, nothing is sent',hi:'कुछ सहेजा नहीं जाता, कुछ भेजा नहीं जाता'},
   a1h:{en:'Private by construction',hi:'निजता, बनावट से'}, a1p:{en:'The matching runs inside your browser. There is no account, no server that sees your answers, and no cookie. A shared link carries only what you chose.',hi:'मिलान आपके ब्राउज़र में ही होता है। न खाता, न कोई सर्वर जो आपके जवाब देखे, न कुकी। साझा लिंक में केवल आपके चुने जवाब होते हैं।'},
   a2h:{en:'Guidance, not a sanction',hi:'मार्गदर्शन, स्वीकृति नहीं'}, a2p:{en:'Eligibility is decided by the department after checking documents and Parivar Pehchan Patra data. The list is prepared by the District Administration, Karnal.',hi:'पात्रता का निर्णय विभाग दस्तावेज़ों व परिवार पहचान पत्र के आधार पर करता है। सूची ज़िला प्रशासन, करनाल ने तैयार की है।'},
-  ftSay:{en:'Six questions, and the schemes that are yours.',hi:'छह सवाल, और आपकी योजनाएँ।'},
+  ftSay:{en:'A few questions, and the schemes that are yours.',hi:'कुछ सवाल, और आपकी योजनाएँ।'},
   ftLegal:{en:'District Administration, Karnal. Guidance, not a sanction.',hi:'ज़िला प्रशासन, करनाल। मार्गदर्शन, स्वीकृति नहीं।'},
   ftCity:{en:'Karnal, Haryana',hi:'करनाल, हरियाणा'}, ftTime:{en:'Local time',hi:'स्थानीय समय'},
   ftPortal:{en:'Antyodaya Saral portal',hi:'अंत्योदय सरल पोर्टल'},
-  ftGo:{en:'Start the six questions',hi:'छह सवाल शुरू करें'},
+  ftGo:{en:'Start the questions',hi:'सवाल शुरू करें'},
   start:{en:'Start',hi:'शुरू करें'}, next:{en:'Next',hi:'आगे'}, back:{en:'Back',hi:'पीछे'}, see:{en:'See my schemes',hi:'मेरी योजनाएँ देखें'},
   qof:{en:'Question {a} of up to {b}',hi:'सवाल {a} / अधिकतम {b}'},
   needAnswer:{en:'Choose an answer to continue.',hi:'आगे बढ़ने के लिए एक जवाब चुनें।'},
@@ -75,7 +75,7 @@ var W = {
   verified:{en:'Verified online',hi:'ऑनलाइन जाँचा'},
   pending:{en:'Confirm details with department',hi:'विभाग से विवरण पुष्टि करें'},
   more:{en:'How to apply, documents, full rules',hi:'आवेदन कैसे करें, दस्तावेज़, पूरे नियम'},
-  contact:{en:'Contact:',hi:'संपर्क:'}, howH:{en:'How to apply',hi:'आवेदन कैसे करें'}, modeH:{en:'Mode',hi:'माध्यम'},
+  contact:{en:'Contact:',hi:'संपर्क:'}, handled:{en:'Handled in Karnal by:',hi:'करनाल में कहाँ होता है:'}, howH:{en:'How to apply',hi:'आवेदन कैसे करें'}, modeH:{en:'Mode',hi:'माध्यम'},
   linkH:{en:'Website',hi:'वेबसाइट'}, docsList:{en:'Documents',hi:'दस्तावेज़'}, rulesH:{en:'Eligibility (as recorded)',hi:'पात्रता (रिकॉर्ड अनुसार)'},
   benH:{en:'Benefit',hi:'लाभ'}, slabH:{en:'Rates by class / group',hi:'कक्षा / वर्ग अनुसार राशि'},
   enOnly:{en:'',hi:'विवरण अंग्रेज़ी में हैं।'},
@@ -149,9 +149,12 @@ var CATS = [
   {v:'SC',en:'Scheduled Caste (SC)',hi:'अनुसूचित जाति (SC)'},{v:'BC-A',en:'Backward Class – A (BC-A)',hi:'पिछड़ा वर्ग – ए (BC-A)'},
   {v:'BC-B',en:'Backward Class – B (BC-B)',hi:'पिछड़ा वर्ग – बी (BC-B)'},{v:'DNT',en:'Vimukt / Denotified Tribe (DNT)',hi:'विमुक्त जाति (DNT)'},
   {v:'ST',en:'Scheduled Tribe (ST)',hi:'अनुसूचित जनजाति (ST)'},{v:'MINORITY',en:'Minority community',hi:'अल्पसंख्यक समुदाय'},
-  {v:'EWS',en:'Economically Weaker Section (EWS)',hi:'आर्थिक रूप से कमज़ोर वर्ग (EWS)'},
-  {v:'BPL',en:'Family has a BPL card',hi:'परिवार के पास बीपीएल कार्ड है'},{v:'AAY',en:'Family has an Antyodaya (AAY) card',hi:'परिवार के पास अंत्योदय (AAY) कार्ड है'},
   {v:'GEN',en:'General / none of these',hi:'सामान्य / इनमें से कोई नहीं'},{v:'UNK',en:W.pns.en,hi:W.pns.hi}
+];
+var ECONS = [
+  {v:'BPL',en:'Family has a BPL card',hi:'परिवार के पास बीपीएल कार्ड है'},{v:'AAY',en:'Family has an Antyodaya (AAY) card',hi:'परिवार के पास अंत्योदय (AAY) कार्ड है'},
+  {v:'EWS',en:'Has an Economically Weaker Section (EWS) certificate',hi:'आर्थिक रूप से कमज़ोर वर्ग (EWS) का प्रमाणपत्र है'},
+  {v:'none',en:W.none.en,hi:W.none.hi},{v:'UNK',en:W.pns.en,hi:W.pns.hi}
 ];
 var INCOME = [
   {v:'i1',en:'Up to ₹1 lakh',hi:'₹1 लाख तक'},{v:'i2',en:'₹1 lakh – ₹1.8 lakh',hi:'₹1 लाख – ₹1.8 लाख'},
@@ -206,7 +209,10 @@ var SIT_SPECIAL = {
   pilgrim:{en:'Went on, or plan to go on, a pilgrimage (Kailash Mansarovar, Sindhu Darshan, Guru Darshan, Varanasi, Amritsar)',hi:'तीर्थ यात्रा की है या करने वाले हैं (कैलाश मानसरोवर, सिंधु दर्शन, गुरु दर्शन, वाराणसी, अमृतसर)'},
   silicosis:{en:'Worker with silicosis (lung disease from stone dust), or their family',hi:'सिलिकोसिस (पत्थर की धूल से फेफड़ों की बीमारी) से पीड़ित श्रमिक या उनका परिवार'},
   bonded:{en:'Rescued bonded labourer',hi:'मुक्त कराया गया बंधुआ मज़दूर'},
-  police_ward:{en:'Child or widow of a police personnel killed in a terror or Naxal attack',hi:'आतंकी / नक्सली हमले में शहीद पुलिसकर्मी की संतान या विधवा'}
+  police_ward:{en:'Child or widow of police, CAPF, Assam Rifles or RPF personnel',hi:'पुलिस, केंद्रीय सशस्त्र पुलिस बल, असम राइफल्स या RPF कर्मी की संतान या विधवा'},
+  overseas:{en:'Working abroad, or going abroad for work',hi:'विदेश में काम करते हैं या काम के लिए विदेश जा रहे हैं'},
+  artist:{en:'Artist, writer or performer (music, dance, theatre, folk art)',hi:'कलाकार, लेखक या मंच कलाकार (संगीत, नृत्य, रंगमंच, लोक कला)'},
+  samaritan:{en:'Took a road-accident victim to hospital',hi:'सड़क दुर्घटना के घायल को अस्पताल पहुँचाया'}
 };
 var RES = [
   {v:'r0',en:'Less than 1 year',hi:'1 वर्ष से कम'},{v:'r1',en:'1 to 3 years',hi:'1 से 3 वर्ष'},{v:'r2',en:'3 to 5 years',hi:'3 से 5 वर्ष'},
@@ -216,12 +222,15 @@ var Q = {
   types:{title:{en:'Who are you looking for schemes for?',hi:'आप किसके लिए योजनाएँ देख रहे हैं?'},
          hint:{en:'Choose all that apply. Person and family are already ticked because they cover everyone.',hi:'जो-जो लागू हों, सभी चुनें। व्यक्ति और परिवार पहले से चुने हैं क्योंकि ये सभी पर लागू होते हैं।'}},
   about:{title:{en:'About the person',hi:'व्यक्ति के बारे में'},hint:{en:'Some schemes are only for women, for certain ages, or for persons with a disability.',hi:'कुछ योजनाएँ केवल महिलाओं, किसी आयु या दिव्यांग व्यक्तियों के लिए हैं।'}},
-  category:{title:{en:'Does the family belong to any of these?',hi:'क्या परिवार इनमें से किसी वर्ग में आता है?'},hint:{en:'Choose all that apply – a caste category and a ration card can both be ticked.',hi:'जो लागू हों सभी चुनें – जाति वर्ग और राशन कार्ड दोनों चुने जा सकते हैं।'}},
+  category:{title:{en:'Does the family belong to any of these?',hi:'क्या परिवार इनमें से किसी वर्ग में आता है?'},hint:{en:'Choose all that apply.',hi:'जो-जो लागू हों, सभी चुनें।'}},
+  economic:{title:{en:'Does the family have any of these cards or certificates?',hi:'क्या परिवार के पास इनमें से कोई कार्ड या प्रमाणपत्र है?'},hint:{en:'Choose all that apply. Some schemes are only for BPL, Antyodaya or EWS families.',hi:'जो-जो लागू हों, सभी चुनें। कुछ योजनाएँ केवल बीपीएल, अंत्योदय या EWS परिवारों के लिए हैं।'}},
   income:{title:{en:'Yearly family income',hi:'परिवार की वार्षिक आय'},hint:{en:'As shown in the Parivar Pehchan Patra, if you know it.',hi:'परिवार पहचान पत्र में दर्ज आय, यदि पता हो।'}},
-  occupation:{title:{en:'Do any of these apply to you or your family?',hi:'क्या इनमें से कुछ आप या आपके परिवार पर लागू है?'},hint:{en:'Choose all that apply.',hi:'जो-जो लागू हों, सभी चुनें।'}},
+  occupation:{title:{en:'What work do you or your family do?',hi:'आप या आपका परिवार क्या काम करते हैं?'},hint:{en:'Choose all that apply.',hi:'जो-जो लागू हों, सभी चुनें।'}},
+  service:{title:{en:'Is anyone in the family from the armed forces?',hi:'क्या परिवार में कोई सशस्त्र बलों से है?'},hint:{en:'Choose all that apply. There are separate schemes for ex-servicemen, their widows and children.',hi:'जो-जो लागू हों, सभी चुनें। पूर्व सैनिकों, उनकी विधवाओं और संतानों के लिए अलग योजनाएँ हैं।'}},
   'class':{title:{en:'Which class or course is the student in?',hi:'विद्यार्थी किस कक्षा या कोर्स में है?'},hint:{en:'Choose one.',hi:'एक चुनें।'}},
   disability:{title:{en:'Does the person have a disability certificate?',hi:'क्या व्यक्ति के पास दिव्यांगता प्रमाणपत्र है?'},hint:{en:'Choose the percentage on the certificate.',hi:'प्रमाणपत्र में दर्ज प्रतिशत चुनें।'}},
-  event:{title:{en:'Does any of these apply now?',hi:'क्या अभी इनमें से कुछ लागू है?'},hint:{en:'Choose all that apply. Schemes for other situations are still listed at the end.',hi:'जो लागू हों सभी चुनें। अन्य स्थितियों की योजनाएँ भी अंत में दिखेंगी।'}},
+  event:{title:{en:'Has any of these happened recently, or is it coming up?',hi:'क्या इनमें से कुछ हाल में हुआ है या होने वाला है?'},hint:{en:'Choose all that apply. Schemes for other events are still listed at the end.',hi:'जो लागू हों सभी चुनें। अन्य घटनाओं की योजनाएँ अंत में फिर भी दिखेंगी।'}},
+  situation:{title:{en:'Is the person in any of these situations?',hi:'क्या व्यक्ति इनमें से किसी स्थिति में है?'},hint:{en:'Choose all that apply. These schemes are shown only to those they are meant for.',hi:'जो लागू हों सभी चुनें। ये योजनाएँ केवल उन्हीं को दिखाई जाती हैं जिनके लिए बनी हैं।'}},
   residence:{title:{en:'How long has the family lived in Haryana?',hi:'परिवार कितने वर्षों से हरियाणा में रह रहा है?'},hint:{en:'Choose one.',hi:'एक चुनें।'}}
 };
 
@@ -229,7 +238,7 @@ var Q = {
 var st;
 function reset(){ st = { screen:'start', ans:{}, draft:null, history:[], skipped:{}, err:'', ticked:{} }; }
 reset();
-var KEY = {types:'types',category:'cats',income:'income',occupation:'occ','class':'cls',disability:'dis',event:'events',residence:'res'};
+var KEY = {types:'types',category:'cats',economic:'econ',income:'income',occupation:'occ',service:'service','class':'cls',disability:'dis',event:'events',situation:'situ',residence:'res'};
 var SINGLE = {income:1,'class':1,disability:1,residence:1};
 var EXCLUSIVE = {GEN:1,UNK:1,none:1};
 
@@ -373,7 +382,7 @@ function renderStart(){
   h += '<section class="chapter who"><div class="menu-h" data-reveal><h2>'+esc(T(W.whoH))+'</h2><span class="count" id="who-n">'+(ready ? esc(fill(T(W.nSchemes), {n: S.length})) : '')+'</span></div><ul class="menu" id="menu-who">'+menuWho()+'</ul>'+
     '<div class="menu-h menu-h2" data-reveal id="depts"><h2>'+esc(T(W.deptH))+'</h2><span class="count" id="dept-n">'+(ready ? esc(fill(T(W.nDepts), {n: nd})) : '')+'</span></div><ul class="menu depts" id="menu-depts">'+(ready ? menuDepts() : '')+'</ul></section>';
   h += '<section class="chapter how" id="how"><div class="intro"><h2 data-reveal>'+esc(T(W.homeHowH))+'</h2><p data-reveal data-i="1">'+esc(T(W.howL))+'</p></div><div class="acc" id="acc">'+accordion()+'</div></section>';
-  h += '<section class="chapter count-chapter"><h2 data-reveal>'+esc(T(W.countH))+'</h2><div><p class="figure"><span id="fig" data-count>'+(m.schemes || 347)+'</span></p><p class="caption" id="fig-cap" data-reveal data-i="2">'+esc(fill(T(W.countCap), {d: nd, b: built}))+'</p></div><p class="source" id="notice">'+noticeLine()+'</p></section>';
+  h += '<section class="chapter count-chapter"><h2 data-reveal>'+esc(T(W.countH))+'</h2><div><p class="figure"><span id="fig" data-count>'+(m.schemes || 398)+'</span></p><p class="caption" id="fig-cap" data-reveal data-i="2">'+esc(fill(T(W.countCap), {d: nd, b: built}))+'</p></div><p class="source" id="notice">'+noticeLine()+'</p></section>';
   h += '<section class="about-wrap"><div class="panel" id="panel"><h2 data-reveal>'+esc(T(W.aboutH))+'</h2><div class="blocks" id="blocks">'+blocks()+'</div><div class="emblem"><img src="emblem.png" alt="" width="120" height="150" loading="lazy"></div></div></section>';
   return h;
 }
@@ -415,6 +424,17 @@ function renderQ(q){
     h += '</div>';
   }
   else if (q === 'category') h += '<div class="opts">' + list(CATS, inArr) + '</div>';
+  else if (q === 'economic') h += '<div class="opts">' + list(ECONS, inArr) + '</div>';
+  else if (q === 'service'){
+    var so = E.serviceOptions(E.candidates(S, st.ans)).filter(function(k){ return OCC[k]; }).map(function(k){ return {v:k, en:OCC[k].en, hi:OCC[k].hi}; });
+    so.push({v:'none', en:W.none.en, hi:W.none.hi});
+    h += '<div class="opts">' + list(so, inArr) + '</div>';
+  }
+  else if (q === 'situation'){
+    var si = E.situationOptions(E.candidates(S, st.ans)).filter(function(k){ return SIT_SPECIAL[k]; }).map(function(k){ return {v:k,en:SIT_SPECIAL[k].en,hi:SIT_SPECIAL[k].hi}; });
+    si.push({v:'none', en:W.none.en, hi:W.none.hi});
+    h += '<div class="opts">' + list(si, inArr) + '</div>';
+  }
   else if (q === 'income') h += '<div class="opts">' + list(INCOME, eq, true) + '</div>';
   else if (q === 'occupation'){
     var opts = E.occOptions(E.candidates(S, st.ans)).filter(function(k){ return OCC[k]; }).map(function(k){ return {v:k, en:OCC[k].en, hi:OCC[k].hi}; });
@@ -424,12 +444,9 @@ function renderQ(q){
   else if (q === 'class') h += '<div class="opts grid">' + list(CLASSES, eq, true) + '</div>';
   else if (q === 'disability') h += '<div class="opts">' + list(DIS, eq, true) + '</div>';
   else if (q === 'event'){
-    var ev = E.eventOptions(E.candidates(S, st.ans));
-    var a = ev.filter(function(k){ return SIT_EVENTS[k]; }).map(function(k){ return {v:k,en:SIT_EVENTS[k].en,hi:SIT_EVENTS[k].hi}; });
-    var b = ev.filter(function(k){ return SIT_SPECIAL[k]; }).map(function(k){ return {v:k,en:SIT_SPECIAL[k].en,hi:SIT_SPECIAL[k].hi}; });
-    if (a.length) h += '<p class="group-h">'+esc(T({en:'Recent or coming events',hi:'हाल की या आने वाली घटनाएँ'}))+'</p><div class="opts">'+list(a, inArr)+'</div>';
-    if (b.length) h += '<p class="group-h">'+esc(T({en:'Special situations',hi:'विशेष परिस्थितियाँ'}))+'</p><div class="opts">'+list(b, inArr)+'</div>';
-    h += '<p class="group-h"></p><div class="opts">'+optBtn({v:'none',en:W.none.en,hi:W.none.hi}, inArr('none'))+'</div>';
+    var a = E.eventOptions(E.candidates(S, st.ans)).filter(function(k){ return SIT_EVENTS[k]; }).map(function(k){ return {v:k,en:SIT_EVENTS[k].en,hi:SIT_EVENTS[k].hi}; });
+    a.push({v:'none', en:W.none.en, hi:W.none.hi});
+    h += '<div class="opts">' + list(a, inArr) + '</div>';
   }
   else if (q === 'residence') h += '<div class="opts">' + list(RES, eq, true) + '</div>';
   return h + '<p class="err" role="alert">'+esc(st.err)+'</p>';
@@ -493,6 +510,9 @@ function nextStep(s){
   return h + '</div>';
 }
 /* "Verified online Dec-2026": the month comes from the date in the sheet's verification column. */
+var TIER = {1:{en:"Deputy Commissioner's establishment (DC / ADC / SDM / CEO DRDA / DDPO / DRO)",hi:'उपायुक्त कार्यालय (DC / ADC / SDM / CEO DRDA / DDPO / DRO)'},
+  2:{en:'District office of the department',hi:'विभाग का ज़िला कार्यालय'},
+  3:{en:'District unit of a corporation, bank or board',hi:'निगम, बैंक या बोर्ड की ज़िला इकाई'}};
 var MONTHS = {en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
   hi:['जन.','फ़र.','मार्च','अप्रैल','मई','जून','जुलाई','अग.','सितं.','अक्टू.','नवं.','दिसं.']};
 function verifiedText(s){
@@ -516,6 +536,7 @@ function card(x, kind){
   if (kind !== 'elig' && ev.reasons.length) h += '<div class="why">'+(kind === 'cond' ? '<p><b>'+esc(T(W.unless))+'</b></p>' : '')+ev.reasons.map(function(r){ return '<p>'+reasonText(r)+'</p>'; }).join('')+'</div>';
   if (kind !== 'life') h += nextStep(s);
   if (s.nodal) h += '<p class="contact"><b>'+esc(T(W.contact))+'</b> '+esc(s.nodal)+'</p>';
+  if (s.tier && TIER[s.tier]) h += '<p class="contact"><b>'+esc(T(W.handled))+'</b> '+esc(T(TIER[s.tier]))+'</p>';
   h += '<details><summary>'+esc(T(W.more))+'</summary><div class="det">';
   if (W.enOnly[lang]) h += '<p class="meta">'+esc(W.enOnly[lang])+'</p>';
   if (s.benefit) h += '<h5>'+esc(T(W.benH))+'</h5><p>'+esc(s.benefit)+'</p>';

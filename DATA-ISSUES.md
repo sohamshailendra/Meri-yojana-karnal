@@ -1,5 +1,17 @@
 # Data issues for the district team
 
+**December 2026, v5.21:** the site now lists the `District Admin – Processable` sheet of `Karnal_Schemes_Master_v5_21_Dec2026.xlsx`: 398 schemes and 154 sub-rows that an office in Karnal can process. Each card says where the case is handled (DC's establishment, district office of the department, or district unit of a corporation, bank or board), from the sheet's Processing tier column.
+
+- **Question flow:** up to 12 screens (was 8); a person sees 5 to 11. Category, occupation and events are each asked on two shorter screens: caste category then BPL / AAY / EWS; work then armed-forces family; recent events then standing situations. A screen is shown only while a scheme still open to the person depends on it.
+- **Group headers** are not in the Processable sheet, but their sub-rows are. The site takes a header from the Schemes Master when at least one sub-row is processable, and gives it the tier of its first sub-row.
+- **SCI-001, SCI-002 and SCI-003** are not in the Processable sheet and are no longer on the site.
+- **The 54 new rows have the same blank columns as before** (occupation and class blank on almost all; beneficiary type and category blank on the 13 group headers). Values read from the eligibility text are in `scripts/master-extras.json` and marked `inferred` on the scheme.
+- **Beneficiary type looks wrong on:** AGR-026 (Farmer; text says DPIIT-recognised start-ups), DC-015 freedom fighters' pension (Worker), IPR-003 and IPR-004 artists' scholarships and EMP-006 / EMP-007 (Student; they are for trainees and jobseekers), DWO-019 and DWO-024 (Individual; for SC-owned enterprises), FCS-005 LPG subsidy (Individual; a household benefit), LAB-007 traders' pension (Worker), TOUR-004 (Individual; an establishment). The site uses the type that fits the text.
+- **Min / Max age not in the eligibility text:** AGR-026 / AGR-027 (18–90), AGR-029 (18–70), EDU-029 (12–18), DC-013 (14–50), FCS-005 (18–65), SPT-006 (18–80), TOUR-004 (18–60). Left out on the site.
+- **Category blank where the text limits it:** SEWA-034 (minority communities), DWO-020 and DWO-023 (Scheduled Caste), DWO-022 (DNT), DWO-025 (SC / OBC), EMP-006 (sheet SC, text SC / ST).
+- **RD-002 (Swachh Bharat Mission)** is typed Enterprise with occupation Farmer in the sheet; it is a household toilet grant. Not changed on the site; please correct in the workbook.
+- New special situations in the questions: working abroad (DC-011, DC-012), artist or writer (IPR-003/004/005), took a road-accident victim to hospital (HLTH-015). The police-family situation now also covers CAPF, Assam Rifles and RPF (DC-013, DC-014).
+
 **December 2026, v5.18:** the site now runs on `Karnal_Schemes_Master_v5_18_Dec2026.xlsx` (347 schemes and 106 sub-rows; 75 schemes are new). For the district team, on the new rows:
 
 - **Structured columns are mostly blank on the 75 new rows.** Occupation is blank on all of them, Class / course on 74, Beneficiary type on 14 (the group rows) and Category on the same 14. A scheme with no beneficiary type is never shown by the questions, and one with no occupation, class or category is offered to everyone. Until the sheet carries them, the values are set in `scripts/master-extras.json` under `new`, read from each row's own eligibility text, and listed on the scheme in `data.json` as `inferred`. Please fill the columns in the workbook; the entries can then be deleted.
