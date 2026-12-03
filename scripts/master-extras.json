@@ -1,284 +1,975 @@
 {
-  "about": "Read by scripts/import-master.py. 'new' holds what the workbook does not carry for schemes added since the last yojana_kit build (Hindi name, one-line benefit, class levels, a caution note). 'slabs' labels sub-rows. 'corrections' are applied to the finished data after every import; each names its source. Delete a correction once the workbook itself carries it.",
-  "new": {
-    "HSFDC-001": {
-      "name_hi": "HSFDC बैंक टाई-अप योजना – कृषि एवं संबद्ध क्षेत्र",
-      "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
-    },
-    "HSFDC-002": {
-      "name_hi": "HSFDC बैंक टाई-अप योजना – औद्योगिक क्षेत्र",
-      "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
-    },
-    "HSFDC-003": {
-      "name_hi": "HSFDC बैंक टाई-अप योजना – व्यापार एवं व्यवसाय क्षेत्र",
-      "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
-    },
-    "HSFDC-004": {
-      "name_hi": "HSFDC बैंक टाई-अप योजना – पेशेवर एवं स्वरोज़गार",
-      "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
-    },
-    "HSFDC-005": {
-      "name_hi": "हरित व्यवसाय योजना (ग्रीन बिज़नेस) – NSKFDC, HSFDC के माध्यम से",
-      "benefit_short": "Loan up to ₹2 lakh at 6% for an e-rickshaw or CNG auto, with subsidy up to ₹50,000."
-    },
-    "HSFDC-006": {
-      "name_hi": "महिला अधिकारिता योजना – NSKFDC, HSFDC के माध्यम से",
-      "benefit_short": "Loan up to ₹2 lakh at 7% for women, with subsidy up to 50% of the project cost."
-    },
-    "HSFDC-007": {
-      "name_hi": "महिला समृद्धि योजना – NSKFDC, HSFDC के माध्यम से",
-      "benefit_short": "Loan up to ₹1 lakh at 6% for women, with subsidy up to 50% of the project cost."
-    },
-    "HSFDC-008": {
-      "name_hi": "सामान्य सावधि ऋण योजना (जनरल टर्म लोन) – NSKFDC, HSFDC के माध्यम से",
-      "benefit_short": "Loan up to ₹2 lakh at 8%, with subsidy up to ₹50,000."
-    },
-    "HSFDC-009": {
-      "name_hi": "सूक्ष्म ऋण वित्त योजना (माइक्रो क्रेडिट) – NSKFDC, HSFDC के माध्यम से",
-      "benefit_short": "Loan up to ₹1 lakh at 7%, with subsidy up to ₹50,000."
-    },
-    "HSFDC-010": {
-      "name_hi": "शिक्षा ऋण योजना – NSKFDC, HSFDC के माध्यम से",
-      "benefit_short": "Education loan up to ₹10 lakh in India (₹20 lakh abroad) at 5.5% to 7%.",
-      "cls": [
-        "diploma",
-        "ug",
-        "pg",
-        "phd"
-      ],
-      "note": "The HSFDC portal showed this scheme as not active at present (read 02-12-2026). Ask the District Manager, HSFDC, before applying.",
-      "note_hi": "HSFDC पोर्टल पर यह योजना अभी सक्रिय नहीं दिखाई गई है (02-12-2026 को देखा)। आवेदन से पहले ज़िला प्रबंधक, HSFDC से पूछ लें।"
-    },
-    "HSFDC-011": {
-      "name_hi": "सूक्ष्म वित्त योजना (माइक्रो फ़ाइनेंस) – NSFDC, HSFDC के माध्यम से",
-      "benefit_short": "Loan up to ₹1.4 lakh at 6.5%, with 50% subsidy (up to ₹50,000)."
-    },
-    "HSFDC-012": {
-      "name_hi": "सावधि ऋण योजना (टर्म लोन) – NSFDC, HSFDC के माध्यम से",
-      "benefit_short": "Loan up to ₹3 lakh at 8%, with 50% subsidy (up to ₹50,000)."
-    },
-    "HSFDC-013": {
-      "name_hi": "शिक्षा ऋण योजना – NSFDC, HSFDC के माध्यम से",
-      "benefit_short": "Education loan up to ₹40 lakh at 6.5% for Scheduled Caste students.",
-      "cls": [
-        "iti",
-        "diploma",
-        "ug",
-        "pg",
-        "phd"
-      ],
-      "note": "The HSFDC portal showed this scheme as not active at present (read 02-12-2026). Ask the District Manager, HSFDC, before applying.",
-      "note_hi": "HSFDC पोर्टल पर यह योजना अभी सक्रिय नहीं दिखाई गई है (02-12-2026 को देखा)। आवेदन से पहले ज़िला प्रबंधक, HSFDC से पूछ लें।"
-    },
-    "HSFDC-014": {
-      "name_hi": "हरियाणा ड्रोन उद्यमी योजना – HSFDC",
-      "benefit_short": "Free 8-day drone pilot training with boarding, lodging and travel (as reported).",
-      "note": "The first round closed on 15-08-2026. A notice on the HSFDC portal says online applications are open again from 06-10-2026; ask the District Manager, HSFDC, for the last date.",
-      "note_hi": "पहला चरण 15-08-2026 को बंद हुआ। HSFDC पोर्टल की सूचना के अनुसार 06-10-2026 से ऑनलाइन आवेदन फिर खुले हैं; अंतिम तिथि ज़िला प्रबंधक, HSFDC से पूछें।"
-    }
+ "about": "Read by scripts/import-master.py. 'new' holds what the workbook does not carry for schemes added since the last yojana_kit build (Hindi name, one-line benefit, class levels, a caution note). 'slabs' labels sub-rows. 'corrections' are applied to the finished data after every import; each names its source. Delete a correction once the workbook itself carries it.",
+ "new": {
+  "HSFDC-001": {
+   "name_hi": "HSFDC बैंक टाई-अप योजना – कृषि एवं संबद्ध क्षेत्र",
+   "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
   },
-  "slabs": {
-    "DIC-003a": {
-      "label": "Second loan to expand or upgrade a unit already financed under PMEGP / REGP / MUDRA",
-      "benefit": "15% subsidy; project cost up to ₹1 crore (manufacturing, subsidy up to ₹15 lakh) or ₹25 lakh (service, subsidy up to ₹3.75 lakh)"
-    }
+  "HSFDC-002": {
+   "name_hi": "HSFDC बैंक टाई-अप योजना – औद्योगिक क्षेत्र",
+   "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
   },
-  "corrections": [
-    {
-      "id": "FOR-001",
-      "set": {
-        "btype": "Student",
-        "cls": [
-          "c6",
-          "c7",
-          "c8",
-          "c9",
-          "c10",
-          "c11",
-          "c12"
-        ]
-      },
-      "why": "Eligibility text: school children of class 6–12. Was shown as eligible to every adult.",
-      "source": "sheet text; DATA-ISSUES.md"
-    },
-    {
-      "id": "SEWA-007",
-      "set": {
-        "age_max": 18
-      },
-      "why": "Eligibility text: children 0–18 years.",
-      "source": "sheet text; DATA-ISSUES.md"
-    },
-    {
-      "id": "HLTH-003",
-      "set": {
-        "age_max": 18
-      },
-      "why": "Eligibility text: children 0–18 years.",
-      "source": "sheet text; DATA-ISSUES.md"
-    },
-    {
-      "id": "SEWA-006",
-      "set": {
-        "special": [
-          "widower"
-        ]
-      },
-      "why": "Widower aged 40+ or never-married 45–60; without the marker every man aged 40–60 was shown it.",
-      "source": "sheet text; DATA-ISSUES.md"
-    },
-    {
-      "id": "DIC-003",
-      "set": {
-        "level": "Central"
-      },
-      "why": "PMEGP is a Central Sector scheme run through KVIC; the sheet's own remark on DIC-003a says the parent row is to be corrected.",
-      "source": "Schemes Master v5.11, DIC-003a Remarks"
-    },
-    {
-      "id": "SEWA-018",
-      "set": {
-        "benefit": "₹1,700 per month for each member of the family, as shown on the Social Justice Department's scheme page (updated 30-07-2026). The page does not state a family ceiling; press reports give ₹8,500 per family. Confirm with DSWO.",
-        "benefit_short": "₹1,700 per month for each family member.",
-        "link": "https://socialjusticehry.gov.in/financial-assistance-to-kasmiri-migrants-families-schemes/",
-        "verif_raw": "Verified online 02-12-2026 (official page; family ceiling not stated)",
-        "verified": true
-      },
-      "why": "Sheet listed three conflicting rates (₹1,250 / ₹1,500 / ₹1,700). The department page states ₹1,700.",
-      "source": "socialjusticehry.gov.in/financial-assistance-to-kasmiri-migrants-families-schemes/ (opened 02-12-2026)"
-    },
-    {
-      "id": "SCI-002",
-      "set": {
-        "benefit": "• Scholarship ₹4,000 per month in years 1 to 3 and ₹6,000 per month in years 4 and 5, paid for 12 months a year in two half-yearly instalments.\n• One-time mentorship grant: ₹12,000 (3-year B.Sc.), ₹17,000 (4-year B.S.), ₹22,000 (5-year integrated M.Sc.).\n• 250 scholarships a year. Not payable with any other scholarship.",
-        "benefit_short": "₹4,000 per month in years 1 to 3 and ₹6,000 per month in years 4 and 5, plus a one-time mentorship grant.",
-        "elig_text": "Target: Meritorious students admitted to first year of B.Sc./B.S./B.Stat/B.Math/Integrated M.Sc./M.S. in basic & natural sciences (22 listed subjects).\nEligibility: • Passed Class 10 and 12 from a school in Haryana (others must produce a Haryana residence certificate). • At least 80% in Class 12 from the Haryana Board, or 85% from CBSE/ICSE and other boards; the marks condition is waived for students admitted to IIT, ISI, IISER, NISER, DAE-CBS or IISc. • To continue: at least 60% marks in each semester.",
-        "link": "https://harchhatravratti.highereduhry.ac.in",
-        "verif_raw": "Verified & updated 02-12-2026 (POSE guidelines 2026-27)",
-        "verified": true,
-        "note": "Applications for 2026-27 are open on the Har-Chhatravratti portal from 12-11-2026 to 12-01-2027.",
-        "note_hi": "2026-27 के आवेदन हर-छात्रवृत्ति पोर्टल पर 12-11-2026 से 12-01-2027 तक खुले हैं।"
-      },
-      "why": "Sheet had no amount ('to be confirmed').",
-      "source": "harchhatravratti.highereduhry.ac.in/Notices/POSEGuidelinesandAnnesures2026.pdf (opened 02-12-2026)"
-    },
-    {
-      "id": "EDU-006",
-      "set": {
-        "gender": "Any"
-      },
-      "why": "The department's notification is titled 'Monthly Stipend to Grandson and Granddaughter of Freedom Fighters studying in classes Ist to XIIth' (boys and girls); the sheet's Gender = F hid it from boys. The SC/BC-A condition is also not in the notification but is left for the DEO to confirm.",
-      "source": "Directorate of School Education memo dated 24-08-2021, cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2021/08/2021082523.pdf (opened 02-12-2026)"
-    },
-    {
-      "id": "FISH-002",
-      "set": {
-        "benefit": "• Fishing nets: 50% of a ₹40,000 project, up to ₹20,000 per beneficiary.\n• Inputs (seed, feed): 50% of ₹1.50 lakh per hectare, up to 4 hectares per beneficiary.\n• Renovation of ponds: 50% of ₹2.00 lakh per hectare, for ponds under fish culture for three years or more.\n• Solar system: 60% of ₹50,000 per kW, up to 30 kW.\n• Scheduled Caste families get 60% on fishing nets (up to ₹24,000) under the separate scheme 'Welfare of Scheduled Caste Families under Fisheries Sector'.",
-        "benefit_short": "50% subsidy on fishing nets, pond inputs and pond renovation; 60% on a solar system.",
-        "link": "https://harfish.gov.in/schemes-programmes/",
-        "verif_raw": "Verified & updated 02-12-2026 (department scheme pages)",
-        "verified": true
-      },
-      "why": "Sheet gave the SC net rate (60%, ₹24,000) as this programme's; the department pages give 50% / ₹20,000 here and 60% under the SC scheme.",
-      "source": "harfish.gov.in scheme pages for each component (opened 02-12-2026)"
-    },
-    {
-      "id": "TECH-001",
-      "set": {
-        "benefit": "₹500 per month, paid semester-wise, to the top 15% of students by merit in each semester (15% of sanctioned intake or actual intake, whichever is less).",
-        "benefit_short": "₹500 per month to the top 15% of students by merit in each semester.",
-        "link": "https://harchhatravratti.highereduhry.ac.in",
-        "verif_raw": "Partly verified 02-12-2026 (2024 department letter; current round not shown)",
-        "note": "The scholarship portal shows this scheme as closed on 30-06-2024 and no later round. Ask your polytechnic's principal.",
-        "note_hi": "छात्रवृत्ति पोर्टल पर यह योजना 30-06-2024 को बंद दिखाई गई है, बाद का कोई चरण नहीं दिखा। अपने पॉलिटेक्निक के प्रधानाचार्य से पूछें।"
-      },
-      "why": "Sheet had 'Scholarship as notified (confirm)'.",
-      "source": "harchhatravratti.highereduhry.ac.in/Notices/Merit_cum_means_2024.pdf (opened 02-12-2026)"
-    },
-    {
-      "id": "FOR-006",
-      "set": {
-        "link": "https://haryanaforest.gov.in/van-mitra-scheme/",
-        "note": "The Forest Department's page says the portal closed for registration on 27-03-2024. Ask the DFO office when the next registration opens.",
-        "note_hi": "वन विभाग के पृष्ठ के अनुसार पंजीकरण पोर्टल 27-03-2024 को बंद हुआ। अगला पंजीकरण कब खुलेगा, DFO कार्यालय से पूछें।"
-      },
-      "why": "Scheme page with the gazette notification found; registration status stated there.",
-      "source": "haryanaforest.gov.in/van-mitra-scheme/ (opened 02-12-2026)"
-    },
-    {
-      "id": "RD-006",
-      "set": {
-        "link": "https://haryanarural.gov.in/pradhan-mantri-krishi-sinchayee-yojana-erstwhile-watershed-management-programme-iwmp-now-pmksy/",
-        "note": "Karnal is not in the list of project districts on the Rural Development Department's page for this scheme.",
-        "note_hi": "ग्रामीण विकास विभाग के पृष्ठ पर इस योजना के परियोजना ज़िलों की सूची में करनाल नहीं है।"
-      },
-      "why": "Area scheme; the department page names the project districts.",
-      "source": "haryanarural.gov.in PMKSY watershed page (opened 02-12-2026)"
-    },
-    {
-      "id": "COOP-002",
-      "set": {
-        "note": "The settlement window was reported to end on 31-03-2026 and no extension was found. Ask your PACS or the Assistant Registrar, Cooperative Societies.",
-        "note_hi": "निपटान की अवधि 31-03-2026 को समाप्त बताई गई है और कोई विस्तार नहीं मिला। अपनी PACS या सहायक रजिस्ट्रार, सहकारी समितियाँ से पूछें।"
-      },
-      "why": "Sheet's own change log records the window as reported to 31-03-2026; no extension found in the Budget 2026-27 papers or press.",
-      "source": "Schemes Master v5.11 change log; Haryana Budget Speech 2026-27"
-    },
-    {
-      "id": "WCD-009",
-      "set": {
-        "link": "https://wcdhry.gov.in/schemes-for-children/poshan-abhiyan/"
-      },
-      "why": "A page specific to the scheme, in place of no link or the department home page.",
-      "source": "wcdhry.gov.in/schemes-for-children/poshan-abhiyan/ – department page describing the fortified milk scheme (opened 02-12-2026)"
-    },
-    {
-      "id": "WCD-014",
-      "set": {
-        "link": "https://wcdhry.gov.in/dbt-schemes/"
-      },
-      "why": "A page specific to the scheme, in place of no link or the department home page.",
-      "source": "wcdhry.gov.in/dbt-schemes/ – department DBT scheme list naming the scheme (opened 02-12-2026)"
-    },
-    {
-      "id": "WCD-015",
-      "set": {
-        "link": "https://wcdhry.gov.in/mahila-ashram-karnal/"
-      },
-      "why": "A page specific to the scheme, in place of no link or the department home page.",
-      "source": "wcdhry.gov.in/mahila-ashram-karnal/ – department notice of 07-07-2026 with the admission advertisement and guidelines (opened 02-12-2026)"
-    },
-    {
-      "id": "SEWA-014",
-      "set": {
-        "link": "https://haryanarural.gov.in/pradhan-mantri-adarsh-gram-yojana-pmagy/"
-      },
-      "why": "A page specific to the scheme, in place of no link or the department home page.",
-      "source": "haryanarural.gov.in/pradhan-mantri-adarsh-gram-yojana-pmagy/ – department scheme page (opened 02-12-2026)"
-    },
-    {
-      "id": "RD-014",
-      "set": {
-        "link": "https://haryanarural.gov.in/mahatama-gandhi-gramin-basti-yojna-scheme-mggbys/"
-      },
-      "why": "A page specific to the scheme, in place of no link or the department home page.",
-      "source": "haryanarural.gov.in/mahatama-gandhi-gramin-basti-yojna-scheme-mggbys/ – department scheme page (opened 02-12-2026)"
-    },
-    {
-      "id": "FOR-005",
-      "set": {
-        "link": "https://haryanaforest.gov.in/agro-forestry/"
-      },
-      "why": "A page specific to the scheme, in place of no link or the department home page.",
-      "source": "haryanaforest.gov.in/agro-forestry/ – department agro-forestry page (opened 02-12-2026)"
-    },
-    {
-      "id": "FISH-004",
-      "set": {
-        "link": "https://harfish.gov.in/scheme/pradhan-mantri-matsya-sampada-yojana-pmmsy-27/"
-      },
-      "why": "A page specific to the scheme, in place of no link or the department home page.",
-      "source": "harfish.gov.in/scheme/pradhan-mantri-matsya-sampada-yojana-pmmsy-27/ – department page for the ornamental fish unit under PMMSY (opened 02-12-2026)"
-    }
-  ]
+  "HSFDC-003": {
+   "name_hi": "HSFDC बैंक टाई-अप योजना – व्यापार एवं व्यवसाय क्षेत्र",
+   "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
+  },
+  "HSFDC-004": {
+   "name_hi": "HSFDC बैंक टाई-अप योजना – पेशेवर एवं स्वरोज़गार",
+   "benefit_short": "50% subsidy (up to ₹50,000) on a unit costing up to ₹1.5 lakh; rest as HSFDC margin money at 4% and bank loan."
+  },
+  "HSFDC-005": {
+   "name_hi": "हरित व्यवसाय योजना (ग्रीन बिज़नेस) – NSKFDC, HSFDC के माध्यम से",
+   "benefit_short": "Loan up to ₹2 lakh at 6% for an e-rickshaw or CNG auto, with subsidy up to ₹50,000."
+  },
+  "HSFDC-006": {
+   "name_hi": "महिला अधिकारिता योजना – NSKFDC, HSFDC के माध्यम से",
+   "benefit_short": "Loan up to ₹2 lakh at 7% for women, with subsidy up to 50% of the project cost."
+  },
+  "HSFDC-007": {
+   "name_hi": "महिला समृद्धि योजना – NSKFDC, HSFDC के माध्यम से",
+   "benefit_short": "Loan up to ₹1 lakh at 6% for women, with subsidy up to 50% of the project cost."
+  },
+  "HSFDC-008": {
+   "name_hi": "सामान्य सावधि ऋण योजना (जनरल टर्म लोन) – NSKFDC, HSFDC के माध्यम से",
+   "benefit_short": "Loan up to ₹2 lakh at 8%, with subsidy up to ₹50,000."
+  },
+  "HSFDC-009": {
+   "name_hi": "सूक्ष्म ऋण वित्त योजना (माइक्रो क्रेडिट) – NSKFDC, HSFDC के माध्यम से",
+   "benefit_short": "Loan up to ₹1 lakh at 7%, with subsidy up to ₹50,000."
+  },
+  "HSFDC-010": {
+   "name_hi": "शिक्षा ऋण योजना – NSKFDC, HSFDC के माध्यम से",
+   "benefit_short": "Education loan up to ₹10 lakh in India (₹20 lakh abroad) at 5.5% to 7%.",
+   "cls": [
+    "diploma",
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "note": "The HSFDC portal showed this scheme as not active at present (read 02-12-2026). Ask the District Manager, HSFDC, before applying.",
+   "note_hi": "HSFDC पोर्टल पर यह योजना अभी सक्रिय नहीं दिखाई गई है (02-12-2026 को देखा)। आवेदन से पहले ज़िला प्रबंधक, HSFDC से पूछ लें।"
+  },
+  "HSFDC-011": {
+   "name_hi": "सूक्ष्म वित्त योजना (माइक्रो फ़ाइनेंस) – NSFDC, HSFDC के माध्यम से",
+   "benefit_short": "Loan up to ₹1.4 lakh at 6.5%, with 50% subsidy (up to ₹50,000)."
+  },
+  "HSFDC-012": {
+   "name_hi": "सावधि ऋण योजना (टर्म लोन) – NSFDC, HSFDC के माध्यम से",
+   "benefit_short": "Loan up to ₹3 lakh at 8%, with 50% subsidy (up to ₹50,000)."
+  },
+  "HSFDC-013": {
+   "name_hi": "शिक्षा ऋण योजना – NSFDC, HSFDC के माध्यम से",
+   "benefit_short": "Education loan up to ₹40 lakh at 6.5% for Scheduled Caste students.",
+   "cls": [
+    "iti",
+    "diploma",
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "note": "The HSFDC portal showed this scheme as not active at present (read 02-12-2026). Ask the District Manager, HSFDC, before applying.",
+   "note_hi": "HSFDC पोर्टल पर यह योजना अभी सक्रिय नहीं दिखाई गई है (02-12-2026 को देखा)। आवेदन से पहले ज़िला प्रबंधक, HSFDC से पूछ लें।"
+  },
+  "HSFDC-014": {
+   "name_hi": "हरियाणा ड्रोन उद्यमी योजना – HSFDC",
+   "benefit_short": "Free 8-day drone pilot training with boarding, lodging and travel (as reported).",
+   "note": "The first round closed on 15-08-2026. A notice on the HSFDC portal says online applications are open again from 06-10-2026; ask the District Manager, HSFDC, for the last date.",
+   "note_hi": "पहला चरण 15-08-2026 को बंद हुआ। HSFDC पोर्टल की सूचना के अनुसार 06-10-2026 से ऑनलाइन आवेदन फिर खुले हैं; अंतिम तिथि ज़िला प्रबंधक, HSFDC से पूछें।"
+  },
+  "WCD-008": {
+   "name_hi": "मुख्यमंत्री बाल सेवा योजना (MMBSY)",
+   "benefit_short": "₹2,500 a month per child till 18, plus ₹12,000 a year; ₹51,000 for a girl's marriage.",
+   "age_max": 18,
+   "special": [
+    "child_care"
+   ]
+  },
+  "AGR-012": {
+   "name_hi": "फसल अवशेष प्रबंधन (CRM) – प्रोत्साहन राशि",
+   "benefit_short": "₹1,200 per acre for managing paddy straw without burning (2025-26)."
+  },
+  "ITI-001": {
+   "name_hi": "छात्रा प्रशिक्षु प्रोत्साहन योजना (राजकीय ITI)",
+   "benefit_short": "₹2,500 a year to each girl trainee of a Government ITI.",
+   "cls": [
+    "iti"
+   ],
+   "income_cap": 300000
+  },
+  "EDU-003": {
+   "name_hi": "मेधावी छात्र छात्रवृत्ति योजना",
+   "benefit_short": "₹1,800 a month for students who scored 95% or more in Class 10.",
+   "cls": [
+    "c11",
+    "c12"
+   ]
+  },
+  "EDU-005": {
+   "name_hi": "माननीय मुख्यमंत्री एकमुश्त छात्रवृत्ति",
+   "benefit_short": "₹1,11,000 one time for SC students who scored 90% or more in Class 12.",
+   "cls": [
+    "c12",
+    "ug"
+   ]
+  },
+  "BOCW-027": {
+   "name_hi": "व्यावसायिक/तकनीकी संस्थानों में छात्रावास हेतु वित्तीय सहायता (HBOCWWB)",
+   "benefit_short": "Up to ₹1,20,000 for hostel costs of a construction worker's child in a professional or technical institution.",
+   "btype": "Worker",
+   "occ": [
+    "bocw"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "BOCW-028": {
+   "name_hi": "पंजीकृत निर्माण श्रमिक की बेटी को इलेक्ट्रिक स्कूटर हेतु प्रोत्साहन (HBOCWWB)",
+   "benefit_short": "Up to ₹50,000 (or the ex-showroom price, whichever is lower) for an electric scooter for a daughter in higher education.",
+   "occ": [
+    "bocw"
+   ],
+   "gender": "Any",
+   "age_min": null,
+   "age_max": null
+  },
+  "BOCW-029": {
+   "name_hi": "श्रमिकों के मेधावी बच्चों (10वीं/12वीं) को प्रोत्साहन (HBOCWWB)",
+   "benefit_short": "Prize money as a fixed deposit for children of construction workers who score high marks in Class 10 or 12.",
+   "btype": "Worker",
+   "occ": [
+    "bocw"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "DWO-011": {
+   "name_hi": "अनुसूचित जाति/पिछड़ा वर्ग की विधवा/निराश्रित महिलाओं/लड़कियों को सिलाई प्रशिक्षण",
+   "benefit_short": "₹600 a month stipend, ₹300 a month for material and one sewing machine.",
+   "cat_raw": "SC / BC",
+   "income_cap": 250000
+  },
+  "DWO-012": {
+   "name_hi": "डॉ. अम्बेडकर चिकित्सा सहायता योजना (संशोधित – 2009)",
+   "benefit_short": "Help with the cost of surgery for serious illness (kidney, heart, liver, cancer, brain, knee, spine).",
+   "cat_raw": "SC / ST",
+   "income_cap": 100000,
+   "events": [
+    "diagnosis"
+   ]
+  },
+  "DWO-013": {
+   "name_hi": "उच्च प्रतियोगी/प्रवेश परीक्षा हेतु SC/BC विद्यार्थियों को वित्तीय सहायता",
+   "benefit_short": "Free coaching for IAS and other higher competitive examinations.",
+   "cat_raw": "SC / BC",
+   "income_cap": 250000
+  },
+  "DWO-014": {
+   "name_hi": "वाराणसी एवं अमृतसर यात्रा योजना",
+   "benefit_short": "₹1,000 or the second-class return train fare, whichever is less, once.",
+   "cat_raw": "SC",
+   "special": [
+    "pilgrim"
+   ]
+  },
+  "EMP-004": {
+   "name_hi": "एक परिवार एक नौकरी योजना",
+   "benefit_short": "Registration that opens the Employment Department's benefits for families with no member in a job.",
+   "occ": [
+    "jobseeker"
+   ]
+  },
+  "EMP-005": {
+   "name_hi": "आईटी सक्षम युवा योजना",
+   "benefit_short": "IT skill training and job support for unemployed IT graduates; an allowance may be paid.",
+   "occ": [
+    "jobseeker"
+   ]
+  },
+  "HBCKN-001": {
+   "name_hi": "पिछड़ा वर्ग के लिए HBCKN ऋण योजनाएँ (NBCFDC)",
+   "benefit_short": "Low-interest loans for business, crafts, women and education: up to ₹15 lakh.",
+   "btype": "Individual",
+   "cat_raw": "BC",
+   "income_cap": 300000,
+   "age_min": 18,
+   "age_max": 55
+  },
+  "HBCKN-002": {
+   "name_hi": "अल्पसंख्यक समुदाय के लिए HBCKN ऋण योजनाएँ (NMDFC)",
+   "benefit_short": "Low-interest term loans, small loans and education loans: up to ₹30 lakh.",
+   "btype": "Individual",
+   "cat_raw": "Minority",
+   "age_min": 18
+  },
+  "HBCKN-003": {
+   "name_hi": "दिव्यांगजन स्वावलंबन ऋण योजनाएँ (NDFDC, HBCKN के माध्यम से)",
+   "benefit_short": "Loans for business, vehicle, farming, assistive devices and education for persons with 40% or more disability.",
+   "btype": "Individual",
+   "cat_raw": "Any",
+   "dis_min": 40,
+   "age_min": 18
+  },
+  "HED-013": {
+   "name_hi": "निःशुल्क पासपोर्ट योजना",
+   "benefit_short": "Passport fee of ₹1,500 paid back to final-year UG/PG students of government colleges.",
+   "cls": [
+    "ug",
+    "pg"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "HSFDC-015": {
+   "name_hi": "झोटा बुग्गी/ऊँट/खच्चर गाड़ी योजना (HSFDC)",
+   "benefit_short": "Bank loan for a unit costing up to ₹1,50,000 with 50% subsidy (subsidy up to ₹10,000).",
+   "cat_raw": "SC",
+   "income_cap": 180000,
+   "occ": [
+    "entrepreneur",
+    "livestock"
+   ]
+  },
+  "HSFDC-016": {
+   "name_hi": "भेड़ पालन योजना (HSFDC)",
+   "benefit_short": "Bank loan for a unit costing up to ₹1,50,000 with 50% subsidy (subsidy up to ₹10,000).",
+   "cat_raw": "SC",
+   "income_cap": 180000,
+   "occ": [
+    "entrepreneur",
+    "livestock"
+   ]
+  },
+  "HSFDC-017": {
+   "name_hi": "सूअर पालन योजना (HSFDC)",
+   "benefit_short": "Bank loan for a unit costing up to ₹1,50,000 with 50% subsidy (subsidy up to ₹10,000).",
+   "cat_raw": "SC",
+   "income_cap": 180000,
+   "occ": [
+    "entrepreneur",
+    "livestock"
+   ]
+  },
+  "HSFDC-018": {
+   "name_hi": "मुर्गी पालन योजना (HSFDC)",
+   "benefit_short": "Bank loan for a unit costing up to ₹1,50,000 with 50% subsidy (subsidy up to ₹10,000).",
+   "cat_raw": "SC",
+   "income_cap": 180000,
+   "occ": [
+    "entrepreneur",
+    "livestock"
+   ]
+  },
+  "HSFDC-019": {
+   "name_hi": "डेयरी फार्मिंग योजना (HSFDC)",
+   "benefit_short": "Bank loan for a unit costing up to ₹1,50,000 with 50% subsidy (subsidy up to ₹10,000).",
+   "cat_raw": "SC",
+   "income_cap": 180000,
+   "occ": [
+    "entrepreneur",
+    "livestock"
+   ]
+  },
+  "HSFDC-020": {
+   "name_hi": "शिल्पी समृद्धि योजना",
+   "benefit_short": "Loan for a unit costing up to ₹50,000; 50% subsidy (up to ₹10,000) and 10% margin money.",
+   "cat_raw": "SC",
+   "income_cap": 300000,
+   "occ": [
+    "entrepreneur",
+    "artisan"
+   ]
+  },
+  "HSFDC-021": {
+   "name_hi": "महिला किसान योजना",
+   "benefit_short": "Loan for a unit costing up to ₹50,000; 50% subsidy (up to ₹10,000) and 10% margin money.",
+   "cat_raw": "SC",
+   "income_cap": 300000,
+   "occ": [
+    "farmer"
+   ]
+  },
+  "HSFDC-022": {
+   "name_hi": "ग्रीन बिज़नेस योजना – हरियाणा",
+   "benefit_short": "Loan for a unit costing up to ₹2,00,000 with 10% margin money and 50% subsidy.",
+   "btype": "Individual",
+   "cat_raw": "SC",
+   "income_cap": 300000,
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "HSFDC-023": {
+   "name_hi": "लघु व्यवसाय योजना",
+   "benefit_short": "Loan for a unit costing up to ₹2,00,000; 50% subsidy (up to ₹10,000) and 10% margin money.",
+   "cat_raw": "SC",
+   "income_cap": 300000,
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "LAB-002": {
+   "name_hi": "हरियाणा सिलिकोसिस पुनर्वास नीति – सिलिकोसिस बोर्ड की योजनाएँ",
+   "benefit_short": "₹4,000 monthly pension, ₹5 lakh one-time help, and family, death, education and marriage assistance.",
+   "btype": "Worker",
+   "cat_raw": "Any",
+   "special": [
+    "silicosis"
+   ]
+  },
+  "NRE-006": {
+   "name_hi": "सोलर इन्वर्टर चार्जर",
+   "benefit_short": "Subsidy of ₹6,000 (320 W) or ₹10,000 (640 W) on a solar charger for a home inverter.",
+   "btype": "Household",
+   "age_min": null,
+   "age_max": null
+  },
+  "NRE-007": {
+   "name_hi": "सोलर होम सिस्टम (मनोहर ज्योति)",
+   "benefit_short": "Subsidy of ₹15,000 per solar home system; 90% of the cost for Scheduled Caste families.",
+   "btype": "Household",
+   "age_min": null,
+   "age_max": null
+  },
+  "NRE-008": {
+   "name_hi": "सोलर वॉटर हीटिंग सिस्टम (घरेलू)",
+   "benefit_short": "Subsidy of ₹10,000 per 100 litres a day (up to ₹30,000) for FPC systems; ₹3,000 per 100 litres (up to ₹9,000) for others.",
+   "btype": "Household",
+   "age_min": null,
+   "age_max": null
+  },
+  "SAI-007": {
+   "name_hi": "विवाह अनुदान – पूर्व सैनिकों / युद्ध विधवाओं / युद्ध-दिव्यांग पूर्व सैनिकों की बेटियाँ",
+   "benefit_short": "₹11,000 to ₹51,000 for a daughter's marriage.",
+   "btype": "Individual",
+   "cat_raw": "Any",
+   "occ": [
+    "exserviceman",
+    "esm_child"
+   ],
+   "events": [
+    "marriage"
+   ]
+  },
+  "SAI-008": {
+   "name_hi": "द्वितीय विश्व युद्ध के पूर्व सैनिकों एवं उनकी विधवाओं को वित्तीय सहायता",
+   "benefit_short": "₹10,000 a month to World War II veterans and their widows.",
+   "gender": "Any",
+   "occ": [
+    "exserviceman"
+   ],
+   "income_cap": 200000,
+   "age_min": null
+  },
+  "SAI-009": {
+   "name_hi": "रक्षा बलों की युद्ध विधवाओं को वित्तीय सहायता",
+   "benefit_short": "₹3,000 a month, rising ₹400 every year, to widows of soldiers killed in the 1962, 1965 or 1971 wars.",
+   "occ": [
+    "exserviceman"
+   ]
+  },
+  "SEWA-020": {
+   "name_hi": "डॉ. श्यामा प्रसाद मुखर्जी दुर्घटना सहायता योजना",
+   "benefit_short": "₹1,00,000 on accidental death or total permanent disability."
+  },
+  "SEWA-021": {
+   "name_hi": "राष्ट्रीय पारिवारिक लाभ योजना (BPL परिवार)",
+   "benefit_short": "₹20,000 one time to a BPL family.",
+   "cat_raw": "BPL"
+  },
+  "SEWA-022": {
+   "name_hi": "हरियाणा पोस्ट मैट्रिक छात्रवृत्ति (अल्पसंख्यक)",
+   "benefit_short": "Fee up to ₹10,000 a year and a monthly allowance for minority students from Class 11 onward.",
+   "cls": [
+    "c11",
+    "c12",
+    "iti",
+    "diploma",
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "income_cap": 200000
+  },
+  "SEWA-023": {
+   "name_hi": "हरियाणा मेरिट-कम-मीन्स योजना (अल्पसंख्यक)",
+   "benefit_short": "₹30,000 a year for hostellers and ₹25,000 for day scholars in professional or technical courses.",
+   "btype": "Student",
+   "cls": [
+    "ug",
+    "pg"
+   ],
+   "income_cap": 250000
+  },
+  "TOUR-001": {
+   "name_hi": "कैलाश मानसरोवर यात्रा योजना 2016",
+   "benefit_short": "Up to ₹50,000 or half the cost of the yatra, whichever is less, once.",
+   "special": [
+    "pilgrim"
+   ]
+  },
+  "TOUR-002": {
+   "name_hi": "सिंधु दर्शन यात्रा योजना 2016",
+   "benefit_short": "Up to ₹10,000 or half the cost of the yatra, whichever is less, once.",
+   "special": [
+    "pilgrim"
+   ]
+  },
+  "TOUR-003": {
+   "name_hi": "स्वर्ण जयंती गुरु दर्शन यात्रा योजना 2016",
+   "benefit_short": "Up to ₹6,000 or half the cost of the yatra, whichever is less, once.",
+   "special": [
+    "pilgrim"
+   ]
+  },
+  "WCD-016": {
+   "name_hi": "विधवाओं के लिए अनुदानित ऋण योजना – हरियाणा महिला विकास निगम",
+   "benefit_short": "Loan up to ₹3,00,000 with a 25% subsidy (up to ₹50,000) for widowed, divorced or separated women.",
+   "special": [
+    "widow"
+   ],
+   "income_cap": 300000
+  },
+  "WCD-017": {
+   "name_hi": "शिक्षा ऋण योजना – हरियाणा महिला विकास निगम",
+   "benefit_short": "5% a year interest subsidy on a bank education loan for girls in higher education.",
+   "cls": [
+    "diploma",
+    "ug",
+    "pg",
+    "phd"
+   ]
+  },
+  "WCD-018": {
+   "name_hi": "घरेलू हिंसा से संरक्षण",
+   "benefit_short": "Counselling, mediation and protection for women facing domestic violence.",
+   "gender": "F",
+   "special": [
+    "victim"
+   ]
+  },
+  "AGR-024": {
+   "name_hi": "प्रधानमंत्री किसान मानधन योजना",
+   "benefit_short": "Assured pension of ₹3,000 a month after 60 for small and marginal farmers who join between 18 and 40.",
+   "occ": [
+    "farmer"
+   ]
+  },
+  "AGR-025": {
+   "name_hi": "एग्री-क्लिनिक एवं एग्री-बिज़नेस केंद्र योजना (ACABC)",
+   "benefit_short": "45 days of free residential training, then help with a loan and subsidy to start an agri venture.",
+   "btype": "Individual",
+   "occ": [
+    "entrepreneur",
+    "jobseeker"
+   ]
+  },
+  "AH-009": {
+   "name_hi": "राष्ट्रीय पशुधन मिशन – उद्यमिता विकास",
+   "benefit_short": "50% capital subsidy: up to ₹25 lakh for a poultry breeding unit, up to ₹50 lakh for a sheep/goat unit.",
+   "btype": "Farmer",
+   "cat_raw": "Any",
+   "occ": [
+    "livestock",
+    "entrepreneur"
+   ]
+  },
+  "DC-009": {
+   "name_hi": "प्रधानमंत्री छात्रवृत्ति योजना – राज्य/केंद्र शासित प्रदेश पुलिस कर्मियों के आश्रित",
+   "benefit_short": "₹3,000 a month for girls and ₹2,500 for boys in a first professional degree.",
+   "cls": [
+    "ug",
+    "pg"
+   ],
+   "special": [
+    "police_ward"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "DIC-036": {
+   "name_hi": "MSME सस्टेनेबल (ZED) प्रमाणन योजना",
+   "benefit_short": "Subsidy on the cost of ZED certification and a ₹10,000 joining reward (Bronze becomes free).",
+   "occ": [
+    "entrepreneur"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "DIC-037": {
+   "name_hi": "SC/ST के लिए विशेष क्रेडिट लिंक्ड कैपिटल सब्सिडी योजना (SCLCSS)",
+   "benefit_short": "25% subsidy (up to ₹25 lakh) on plant and machinery bought with a bank loan.",
+   "btype": "Enterprise",
+   "cat_raw": "SC / ST",
+   "occ": [
+    "entrepreneur"
+   ],
+   "age_min": null
+  },
+  "DWO-015": {
+   "name_hi": "निःशुल्क कोचिंग योजना (विमुक्त, घुमंतू एवं अर्ध-घुमंतू समुदाय)",
+   "benefit_short": "Coaching fee paid for competitive examinations, for DNT students with family income up to ₹2.5 lakh.",
+   "cat_raw": "DNT",
+   "income_cap": 250000
+  },
+  "DWO-016": {
+   "name_hi": "अनुसूचित जाति के विद्यार्थियों की मेरिट उन्नयन योजना (केंद्र प्रायोजित)",
+   "benefit_short": "Package of ₹25,000 a year per student for extra coaching, in selected schools.",
+   "cls": [
+    "c9",
+    "c10",
+    "c11",
+    "c12"
+   ]
+  },
+  "DWO-017": {
+   "name_hi": "नमस्ते / हाथ से मैला ढोने वालों के पुनर्वास हेतु स्वरोज़गार योजना",
+   "benefit_short": "₹40,000 one-time cash help to an identified manual scavenger, plus skill training and loan subsidy.",
+   "btype": "Individual",
+   "cat_raw": "Any",
+   "occ": [
+    "safai"
+   ]
+  },
+  "DWO-018": {
+   "name_hi": "डॉ. अम्बेडकर ब्याज सब्सिडी योजना – OBC/EBC विद्यार्थियों के विदेश अध्ययन ऋण पर",
+   "benefit_short": "Interest on an education loan up to ₹20 lakh for study abroad paid by the Government during the moratorium.",
+   "cls": [
+    "pg",
+    "phd"
+   ]
+  },
+  "FISH-006": {
+   "name_hi": "प्रधानमंत्री मत्स्य किसान समृद्धि सह-योजना (PM-MKSSY)",
+   "benefit_short": "Registration on the national fisheries platform, help with loans and insurance for fish farmers.",
+   "occ": [
+    "fish"
+   ]
+  },
+  "HED-014": {
+   "name_hi": "प्रधानमंत्री उच्चतर शिक्षा प्रोत्साहन योजना – ब्याज सब्सिडी",
+   "benefit_short": "Interest subsidy on an education loan up to ₹10 lakh for professional or technical courses.",
+   "cls": [
+    "ug",
+    "pg"
+   ],
+   "income_cap": 450000,
+   "age_min": null,
+   "age_max": null
+  },
+  "HLTH-012": {
+   "name_hi": "सुरक्षित मातृत्व आश्वासन योजना (SUMAN)",
+   "benefit_short": "Free delivery, including caesarean, check-ups and newborn care at government health facilities.",
+   "gender": "F",
+   "events": [
+    "birth"
+   ]
+  },
+  "HLTH-013": {
+   "name_hi": "राष्ट्रीय आरोग्य निधि – इलाज हेतु वित्तीय सहायता",
+   "benefit_short": "Help with treatment costs in government hospitals; up to ₹5 lakh for cancer patients.",
+   "btype": "Individual",
+   "cat_raw": "BPL",
+   "events": [
+    "diagnosis"
+   ]
+  },
+  "ITI-008": {
+   "name_hi": "राष्ट्रीय शिक्षुता प्रशिक्षण योजना (NATS)",
+   "benefit_short": "One year of apprenticeship with a monthly stipend of ₹2,758 to ₹4,984.",
+   "occ": [
+    "jobseeker"
+   ]
+  },
+  "LAB-003": {
+   "name_hi": "प्रधानमंत्री विकसित भारत रोज़गार योजना",
+   "benefit_short": "Up to ₹15,000 in two instalments to a person joining a first job covered by EPF.",
+   "occ": [
+    "jobseeker"
+   ]
+  },
+  "LAB-004": {
+   "name_hi": "अटल बीमित व्यक्ति कल्याण योजना",
+   "benefit_short": "Half of average daily wages for up to 90 days to an ESI-insured worker who loses the job.",
+   "btype": "Worker",
+   "occ": [
+    "hlwb"
+   ]
+  },
+  "LAB-005": {
+   "name_hi": "बंधुआ मज़दूरों के पुनर्वास की केंद्रीय योजना",
+   "benefit_short": "Rehabilitation help of ₹1,00,000 or more to a rescued bonded labourer.",
+   "special": [
+    "bonded"
+   ]
+  },
+  "LDM-008": {
+   "name_hi": "कौशल ऋण योजना",
+   "benefit_short": "Bank loan of ₹5,000 to ₹1,50,000 for a skill course; repayment after the course.",
+   "age_min": null
+  },
+  "SAI-010": {
+   "name_hi": "केंद्रीय सैनिक बोर्ड – पूर्व सैनिकों एवं आश्रितों के लिए कल्याण अनुदान (RMEWF / AFFDF)",
+   "benefit_short": "Grants for penury, children's education, medical treatment, disabled children and widows' training.",
+   "btype": "Individual",
+   "cat_raw": "Any",
+   "occ": [
+    "exserviceman",
+    "esm_child"
+   ]
+  },
+  "SAI-011": {
+   "name_hi": "प्रधानमंत्री छात्रवृत्ति योजना (पूर्व सैनिकों के आश्रित)",
+   "benefit_short": "₹2,500 a month for boys and ₹3,000 for girls in a first professional degree.",
+   "occ": [
+    "esm_child",
+    "exserviceman"
+   ],
+   "cls": [
+    "diploma",
+    "ug"
+   ],
+   "age_min": null,
+   "age_max": null
+  },
+  "SEWA-025": {
+   "name_hi": "दिव्यांग विद्यार्थियों के लिए केंद्रीय छात्रवृत्तियाँ (DEPwD)",
+   "benefit_short": "Pre-matric, post-matric, top-class and overseas scholarships and free coaching.",
+   "btype": "Student",
+   "cat_raw": "Any",
+   "dis_min": 40
+  },
+  "SEWA-026": {
+   "name_hi": "नेशनल ट्रस्ट योजनाएँ – ऑटिज़्म, सेरेब्रल पाल्सी, बौद्धिक एवं बहु-दिव्यांगता",
+   "benefit_short": "Niramaya health cover up to ₹1,00,000, day care, group home and respite care.",
+   "btype": "Individual",
+   "cat_raw": "Any",
+   "dis_min": 40
+  },
+  "SEWA-027": {
+   "name_hi": "अव्यय – वरिष्ठ नागरिकों के लिए राष्ट्रीय कार्य योजना: स्वास्थ्य एवं आश्रय",
+   "benefit_short": "Free stay and care in aided senior-citizen homes for those with no means of support.",
+   "special": [
+    "shelter"
+   ]
+  },
+  "SEWA-028": {
+   "name_hi": "स्माइल – ट्रांसजेंडर व्यक्तियों के लिए आजीविका एवं पुनर्वास सहायता",
+   "benefit_short": "Garima Greh shelter homes, ₹13,500 a year scholarship and support to parents.",
+   "btype": "Individual",
+   "cat_raw": "Any",
+   "gender": "T"
+  },
+  "TECH-003": {
+   "name_hi": "AICTE छात्रवृत्तियाँ – प्रगति (छात्राएँ) एवं सक्षम (दिव्यांग)",
+   "benefit_short": "₹50,000 a year for each year of a technical diploma or degree.",
+   "btype": "Student",
+   "cat_raw": "Any",
+   "cls": [
+    "diploma",
+    "ug"
+   ]
+  },
+  "DIC-034": {
+   "name_hi": "हरियाणा कृषि-व्यवसाय एवं खाद्य प्रसंस्करण नीति 2026 – योजनाएँ",
+   "benefit_short": "Capital subsidy of 25% to 45% for food-processing units, cold chains and mini food parks.",
+   "btype": "Enterprise",
+   "cat_raw": "Any",
+   "occ": [
+    "entrepreneur"
+   ]
+  },
+  "SEWA-024": {
+   "name_hi": "समर्थ वृद्ध सेवा आश्रम योजना, 2024 – वरिष्ठ नागरिकों के लिए वृद्धाश्रम",
+   "benefit_short": "Free stay, daily help and medical care in a registered old age home.",
+   "special": [
+    "shelter"
+   ]
+  },
+  "WCD-019": {
+   "name_hi": "महिलाओं एवं किशोरियों के लिए राज्य स्तरीय पुरस्कार (WCD)",
+   "benefit_short": "Awards from ₹21,000 to ₹5 lakh for women with outstanding work, on nomination."
+  },
+  "AGR-023": {
+   "name_hi": "मुख्यमंत्री प्रगतिशील किसान सम्मान योजना",
+   "benefit_short": "Cash awards up to ₹5 lakh for progressive farmers, chosen on points."
+  },
+  "DC-010": {
+   "name_hi": "परिवार पहचान पत्र (PPP / फैमिली ID) – नामांकन, सुधार, आय सत्यापन एवं शिकायत",
+   "benefit_short": "The 8-character Family ID needed for most State schemes; make it or correct it here."
+  }
+ },
+ "slabs": {
+  "DIC-003a": {
+   "label": "Second loan to expand or upgrade a unit already financed under PMEGP / REGP / MUDRA",
+   "benefit": "15% subsidy; project cost up to ₹1 crore (manufacturing, subsidy up to ₹15 lakh) or ₹25 lakh (service, subsidy up to ₹3.75 lakh)"
+  },
+  "AH-009a": {
+   "benefit": "One-time 50% capital subsidy, up to ₹25 lakh per unit (parent farm, rural hatchery and mother unit with at least 1,000 parent layers)."
+  },
+  "AH-009b": {
+   "benefit": "Capital subsidy up to ₹50 lakh, released in two equal instalments through SIDBI."
+  },
+  "DWO-017a": {
+   "label": "NAMASTE – safety gear, training and health cover for sewer and septic-tank workers",
+   "benefit": "Emergency Response Sanitation Units with safety devices and trained workers in every district headquarters."
+  },
+  "SEWA-025a": {
+   "cls": [
+    "c9",
+    "c10"
+   ]
+  },
+  "SEWA-025b": {
+   "cls": [
+    "c11",
+    "c12",
+    "iti",
+    "diploma",
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "benefit": "Maintenance allowance by course group, e.g. ₹1,600 a month for hostellers and ₹750 for day scholars in degree courses (Group 1)."
+  },
+  "SEWA-025c": {
+   "cls": [
+    "ug",
+    "pg"
+   ]
+  },
+  "SEWA-025d": {
+   "cls": [
+    "pg",
+    "phd"
+   ]
+  },
+  "LAB-002f": {
+   "benefit": "For workers' children, per year: Class 1–5 ₹5,000; 6–8 ₹6,000; 9–10 ₹8,000; 11–12 ₹10,000; ITI / diploma / degree ₹12,000."
+  },
+  "TECH-003a": {
+   "cls": [
+    "diploma"
+   ]
+  },
+  "TECH-003b": {
+   "cls": [
+    "ug"
+   ]
+  },
+  "TECH-003c": {
+   "cls": [
+    "diploma"
+   ]
+  },
+  "HBCKN-001d": {
+   "cls": [
+    "ug",
+    "pg"
+   ]
+  },
+  "HBCKN-002e": {
+   "cls": [
+    "ug",
+    "pg"
+   ]
+  },
+  "HBCKN-002f": {
+   "cls": [
+    "ug",
+    "pg"
+   ]
+  },
+  "HBCKN-003g": {
+   "cls": [
+    "ug",
+    "pg"
+   ]
+  }
+ },
+ "corrections": [
+  {
+   "id": "FOR-001",
+   "set": {
+    "btype": "Student",
+    "cls": [
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "why": "Eligibility text: school children of class 6–12. Was shown as eligible to every adult.",
+   "source": "sheet text; DATA-ISSUES.md"
+  },
+  {
+   "id": "SEWA-007",
+   "set": {
+    "age_max": 18
+   },
+   "why": "Eligibility text: children 0–18 years.",
+   "source": "sheet text; DATA-ISSUES.md"
+  },
+  {
+   "id": "HLTH-003",
+   "set": {
+    "age_max": 18
+   },
+   "why": "Eligibility text: children 0–18 years.",
+   "source": "sheet text; DATA-ISSUES.md"
+  },
+  {
+   "id": "SEWA-006",
+   "set": {
+    "special": [
+     "widower"
+    ]
+   },
+   "why": "Widower aged 40+ or never-married 45–60; without the marker every man aged 40–60 was shown it.",
+   "source": "sheet text; DATA-ISSUES.md"
+  },
+  {
+   "id": "DIC-003",
+   "set": {
+    "level": "Central"
+   },
+   "why": "PMEGP is a Central Sector scheme run through KVIC; the sheet's own remark on DIC-003a says the parent row is to be corrected.",
+   "source": "Schemes Master v5.11, DIC-003a Remarks"
+  },
+  {
+   "id": "SEWA-018",
+   "set": {
+    "benefit_short": "₹1,700 per month for each family member.",
+    "link": "https://socialjusticehry.gov.in/financial-assistance-to-kasmiri-migrants-families-schemes/"
+   },
+   "why": "Sheet listed three conflicting rates (₹1,250 / ₹1,500 / ₹1,700). The department page states ₹1,700.",
+   "source": "socialjusticehry.gov.in/financial-assistance-to-kasmiri-migrants-families-schemes/ (opened 02-12-2026)"
+  },
+  {
+   "id": "SCI-002",
+   "set": {
+    "benefit_short": "₹4,000 per month in years 1 to 3 and ₹6,000 per month in years 4 and 5, plus a one-time mentorship grant.",
+    "link": "https://harchhatravratti.highereduhry.ac.in",
+    "note": "Applications for 2026-27 are open on the Har-Chhatravratti portal from 12-11-2026 to 12-01-2027.",
+    "note_hi": "2026-27 के आवेदन हर-छात्रवृत्ति पोर्टल पर 12-11-2026 से 12-01-2027 तक खुले हैं।"
+   },
+   "why": "Sheet had no amount ('to be confirmed').",
+   "source": "harchhatravratti.highereduhry.ac.in/Notices/POSEGuidelinesandAnnesures2026.pdf (opened 02-12-2026)"
+  },
+  {
+   "id": "EDU-006",
+   "set": {
+    "gender": "Any"
+   },
+   "why": "The department's notification is titled 'Monthly Stipend to Grandson and Granddaughter of Freedom Fighters studying in classes Ist to XIIth' (boys and girls); the sheet's Gender = F hid it from boys. The SC/BC-A condition is also not in the notification but is left for the DEO to confirm.",
+   "source": "Directorate of School Education memo dated 24-08-2021, cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2021/08/2021082523.pdf (opened 02-12-2026)"
+  },
+  {
+   "id": "FISH-002",
+   "set": {
+    "benefit_short": "50% subsidy on fishing nets, pond inputs and pond renovation; 60% on a solar system.",
+    "link": "https://harfish.gov.in/schemes-programmes/"
+   },
+   "why": "Sheet gave the SC net rate (60%, ₹24,000) as this programme's; the department pages give 50% / ₹20,000 here and 60% under the SC scheme.",
+   "source": "harfish.gov.in scheme pages for each component (opened 02-12-2026)"
+  },
+  {
+   "id": "TECH-001",
+   "set": {
+    "benefit_short": "₹500 per month to the top 15% of students by merit in each semester.",
+    "link": "https://harchhatravratti.highereduhry.ac.in",
+    "note": "The scholarship portal shows this scheme as closed on 30-06-2024 and no later round. Ask your polytechnic's principal.",
+    "note_hi": "छात्रवृत्ति पोर्टल पर यह योजना 30-06-2024 को बंद दिखाई गई है, बाद का कोई चरण नहीं दिखा। अपने पॉलिटेक्निक के प्रधानाचार्य से पूछें।"
+   },
+   "why": "Sheet had 'Scholarship as notified (confirm)'.",
+   "source": "harchhatravratti.highereduhry.ac.in/Notices/Merit_cum_means_2024.pdf (opened 02-12-2026)"
+  },
+  {
+   "id": "FOR-006",
+   "set": {
+    "link": "https://haryanaforest.gov.in/van-mitra-scheme/",
+    "note": "The Forest Department's page says the portal closed for registration on 27-03-2024. Ask the DFO office when the next registration opens.",
+    "note_hi": "वन विभाग के पृष्ठ के अनुसार पंजीकरण पोर्टल 27-03-2024 को बंद हुआ। अगला पंजीकरण कब खुलेगा, DFO कार्यालय से पूछें।"
+   },
+   "why": "Scheme page with the gazette notification found; registration status stated there.",
+   "source": "haryanaforest.gov.in/van-mitra-scheme/ (opened 02-12-2026)"
+  },
+  {
+   "id": "RD-006",
+   "set": {
+    "link": "https://haryanarural.gov.in/pradhan-mantri-krishi-sinchayee-yojana-erstwhile-watershed-management-programme-iwmp-now-pmksy/",
+    "note": "Karnal is not in the list of project districts on the Rural Development Department's page for this scheme.",
+    "note_hi": "ग्रामीण विकास विभाग के पृष्ठ पर इस योजना के परियोजना ज़िलों की सूची में करनाल नहीं है।"
+   },
+   "why": "Area scheme; the department page names the project districts.",
+   "source": "haryanarural.gov.in PMKSY watershed page (opened 02-12-2026)"
+  },
+  {
+   "id": "COOP-002",
+   "set": {
+    "note": "The settlement window was reported to end on 31-03-2026 and no extension was found. Ask your PACS or the Assistant Registrar, Cooperative Societies.",
+    "note_hi": "निपटान की अवधि 31-03-2026 को समाप्त बताई गई है और कोई विस्तार नहीं मिला। अपनी PACS या सहायक रजिस्ट्रार, सहकारी समितियाँ से पूछें।"
+   },
+   "why": "Sheet's own change log records the window as reported to 31-03-2026; no extension found in the Budget 2026-27 papers or press.",
+   "source": "Schemes Master v5.11 change log; Haryana Budget Speech 2026-27"
+  },
+  {
+   "id": "WCD-009",
+   "set": {
+    "link": "https://wcdhry.gov.in/schemes-for-children/poshan-abhiyan/"
+   },
+   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "source": "wcdhry.gov.in/schemes-for-children/poshan-abhiyan/ – department page describing the fortified milk scheme (opened 02-12-2026)"
+  },
+  {
+   "id": "WCD-014",
+   "set": {
+    "link": "https://wcdhry.gov.in/dbt-schemes/"
+   },
+   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "source": "wcdhry.gov.in/dbt-schemes/ – department DBT scheme list naming the scheme (opened 02-12-2026)"
+  },
+  {
+   "id": "WCD-015",
+   "set": {
+    "link": "https://wcdhry.gov.in/mahila-ashram-karnal/"
+   },
+   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "source": "wcdhry.gov.in/mahila-ashram-karnal/ – department notice of 07-07-2026 with the admission advertisement and guidelines (opened 02-12-2026)"
+  },
+  {
+   "id": "SEWA-014",
+   "set": {
+    "link": "https://haryanarural.gov.in/pradhan-mantri-adarsh-gram-yojana-pmagy/"
+   },
+   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "source": "haryanarural.gov.in/pradhan-mantri-adarsh-gram-yojana-pmagy/ – department scheme page (opened 02-12-2026)"
+  },
+  {
+   "id": "RD-014",
+   "set": {
+    "link": "https://haryanarural.gov.in/mahatama-gandhi-gramin-basti-yojna-scheme-mggbys/"
+   },
+   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "source": "haryanarural.gov.in/mahatama-gandhi-gramin-basti-yojna-scheme-mggbys/ – department scheme page (opened 02-12-2026)"
+  },
+  {
+   "id": "FOR-005",
+   "set": {
+    "link": "https://haryanaforest.gov.in/agro-forestry/"
+   },
+   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "source": "haryanaforest.gov.in/agro-forestry/ – department agro-forestry page (opened 02-12-2026)"
+  },
+  {
+   "id": "FISH-004",
+   "set": {
+    "link": "https://harfish.gov.in/scheme/pradhan-mantri-matsya-sampada-yojana-pmmsy-27/"
+   },
+   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "source": "harfish.gov.in/scheme/pradhan-mantri-matsya-sampada-yojana-pmmsy-27/ – department page for the ornamental fish unit under PMMSY (opened 02-12-2026)"
+  }
+ ]
 }

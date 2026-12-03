@@ -13,7 +13,8 @@ var W = {
   brand:{en:'Meri Yojana – Karnal',hi:'मेरी योजना – करनाल'}, brandSub:{en:'Government of Haryana • District Administration, Karnal',hi:'हरियाणा सरकार • ज़िला प्रशासन, करनाल'},
   tab1:{en:'How it works',hi:'कैसे काम करता है'}, tab2:{en:'All schemes',hi:'सभी योजनाएँ'}, tab3:{en:'Departments',hi:'विभाग'},
   title1:{en:'Your government',hi:'आपकी सरकारी'}, title2:{en:'schemes',hi:'योजनाएँ'},
-  standfirst:{en:'Which of the 272 government schemes in District Karnal are yours: find out in six questions.',hi:'करनाल ज़िले की 272 सरकारी योजनाओं में से आपकी कौन-सी हैं, छह सवालों में जानिए।'},
+  closedNow:{en:'Applications are closed at present. Ask the department when they will open again.',hi:'इस समय आवेदन बंद हैं। दोबारा कब खुलेंगे, यह विभाग से पूछें।'},
+  standfirst:{en:'Which of the 347 government schemes in District Karnal are yours: find out in six questions.',hi:'करनाल ज़िले की 347 सरकारी योजनाओं में से आपकी कौन-सी हैं, छह सवालों में जानिए।'},
   browseSee:{en:'See all schemes',hi:'सभी योजनाएँ देखें'},
   whoH:{en:'Who are you looking for?',hi:'किसके लिए देख रहे हैं?'}, deptH:{en:'By department',hi:'विभाग के अनुसार'},
   nSchemes:{en:'{n} schemes',hi:'{n} योजनाएँ'}, nDepts:{en:'{n} departments',hi:'{n} विभाग'},
@@ -173,7 +174,7 @@ var OCC = {
   esm_child:{en:'Child of an ex-serviceman',hi:'पूर्व सैनिक की संतान'},
   defence:{en:'Serving / former Armed Forces, CAPF or Agniveer',hi:'सेवारत / पूर्व सशस्त्र बल, CAPF या अग्निवीर'},
   tree_owner:{en:'Owns or looks after a tree over 75 years old',hi:'75 वर्ष से पुराने पेड़ के मालिक / संरक्षक'},
-  safai:{en:'Sanitation worker (safai karamchari) or their dependant',hi:'सफ़ाई कर्मचारी या उनके आश्रित'}
+  safai:{en:'Sanitation worker (safai karamchari), manual scavenger, or their dependant',hi:'सफ़ाई कर्मचारी, हाथ से मैला ढोने वाले, या उनके आश्रित'}
 };
 var CLASSES = (function(){ var a=[]; for (var i=1;i<=12;i++) a.push({v:'c'+i,en:'Class '+i,hi:'कक्षा '+i});
   return a.concat([{v:'iti',en:'ITI',hi:'आईटीआई'},{v:'diploma',en:'Diploma',hi:'डिप्लोमा'},
@@ -201,7 +202,11 @@ var SIT_SPECIAL = {
   freedom:{en:'Freedom fighter, Emergency or Hindi satyagrahi, or their dependant',hi:'स्वतंत्रता सेनानी, आपातकाल या हिंदी सत्याग्रही, या उनके आश्रित'},
   kashmiri:{en:'Kashmiri migrant family',hi:'कश्मीरी प्रवासी परिवार'},
   padma:{en:'Padma award winner',hi:'पद्म पुरस्कार विजेता'},
-  widower:{en:'Widower (wife has died), or never married and aged 45 or more',hi:'विधुर (पत्नी का निधन हुआ), या 45+ आयु और कभी विवाह नहीं हुआ'}
+  widower:{en:'Widower (wife has died), or never married and aged 45 or more',hi:'विधुर (पत्नी का निधन हुआ), या 45+ आयु और कभी विवाह नहीं हुआ'},
+  pilgrim:{en:'Went on, or plan to go on, a pilgrimage (Kailash Mansarovar, Sindhu Darshan, Guru Darshan, Varanasi, Amritsar)',hi:'तीर्थ यात्रा की है या करने वाले हैं (कैलाश मानसरोवर, सिंधु दर्शन, गुरु दर्शन, वाराणसी, अमृतसर)'},
+  silicosis:{en:'Worker with silicosis (lung disease from stone dust), or their family',hi:'सिलिकोसिस (पत्थर की धूल से फेफड़ों की बीमारी) से पीड़ित श्रमिक या उनका परिवार'},
+  bonded:{en:'Rescued bonded labourer',hi:'मुक्त कराया गया बंधुआ मज़दूर'},
+  police_ward:{en:'Child or widow of a police personnel killed in a terror or Naxal attack',hi:'आतंकी / नक्सली हमले में शहीद पुलिसकर्मी की संतान या विधवा'}
 };
 var RES = [
   {v:'r0',en:'Less than 1 year',hi:'1 वर्ष से कम'},{v:'r1',en:'1 to 3 years',hi:'1 से 3 वर्ष'},{v:'r2',en:'3 to 5 years',hi:'3 से 5 वर्ष'},
@@ -359,7 +364,7 @@ function noticeLine(){
   return h;
 }
 function renderStart(){
-  var m = DATA.meta, ready = S.length > 0, built = m.built ? m.built.split(' ')[0] : '02-12-2026', nd = ready ? sectorList().length : 23;
+  var m = DATA.meta, ready = S.length > 0, built = m.built ? m.built.split(' ')[0] : '03-12-2026', nd = ready ? sectorList().length : 23;
   var h = '<section class="masthead-wrap"><div class="band" aria-hidden="true">'+
     '<div class="cell c1 tall"></div><div class="cell art span2"><svg><use href="#art-ppp"/></svg></div><div class="cell c2"></div><div class="cell art"><svg><use href="#art-wheat"/></svg></div><div class="cell c3 hide-sm"></div>'+
     '<div class="cell art"><svg><use href="#art-rupee"/></svg></div><div class="cell c4"></div><div class="cell art"><svg><use href="#art-house"/></svg></div><div class="cell c2 hide-sm"></div><div class="cell c3 hide-sm"></div></div>'+
@@ -368,7 +373,7 @@ function renderStart(){
   h += '<section class="chapter who"><div class="menu-h" data-reveal><h2>'+esc(T(W.whoH))+'</h2><span class="count" id="who-n">'+(ready ? esc(fill(T(W.nSchemes), {n: S.length})) : '')+'</span></div><ul class="menu" id="menu-who">'+menuWho()+'</ul>'+
     '<div class="menu-h menu-h2" data-reveal id="depts"><h2>'+esc(T(W.deptH))+'</h2><span class="count" id="dept-n">'+(ready ? esc(fill(T(W.nDepts), {n: nd})) : '')+'</span></div><ul class="menu depts" id="menu-depts">'+(ready ? menuDepts() : '')+'</ul></section>';
   h += '<section class="chapter how" id="how"><div class="intro"><h2 data-reveal>'+esc(T(W.homeHowH))+'</h2><p data-reveal data-i="1">'+esc(T(W.howL))+'</p></div><div class="acc" id="acc">'+accordion()+'</div></section>';
-  h += '<section class="chapter count-chapter"><h2 data-reveal>'+esc(T(W.countH))+'</h2><div><p class="figure"><span id="fig" data-count>'+(m.schemes || 272)+'</span></p><p class="caption" id="fig-cap" data-reveal data-i="2">'+esc(fill(T(W.countCap), {d: nd, b: built}))+'</p></div><p class="source" id="notice">'+noticeLine()+'</p></section>';
+  h += '<section class="chapter count-chapter"><h2 data-reveal>'+esc(T(W.countH))+'</h2><div><p class="figure"><span id="fig" data-count>'+(m.schemes || 347)+'</span></p><p class="caption" id="fig-cap" data-reveal data-i="2">'+esc(fill(T(W.countCap), {d: nd, b: built}))+'</p></div><p class="source" id="notice">'+noticeLine()+'</p></section>';
   h += '<section class="about-wrap"><div class="panel" id="panel"><h2 data-reveal>'+esc(T(W.aboutH))+'</h2><div class="blocks" id="blocks">'+blocks()+'</div><div class="emblem"><img src="emblem.png" alt="" width="120" height="150" loading="lazy"></div></div></section>';
   return h;
 }
@@ -503,6 +508,7 @@ function card(x, kind){
   h += '<'+tag+' class="ttl">'+esc(title)+'</'+tag+'>'+(alt?'<p class="alt">'+esc(alt)+'</p>':'');
   if (s.benefit_short || s.benefit) h += '<p class="ben">'+esc(benefitLine(s))+'</p>';
   if (s.note) h += '<p class="note">'+esc(lang === 'hi' && s.note_hi ? s.note_hi : s.note)+'</p>';
+  else if (/window closed|dormant/i.test(s.verif_raw || '')) h += '<p class="note">'+esc(T(W.closedNow))+'</p>';
   h += sayBtn();
   if (ev.window) h += '<span class="window">'+esc(fill(T(W.applyWithin), {w: ev.window}))+'</span>';
   var ms = (ev.slabs || []).filter(function(z){ return z.match; });

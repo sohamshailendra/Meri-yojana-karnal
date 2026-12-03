@@ -31,7 +31,7 @@ var P = {
   dis70:            { types: ['Individual','Household'], gender: 'T', age: 25, cats: ['SC'], income: 'i1', occ: ['none'], dis: 'd4', events: ['none'], res: 'r4' },
   new_resident:     { types: ['Individual','Household'], gender: 'F', age: 35, cats: ['GEN'], income: 'i2', occ: ['none'], dis: 'none', events: ['none'], res: 'r0' },
   every_event:      { types: ['Individual','Household'], gender: 'F', age: 45, cats: ['GEN'], income: 'i2', occ: ['none'], dis: 'none',
-                      events: ['birth','marriage','death','accident','diagnosis','acid','widow','child_care','shelter','victim','unemployed','family_planning','freedom','kashmiri','padma'], res: 'r4' },
+                      events: ['birth','marriage','death','accident','diagnosis','acid','widow','child_care','shelter','victim','unemployed','family_planning','freedom','kashmiri','padma','widower','pilgrim','silicosis','bonded','police_ward'], res: 'r4' },
   every_category:   { types: ['Individual','Household'], gender: 'F', age: 45, cats: ['SC','BC-A','BC-B','DNT','ST','MINORITY','EWS','BPL','AAY'], income: 'i1', occ: ['none'], dis: 'none', events: ['none'], res: 'r4' },
   every_occ:        { types: ['Student','Individual','Household','Worker','Farmer','Enterprise'], gender: 'M', age: 30, cats: ['GEN'], income: 'i3',
                       occ: ['bocw','hlwb','unorganised','farmer','livestock','dairy_coop','fish','sports','shg','entrepreneur','jobseeker','journalist','vendor','artisan','exserviceman','esm_child','defence','tree_owner','safai'], cls: 'ug', dis: 'none', events: ['none'], res: 'r4' },
@@ -55,7 +55,16 @@ var P = {
   kashmiri:         { types: ['Household','Individual'], gender: 'F', age: 50, cats: ['GEN'], income: 'i2', occ: ['none'], dis: 'none', events: ['kashmiri','shelter'], res: 'r1' },
   safai_woman:      { types: ['Individual','Household'], gender: 'F', age: 34, cats: ['SC'], income: 'i2', occ: ['safai'], dis: 'none', events: ['none'], res: 'r4' },
   sc_self_employ:   { types: ['Individual','Household'], gender: 'M', age: 28, cats: ['SC'], income: 'i3', occ: ['entrepreneur'], dis: 'none', events: ['none'], res: 'r4' },
-  sc_student_ug_loan: { types: ['Student'], gender: 'M', age: 20, cats: ['SC'], income: 'i4', occ: ['safai'], cls: 'ug', dis: 'none', events: ['none'], res: 'r4' }
+  sc_student_ug_loan: { types: ['Student'], gender: 'M', age: 20, cats: ['SC'], income: 'i4', occ: ['safai'], cls: 'ug', dis: 'none', events: ['none'], res: 'r4' },
+  minority_student: { types: ['Student'], gender: 'F', age: 17, cats: ['MINORITY'], income: 'i2', occ: ['none'], cls: 'c11', dis: 'none', events: ['none'], res: 'r4' },
+  bc_self_employ:   { types: ['Individual','Household'], gender: 'F', age: 30, cats: ['BC-A'], income: 'i2', occ: ['entrepreneur'], dis: 'none', events: ['none'], res: 'r4' },
+  dnt_student:      { types: ['Student'], gender: 'M', age: 22, cats: ['DNT'], income: 'i2', occ: ['none'], cls: 'ug', dis: 'none', events: ['none'], res: 'r4' },
+  transgender:      { types: ['Individual','Household'], gender: 'T', age: 24, cats: ['GEN'], income: 'i2', occ: ['none'], dis: 'none', events: ['none'], res: 'r4' },
+  silicosis_worker: { types: ['Worker'], gender: 'M', age: 45, cats: ['GEN'], income: 'i2', occ: ['none'], dis: 'none', events: ['silicosis'], res: 'r4' },
+  pilgrim_sc:       { types: ['Individual','Household'], gender: 'M', age: 58, cats: ['SC'], income: 'i2', occ: ['none'], dis: 'none', events: ['pilgrim'], res: 'r4' },
+  war_widow:        { types: ['Individual','Household'], gender: 'F', age: 80, cats: ['GEN'], income: 'i1', occ: ['exserviceman'], dis: 'none', events: ['marriage'], res: 'r4' },
+  disabled_adult:   { types: ['Individual','Household','Student'], gender: 'M', age: 26, cats: ['GEN'], income: 'i2', occ: ['none'], cls: 'ug', dis: 'd3', events: ['none'], res: 'r4' },
+  senior_no_support: { types: ['Individual','Household'], gender: 'F', age: 70, cats: ['GEN'], income: 'i1', occ: ['none'], dis: 'none', events: ['shelter'], res: 'r4' }
 };
 
 /* Walk the adaptive flow exactly as the page does, answering from the profile. */

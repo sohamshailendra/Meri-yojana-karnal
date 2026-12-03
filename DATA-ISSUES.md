@@ -1,5 +1,16 @@
 # Data issues for the district team
 
+**December 2026, v5.18:** the site now runs on `Karnal_Schemes_Master_v5_18_Dec2026.xlsx` (347 schemes and 106 sub-rows; 75 schemes are new). For the district team, on the new rows:
+
+- **Structured columns are mostly blank on the 75 new rows.** Occupation is blank on all of them, Class / course on 74, Beneficiary type on 14 (the group rows) and Category on the same 14. A scheme with no beneficiary type is never shown by the questions, and one with no occupation, class or category is offered to everyone. Until the sheet carries them, the values are set in `scripts/master-extras.json` under `new`, read from each row's own eligibility text, and listed on the scheme in `data.json` as `inferred`. Please fill the columns in the workbook; the entries can then be deleted.
+- **Min / Max age holds the wrong person's age on several rows.** BOCW-027, 028 and 029 carry the worker's 18–60 although the benefit goes to the child; NRE-006, 007 and 008 carry 18–60 on a household subsidy; SAI-008 (World War II veterans and widows) has Min age 21 and Gender F; DC-009, SAI-011, HED-013, HED-014 and DIC-036 carry ages the eligibility text does not state. The site leaves these ages out.
+- **Category column disagrees with the eligibility text:** DWO-011 and DWO-013 (sheet SC, text SC or BC), DWO-012 and DWO-014 (sheet Any, text SC / ST and SC), HSFDC-015 to 023 (sheet Any, text Scheduled Caste), DWO-015 (sheet Any, text DNT communities), DIC-037 (sheet SC, text SC / ST).
+- **Income caps are in the text but not in the Income cap column** on ITI-001, DWO-011/012/013/015, HSFDC-015 to 023, SEWA-022/023, WCD-016, HED-014, SAI-008 and HBCKN-001.
+- **Beneficiary type changed on the site:** HSFDC-022 (sheet Enterprise) and DIC-037 (sheet Individual) are typed like their sister rows; SEWA-023 and AGR-025 are typed Student / Individual to match who applies.
+- **SEWA-021 (National Family Benefit Scheme)** text reads as a benefit to an applicant aged 18–59; the scheme pays the family on the death of a breadwinner of that age. The site shows it as the sheet has it, with category BPL added. Please confirm the wording.
+- **AGR-015, COOP-002, HSFDC-014** are marked "window closed / dormant" in the verification column; the site keeps them with a closed-at-present caution.
+- New special situations in the questions, added for these rows: pilgrimage (TOUR-001/002/003, DWO-014), silicosis (LAB-002), rescued bonded labourer (LAB-005), family of a police personnel killed in a terror or Naxal attack (DC-009).
+
 **December 2026:** the site now runs on `Karnal_Schemes_Master_v5_12_Dec2026.xlsx` (272 schemes; v5.11 plus the page-verified corrections, which the workbook now carries). The corrections below
 are kept in `scripts/master-extras.json` and re-applied by `scripts/import-master.py` on every import. Online
 research on the rows with open verification is in `research/GAPS-Dec2026.md`; the corrections it led to on the

@@ -15,7 +15,8 @@ What it does
   * A scheme whose sheet text changed gets the new text and its structured fields re-read; what
     cannot be re-read from the sheet (Hindi name, special situation) is kept and the row is listed.
   * A new scheme is built from the sheet's columns plus scripts/master-extras.json ("new"), which
-    holds what the sheet does not: Hindi name, a one-line benefit, class levels.
+    holds what the sheet does not: Hindi name, a one-line benefit, class levels, and any structured
+    column the sheet leaves blank for that row (listed on the scheme as "inferred").
   * Then every entry under "corrections" in scripts/master-extras.json is applied. Each one names
     its source. Remove a correction once the sheet itself carries it.
 """
@@ -174,8 +175,17 @@ def canon_docs(text):
 
 
 def short_benefit(text):
-    first = re.split(r'\n', (text or '').strip())[0].lstrip('•').strip()
+    lines = [l.strip().lstrip('•#*_ ').rstrip('*_ ').strip() for l in re.split(r'\n', (text or '').strip())]
+    lines = [l for l in lines if l]
+    body = [l for l in lines if not (l.endswith(':') or (l.isupper() and len(l) < 60) or len(l) < 12)]
+    first = (body or lines or [''])[0]
+    first = re.sub(r'^Under (this|the) scheme, (\w)', lambda m: m.group(2).upper(), first)
     return first if len(first) <= 160 else first[:158].rstrip() + '…'
+
+
+def slab_name(name):
+    """A sub-row's scheme name as its label, without the board or State it repeats from the parent."""
+    return re.sub(r'\s*[-–]\s*(Haryana Silicosis Board|Haryana)\s*$', '', name).strip()
 
 
 def structured(s):
@@ -250,9 +260,15 @@ def main():
             s['cls'] = x.get('cls') or parse_cls(s['cls_raw'])
             s['gaps'] = []
             s['special'] = x.get('special', [])
-            for k in ('occ', 'note', 'note_hi'):
-                if k in x:
-                    s[k] = x[k]
+            # anything else under "new" fills or overrides a sheet column that is blank or wrong for
+            # this scheme (beneficiary type, age, category ...); the keys are listed in "inferred"
+            over = [k for k in x if k not in ('name_hi', 'benefit_short', 'docs_canon', 'cls', 'special')]
+            for k in over:
+                s[k] = x[k]
+            if 'cat_raw' in x:
+                s['cat'] = parse_cat(s['cat_raw'])
+            if [k for k in over if k not in ('note', 'note_hi')]:
+                s['inferred'] = sorted(k for k in over if k not in ('note', 'note_hi'))
             added.append(sid)
         else:
             diff = [k for k, col in RAW.items() if norm(s.get(k)) != text(k, r.get(col))]
@@ -298,7 +314,7 @@ def main():
         if sid in have:
             continue
         x = extras.get('slabs', {}).get(sid, {})
-        slab = {'id': sid, 'label': x.get('label') or norm(r.get('Class / course')) or sid,
+        slab = {'id': sid, 'label': x.get('label') or norm(r.get('Class / course')) or slab_name(norm(r.get('Name of Scheme'))) or sid,
                 'benefit': x.get('benefit') or short_benefit(norm(r.get('Benefit Provided'))),
                 'cls': x.get('cls') or parse_cls(norm(r.get('Class / course'))),
                 'gender': GENDER.get(norm(r.get('Gender')), 'Any')}
