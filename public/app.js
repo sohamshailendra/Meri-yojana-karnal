@@ -51,7 +51,9 @@ var W = {
   loading:{en:'Loading…',hi:'लोड हो रहा है…'},
   browse:{en:'All schemes',hi:'सभी योजनाएँ'}, allH:{en:'All schemes',hi:'सभी योजनाएँ'},
   allNote:{en:'Search by name in Hindi or English, or pick a sector. Spelling need not be exact.',hi:'हिंदी या अंग्रेज़ी में नाम लिखें, या विभाग चुनें। स्पेलिंग सही होना ज़रूरी नहीं।'},
-  searchPh:{en:'e.g. pension, scholarship, LPG',hi:'जैसे पेंशन, छात्रवृत्ति, आवास'},
+  searchPh:{en:'Name or need: pension, scholarship…',hi:'नाम या ज़रूरत: पेंशन, छात्रवृत्ति…'},
+  clear:{en:'Clear',hi:'मिटाएँ'}, allFor:{en:'All',hi:'सभी'}, byDept:{en:'{n} schemes in {d} departments. Tap one to open.',hi:'{d} विभागों में {n} योजनाएँ। खोलने के लिए छूएँ।'},
+  removeF:{en:'Remove filter: {t}',hi:'फ़िल्टर हटाएँ: {t}'},
   allSectors:{en:'All sectors',hi:'सभी विभाग'}, allTypes:{en:'Everyone',hi:'सभी'},
   nMatch:{en:'{n} schemes',hi:'{n} योजनाएँ'}, noMatch:{en:'Nothing found. Try another word or clear the filters.',hi:'कुछ नहीं मिला। दूसरा शब्द लिखें या फ़िल्टर हटाएँ।'},
   showMore:{en:'Show {n} more',hi:'{n} और दिखाएँ'},
@@ -353,8 +355,11 @@ function render(){
   document.getElementById('tsize-t').textContent = ' ' + T(W.tsize);
   var s = st.screen;
   app.innerHTML = '<div class="screen'+(s === 'start' ? '' : ' wrap')+'">'+(s === 'start' ? renderStart() : s === 'results' ? renderResults() : s === 'scheme' ? renderScheme() : s === 'all' ? renderAll() : renderQ(s))+'</div>';
-  renderBar(); wire();
+  renderBar(); wire(); headerHeight();
 }
+/* The sticky search on All schemes sits just under the sticky header, whatever height the header has. */
+function headerHeight(){ var hd = document.querySelector('header.top'); if (hd) document.documentElement.style.setProperty('--hdr', hd.offsetHeight + 'px'); }
+window.addEventListener('resize', headerHeight);
 function sectorList(){ var out = []; S.forEach(function(x){ if (out.indexOf(x.sector) < 0) out.push(x.sector); }); return out.sort(); }
 function countFor(types){ return S.filter(function(x){ return types.indexOf(x.btype) >= 0; }).length; }
 var WHO = [['Student','art-student','qsStudent','qsStudentS',['Student']],['Farmer','art-farmer','qsFarmer','qsFarmerS',['Farmer']],['Worker','art-worker','qsWorker','qsWorkerS',['Worker']],
@@ -508,6 +513,8 @@ function splitName(n){
 function benefitLine(s){
   var b = ((lang === 'hi' && s.benefit_short_hi) || s.benefit_short || '').replace(/^[•\-\s]+/, '');
   var m = /[।.;]\s+[A-Z₹•\u0900-\u097F]/.exec(b), first = m ? b.slice(0, m.index + 1) : b;   // no lookbehind: older phone browsers
+  var open = first.lastIndexOf('('); if (open > 6 && first.indexOf(')', open) < 0) first = first.slice(0, open);   // no half-open bracket
+  first = first.replace(/[\s;,:–-]+$/, '');
   if (first.length > 150){ var cut = first.lastIndexOf(' ', 140); first = first.slice(0, cut > 60 ? cut : 140) + '…'; }
   return first;
 }
@@ -647,26 +654,48 @@ function index(){
 }
 function searchSchemes(q, sector, btype){
   var toks = skel(q).split(' ').filter(Boolean);
+  var named = function(e){ var n = ' ' + skel(e.s.name + ' ' + e.s.name_hi) + ' '; return toks.every(function(t){ return n.indexOf(' ' + t) >= 0; }) ? 0 : 1; };
   return index().filter(function(e){
     if (sector && e.s.sector !== sector) return false;
     if (btype && e.s.btype !== btype) return false;
     return toks.every(function(t){ return e.t.indexOf(t.length <= 2 ? ' ' + t + ' ' : ' ' + t) >= 0; });   // word prefix; whole word when short
-  }).map(function(e){ return e.s; });
+  }).map(function(e, i){ return { s: e.s, r: toks.length ? named(e) : 0, i: i }; })
+    .sort(function(a, b){ return a.r - b.r || a.i - b.i; })                   // name matches before matches in the details
+    .map(function(x){ return x.s; });
+}
+/* All schemes: one sticky search box and a row of "who for" chips. With nothing typed, the list is the departments,
+   each folded; typing (or a department picked on the home page) gives one flat list, best name matches first.
+   Typing redraws only the list, so the phone keyboard stays open. */
+var FOR = [['', 'allFor'], ['Student', {en:'Students',hi:'विद्यार्थी'}], ['Farmer', {en:'Farmers',hi:'किसान'}], ['Worker', {en:'Workers',hi:'श्रमिक'}],
+  ['Enterprise', {en:'Business',hi:'व्यवसाय'}], ['Household', {en:'Family',hi:'परिवार'}], ['Individual', {en:'Individuals',hi:'व्यक्ति'}]];
+function allRow(s, withSector){
+  return '<li><a href="#/scheme/'+esc(s.id)+'"><b>'+esc(lang === 'hi' ? s.name_hi : splitName(s.name).head)+'</b>'+
+    '<small>'+esc(benefitLine(s))+'</small>'+(withSector ? '<span class="sec-t">'+esc(sectorName(s.sector))+'</span>' : '')+'</a></li>';
+}
+function allResults(){
+  var f = st.filter, hits = searchSchemes(f.q, f.sector, f.btype), h;
+  if (!hits.length) return '<p class="secnote" aria-live="polite">'+esc(fill(T(W.nMatch), {n: 0}))+'</p><p class="empty">'+esc(T(W.noMatch))+'</p>';
+  if (!f.q.trim() && !f.sector){
+    var g = groupBy(hits.slice().sort(function(a, b){ return sectorName(a.sector) < sectorName(b.sector) ? -1 : sectorName(a.sector) > sectorName(b.sector) ? 1 : 0; }),
+      function(s){ return s.sector; }, sectorName);
+    h = '<p class="secnote" aria-live="polite">'+esc(fill(T(W.byDept), {n: hits.length, d: g.order.length}))+'</p>';
+    return h + g.order.map(function(k){ return '<details class="grp" data-sec="'+esc(k)+'"'+(f.open[k] ? ' open' : '')+'><summary><span>'+esc(g.name(k))+'</span><span class="n">'+g.groups[k].length+'</span></summary>'+
+      '<ul class="list">'+(f.open[k] ? g.groups[k].map(function(s){ return allRow(s, false); }).join('') : '')+'</ul></details>'; }).join('');
+  }
+  h = '<p class="secnote" aria-live="polite">'+esc(fill(T(W.nMatch), {n: hits.length}))+'</p><ul class="list">'+hits.slice(0, f.shown).map(function(s){ return allRow(s, !f.sector); }).join('')+'</ul>';
+  if (hits.length > f.shown) h += '<button type="button" class="btn quiet more-all" id="b-more">'+esc(fill(T(W.showMore), {n: Math.min(40, hits.length - f.shown)}))+'</button>';
+  return h;
 }
 function renderAll(){
   var f = st.filter || (st.filter = { q: '', sector: '', btype: '', shown: 40 });
-  var sectors = []; S.forEach(function(s){ if (sectors.indexOf(s.sector) < 0) sectors.push(s.sector); }); sectors.sort();
-  var h = '<h1 class="q" id="qh" tabindex="-1">'+esc(T(W.allH))+'</h1><p class="hint">'+esc(T(W.allNote))+'</p>';
-  h += '<div class="search"><input type="search" id="q" value="'+esc(f.q)+'" placeholder="'+esc(T(W.searchPh))+'" aria-label="'+esc(T(W.allH))+'" autocomplete="off">';
-  h += '<select id="f-sector" aria-label="'+esc(T(W.allSectors))+'"><option value="">'+esc(T(W.allSectors))+'</option>'+sectors.map(function(k){ return '<option value="'+esc(k)+'"'+(f.sector === k ? ' selected' : '')+'>'+esc(sectorName(k))+'</option>'; }).join('')+'</select>';
-  h += '<select id="f-type" aria-label="'+esc(T(W.allTypes))+'"><option value="">'+esc(T(W.allTypes))+'</option>'+TYPES.map(function(o){ return '<option value="'+esc(o.v)+'"'+(f.btype === o.v ? ' selected' : '')+'>'+esc(T(o))+'</option>'; }).join('')+'</select></div>';
-  var hits = searchSchemes(f.q, f.sector, f.btype);
-  h += '<p class="secnote" aria-live="polite">'+esc(fill(T(W.nMatch), {n: hits.length}))+'</p>';
-  if (!hits.length) h += '<p class="empty">'+esc(T(W.noMatch))+'</p>';
-  h += '<ul class="list">'+hits.slice(0, f.shown).map(function(s){ var en = splitName(s.name);
-    return '<li><a href="#/scheme/'+esc(s.id)+'"><b>'+esc(lang === 'hi' ? s.name_hi : en.head)+'</b><small>'+esc(lang === 'hi' ? en.head : (en.tail || sectorName(s.sector)))+' · '+esc(sectorName(s.sector))+'</small></a></li>'; }).join('')+'</ul>';
-  if (hits.length > f.shown) h += '<button type="button" class="btn" id="b-more">'+esc(fill(T(W.showMore), {n: Math.min(40, hits.length - f.shown)}))+'</button>';
-  return h;
+  f.open = f.open || {};
+  var h = '<h1 class="q" id="qh" tabindex="-1">'+esc(T(W.allH))+'</h1>';
+  h += '<div class="allbar"><div class="sbox"><input type="search" id="q" value="'+esc(f.q)+'" placeholder="'+esc(T(W.searchPh))+'" aria-label="'+esc(T(W.allH))+'" autocomplete="off" enterkeyhint="search">'+
+    '<button type="button" class="sclear" id="q-x" aria-label="'+esc(T(W.clear))+'"'+(f.q ? '' : ' hidden')+'><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.5" fill="none"/></svg></button></div>';
+  h += '<div class="chips" role="group" aria-label="'+esc(T(W.whoH))+'">';
+  if (f.sector) h += '<button type="button" class="chip on-x" id="f-sec-x" aria-label="'+esc(fill(T(W.removeF), {t: sectorName(f.sector)}))+'">'+esc(sectorName(f.sector))+' <span aria-hidden="true">×</span></button>';
+  h += FOR.map(function(o){ return '<button type="button" class="chip" data-for="'+o[0]+'" aria-pressed="'+(f.btype === o[0])+'">'+esc(T(typeof o[1] === 'string' ? W[o[1]] : o[1]))+'</button>'; }).join('');
+  return h + '</div></div><div id="all-res">'+allResults()+'</div>';
 }
 function renderScheme(){
   var s = S.filter(function(x){ return x.id === st.scheme; })[0];
@@ -807,12 +836,27 @@ function wire(){
   }); });
   var q = document.getElementById('q');
   if (q){
-    var refresh = function(){ st.filter.shown = 40; var y = window.scrollY, pos = q.selectionStart; render(); window.scrollTo(0, y);
-      var q2 = document.getElementById('q'); if (document.activeElement !== q2 && pos != null && st.filter.focus){ q2.focus({preventScroll:true}); try { q2.setSelectionRange(pos, pos); } catch (e) {} } };
-    q.addEventListener('input', function(){ st.filter.q = q.value; st.filter.focus = true; refresh(); remember(true); });
-    document.getElementById('f-sector').addEventListener('change', function(e){ st.filter.sector = e.target.value; st.filter.focus = false; refresh(); remember(true); });
-    document.getElementById('f-type').addEventListener('change', function(e){ st.filter.btype = e.target.value; st.filter.focus = false; refresh(); remember(true); });
-    var more = document.getElementById('b-more'); if (more) more.onclick = function(){ st.filter.shown += 40; var y = window.scrollY; render(); window.scrollTo(0, y); };
+    var res = document.getElementById('all-res'), qx = document.getElementById('q-x');
+    var redraw = function(){ res.innerHTML = allResults(); wireAll(); remember(true);
+      var bar = app.querySelector('.allbar'), hd = document.querySelector('header.top');      // keep the new list's top in view under the sticky bar
+      var y = res.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - (hd ? hd.offsetHeight : 0) - 8;
+      if (window.scrollY > y) window.scrollTo(0, Math.max(0, y)); };
+    var wireAll = function(){
+      res.querySelectorAll('details[data-sec]').forEach(function(d){ d.addEventListener('toggle', function(){
+        var k = d.getAttribute('data-sec'); st.filter.open[k] = d.open;
+        var ul = d.querySelector('ul'); if (d.open && !ul.children.length) ul.innerHTML = searchSchemes('', k, st.filter.btype).map(function(s){ return allRow(s, false); }).join('');
+      }); });
+      var more = document.getElementById('b-more'); if (more) more.onclick = function(){ st.filter.shown += 40; var y = window.scrollY; res.innerHTML = allResults(); wireAll(); window.scrollTo(0, y); };
+    };
+    wireAll();
+    q.addEventListener('input', function(){ st.filter.q = q.value; st.filter.shown = 40; qx.hidden = !q.value; redraw(); });
+    q.addEventListener('keydown', function(e){ if (e.key === 'Enter') q.blur(); });
+    qx.onclick = function(){ q.value = ''; st.filter.q = ''; qx.hidden = true; redraw(); q.focus(); };
+    app.querySelectorAll('[data-for]').forEach(function(c){ c.addEventListener('click', function(){
+      st.filter.btype = c.getAttribute('data-for'); st.filter.shown = 40;
+      app.querySelectorAll('[data-for]').forEach(function(x){ x.setAttribute('aria-pressed', x === c); });
+      redraw(); }); });
+    var sx = document.getElementById('f-sec-x'); if (sx) sx.onclick = function(){ st.filter.sector = ''; var y = window.scrollY; render(); remember(true); window.scrollTo(0, y); };
   }
   app.querySelectorAll('[data-more]').forEach(function(b){ b.addEventListener('click', function(){
     var q = b.getAttribute('data-more'); st.more[q] = true; var y = window.scrollY; render(); window.scrollTo(0, y);
