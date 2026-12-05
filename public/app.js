@@ -115,7 +115,7 @@ var W = {
   onMy:{en:'Read on myScheme.gov.in',hi:'myScheme.gov.in पर पढ़ें'},
   fFaq:{en:'Common questions',hi:'आम सवाल'}, fRefs:{en:'Official links and sources',hi:'आधिकारिक लिंक और स्रोत'},
   fromMy:{en:'From myScheme.gov.in (Government of India), as on {d}.',hi:'myScheme.gov.in (भारत सरकार) से, {d} की स्थिति।'},
-  fromOff:{en:'Collected from official government pages, as on {d}.',hi:'सरकारी आधिकारिक पेजों से संकलित, {d} की स्थिति।'},
+  fromOff:{en:'Put together from the district record, government notices and news reports, as on {d}. Check the details with the office before you apply.',hi:'ज़िले के रिकॉर्ड, सरकारी सूचनाओं और समाचारों से संकलित, {d} की स्थिति। आवेदन से पहले कार्यालय से पुष्टि करें।'},
   officeWins:{en:'Where this differs from the card above, the office\'s word counts.',hi:'जहाँ यह ऊपर के कार्ड से अलग हो, वहाँ कार्यालय की बात मानें।'},
   partOf:{en:'This describes the wider scheme; the card above is the part that applies here.',hi:'यह पूरी योजना का विवरण है; ऊपर का कार्ड इसका वह हिस्सा है जो यहाँ लागू होता है।'},
   notFound:{en:'No scheme with this id.',hi:'इस आईडी की कोई योजना नहीं।'}
@@ -743,7 +743,7 @@ function fullHTML(s){
   function sec(key, title, open, body){ return body ? '<details class="dsec"'+(open ? ' open' : '')+' data-k="'+key+'"><summary>'+esc(T(title))+'</summary><div class="rich">'+body+'</div></details>' : ''; }
   var apply = pick('apply') || [], faqs = pick('faqs') || [], refs = pick('refs') || [];
   var steps = apply.map(function(a){ return (apply.length > 1 && a.mode ? '<p class="mode">'+esc(T(MODE[a.mode] || {en:a.mode,hi:a.mode}))+'</p>' : '')+a.steps; }).join('');
-  var h = '<p class="srcline">'+(d.src === 'myscheme' ? fill(T(W.fromMy), {d: esc(dateText(d.fetched))}) : fill(T(W.fromOff), {d: esc(dateText(d.fetched))}))+' '+esc(T(W.officeWins))+'</p>';
+  var h = '<p class="srcline">'+(d.src === 'myscheme' ? fill(T(W.fromMy), {d: esc(dateText(d.fetched))})+' '+esc(T(W.officeWins)) : fill(T(W.fromOff), {d: esc(dateText(d.fetched))}))+'</p>';
   if (d.confidence === 'partial') h += '<p class="note">'+esc(T(W.partOf))+'</p>';
   var parts = d.parts || [], ph = '';
   if (parts.length) ph = sec('parts', {en: W.fParts.en + ' (' + parts.length + ')', hi: W.fParts.hi + ' (' + parts.length + ')'}, !steps,
