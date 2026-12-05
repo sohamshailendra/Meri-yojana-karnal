@@ -79,7 +79,7 @@ check('scheme pages in public/d/ match the "dx" flags and hold only safe markup'
   assert.deepStrictEqual(files.slice().sort(), flagged, 'public/d/ and data.json disagree (run scripts/build-site-data.py)');
   files.forEach(function (f) {
     var t = fs.readFileSync(path.join(dir, f), 'utf8'), d = JSON.parse(t);
-    assert(d.en && (d.en.apply || d.en.about || d.en.benefits), f + ' has no English content');
+    assert((d.en && (d.en.apply || d.en.about || d.en.benefits)) || (d.parts && d.parts.length), f + ' has no English content');
     assert(!/<(script|style|iframe|img|object|embed|form|input)\b|\son\w+\s*=|javascript:/i.test(t), f + ' holds unsafe markup');
     (t.match(/<\/?([a-z0-9]+)/gi) || []).forEach(function (m) {
       assert(/^<\/?(p|ul|ol|li|strong|a|blockquote|table|tbody|tr|td)$/i.test(m), f + ' has an unexpected tag ' + m);

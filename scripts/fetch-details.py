@@ -29,6 +29,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..')
 MAP = os.path.join(ROOT, 'data', 'details-map.json')
 RESEARCH = os.path.join(ROOT, 'data', 'details-research.json')
+MASTER = os.path.join(ROOT, 'data', 'master.json')
 OUT = os.path.join(ROOT, 'data', 'details.json')
 CACHE = os.path.join(ROOT, '.cache', 'myscheme')
 BASE = 'https://www.myscheme.gov.in/api/apisetu/schemes'
@@ -214,28 +215,56 @@ def main():
         with open(OUT, encoding='utf-8') as f:
             old = json.load(f).get('schemes', {})
     schemes = {}
-    todo = [(i, m) for i, m in sorted(mapping.items()) if m.get('slug')]
+    slabs = {}
+    if os.path.exists(MASTER):
+        with open(MASTER, encoding='utf-8') as f:
+            for sc in json.load(f)['schemes']:
+                for z in sc.get('slabs') or []:
+                    slabs[z['id']] = z
+    todo = [(i, m) for i, m in sorted(mapping.items()) if m.get('slug') or m.get('parts')]
     for n, (sid, m) in enumerate(todo, 1):
-        print('[%d/%d] %s %s' % (n, len(todo), sid, m['slug']))
-        parts = fetch(m['slug'], refresh)
-        if not parts['en']:
-            print('  nothing returned for', m['slug'], file=sys.stderr)
-            continue
-        prev = old.get(sid) or {}
-        cached = os.path.exists(os.path.join(CACHE, '%s.en.json' % m['slug']))
-        schemes[sid] = {'src': 'myscheme', 'url': PAGE + m['slug'], 'confidence': m.get('confidence') or 'exact',
-                        'fetched': prev.get('fetched', today) if cached and not refresh and prev.get('url') == PAGE + m['slug'] else today,
-                        'en': parts['en'], 'hi': parts['hi']}
+        print('[%d/%d] %s %s +%d parts' % (n, len(todo), sid, m.get('slug'), len(m.get('parts') or [])), flush=True)
+        e = {'src': 'myscheme', 'confidence': m.get('confidence') or 'exact', 'fetched': today, 'en': {}, 'hi': {}}
+        if m.get('slug'):
+            got = fetch(m['slug'], refresh)
+            if got['en']:
+                e.update(url=PAGE + m['slug'], en=got['en'], hi=got['hi'])
+            else:
+                print('  nothing returned for', m['slug'], file=sys.stderr)
         if m.get('note') and m.get('confidence') == 'partial':
-            schemes[sid]['note'] = m['note']
+            e['note'] = m['note']
+        lean = len(m.get('parts') or []) > 8           # a long list of components keeps only what tells them apart
+        plist = []
+        for pt in m.get('parts') or []:
+            got = fetch(pt['slug'], refresh)
+            if not got['en']:
+                continue
+            z = slabs.get(pt.get('sub')) or {}
+            item = {'url': PAGE + pt['slug'], 'sub': pt.get('sub'), 'label': z.get('label'), 'label_hi': z.get('label_hi')}
+            for lang in ('en', 'hi'):
+                g = got[lang]
+                keep = ('name', 'benefits', 'eligibility') if lean else ('name', 'about', 'benefits', 'eligibility', 'apply', 'documents')
+                item[lang] = {k: g[k] for k in keep if g.get(k)}
+                if lean and g.get('about'):
+                    item[lang]['about'] = re.sub(r'</p>.*', '</p>', g['about'], flags=re.S)   # first paragraph only
+            plist.append({k: v for k, v in item.items() if v})
+        if plist:
+            e['parts'] = plist
+            e.setdefault('url', plist[0]['url'])
+        if e['en'] or plist:
+            schemes[sid] = e
     if os.path.exists(RESEARCH):
         with open(RESEARCH, encoding='utf-8') as f:
             for sid, r in json.load(f).items():
-                if sid in schemes or sid.startswith('_') or r.get('none') or not r.get('en'):
+                if sid.startswith('_') or r.get('none') or not r.get('en'):
                     continue
+                if sid in schemes and schemes[sid]['en']:
+                    continue
+                parts = (schemes.get(sid) or {}).get('parts')   # a group row: researched summary on top, myScheme parts below
                 e = {'src': 'research', 'url': r.get('url') if _href(r.get('url')) else None, 'confidence': r.get('confidence') or 'exact',
                      'fetched': r.get('fetched') or today, 'en': clean_part(r.get('en') or {}), 'hi': clean_part(r.get('hi') or {})}
                 if r.get('note'): e['note'] = r['note']
+                if parts: e['parts'] = parts
                 if e['en']: schemes[sid] = {k: v for k, v in e.items() if v is not None}
     meta = {'built': today, 'from_myscheme': sum(1 for s in schemes.values() if s['src'] == 'myscheme'),
             'from_research': sum(1 for s in schemes.values() if s['src'] == 'research')}

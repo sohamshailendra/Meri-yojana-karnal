@@ -111,6 +111,8 @@ var W = {
   fullH:{en:'Full details',hi:'पूरी जानकारी'}, fApply:{en:'How to apply, step by step',hi:'आवेदन कैसे करें, चरण-दर-चरण'},
   fDocs:{en:'Documents required',hi:'ज़रूरी दस्तावेज़'}, fBen:{en:'Benefits in detail',hi:'लाभ विस्तार से'}, fElig:{en:'Who can apply',hi:'कौन आवेदन कर सकता है'},
   fExcl:{en:'Who cannot apply',hi:'कौन आवेदन नहीं कर सकता'}, fAbout:{en:'About the scheme',hi:'योजना के बारे में'},
+  fParts:{en:'Parts of this scheme',hi:'इस योजना के हिस्से'}, partsNote:{en:'Each part has its own rules. Tap one to read it.',hi:'हर हिस्से के अपने नियम हैं। पढ़ने के लिए उस पर टैप करें।'},
+  onMy:{en:'Read on myScheme.gov.in',hi:'myScheme.gov.in पर पढ़ें'},
   fFaq:{en:'Common questions',hi:'आम सवाल'}, fRefs:{en:'Official links and sources',hi:'आधिकारिक लिंक और स्रोत'},
   fromMy:{en:'From myScheme.gov.in (Government of India), as on {d}.',hi:'myScheme.gov.in (भारत सरकार) से, {d} की स्थिति।'},
   fromOff:{en:'Collected from official government pages, as on {d}.',hi:'सरकारी आधिकारिक पेजों से संकलित, {d} की स्थिति।'},
@@ -743,6 +745,10 @@ function fullHTML(s){
   var steps = apply.map(function(a){ return (apply.length > 1 && a.mode ? '<p class="mode">'+esc(T(MODE[a.mode] || {en:a.mode,hi:a.mode}))+'</p>' : '')+a.steps; }).join('');
   var h = '<p class="srcline">'+(d.src === 'myscheme' ? fill(T(W.fromMy), {d: esc(dateText(d.fetched))}) : fill(T(W.fromOff), {d: esc(dateText(d.fetched))}))+' '+esc(T(W.officeWins))+'</p>';
   if (d.confidence === 'partial') h += '<p class="note">'+esc(T(W.partOf))+'</p>';
+  var parts = d.parts || [], ph = '';
+  if (parts.length) ph = sec('parts', {en: W.fParts.en + ' (' + parts.length + ')', hi: W.fParts.hi + ' (' + parts.length + ')'}, !steps,
+    '<p class="meta">'+esc(T(W.partsNote))+'</p>' + parts.map(partHTML).join(''));
+  if (!steps) h += ph;
   h += sec('apply', W.fApply, true, steps);
   h += sec('documents', W.fDocs, false, pick('documents'));
   h += sec('benefits', W.fBen, false, pick('benefits'));
@@ -751,10 +757,25 @@ function fullHTML(s){
   h += sec('about', W.fAbout, false, pick('about'));
   if (faqs.length) h += sec('faqs', {en: W.fFaq.en + ' (' + faqs.length + ')', hi: W.fFaq.hi + ' (' + faqs.length + ')'}, false,
     faqs.map(function(f){ return '<details class="faq"><summary>'+f.q+'</summary>'+(f.a || '')+'</details>'; }).join(''));
+  if (steps) h += ph;
   var links = refs.slice(); if (d.url && !links.some(function(r){ return r.url === d.url; })) links.push({ title: d.src === 'myscheme' ? 'myScheme.gov.in' : d.url, url: d.url });
   if (links.length) h += sec('refs', W.fRefs, false, '<ul>'+links.map(function(r){ return '<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.title)+'</a></li>'; }).join('')+'</ul>');
   if (fell && W.hiNote[lang]) h = '<p class="meta">'+esc(W.hiNote[lang])+'</p>' + h;
   return h;
+}
+/* One component of a scheme (a slab, or a separate myScheme entry the district counts under this row). */
+function partHTML(p){
+  var L = p[lang] || {}, en = p.en || {}, g = function(k){ var v = L[k]; return (v == null || (Array.isArray(v) && !v.length)) ? en[k] : v; };
+  var title = (lang === 'hi' && p.label_hi) || p.label || g('name') || '';
+  var sub = (p.label && g('name') && g('name') !== title) ? '<p class="meta">'+esc(g('name'))+'</p>' : '';
+  var ap = g('apply') || [], b = '';
+  if (g('about')) b += g('about');
+  if (g('benefits')) b += '<p class="ph">'+esc(T(W.fBen))+'</p>' + g('benefits');
+  if (g('eligibility')) b += '<p class="ph">'+esc(T(W.fElig))+'</p>' + g('eligibility');
+  if (ap.length) b += '<p class="ph">'+esc(T(W.fApply))+'</p>' + ap.map(function(a){ return a.steps; }).join('');
+  if (g('documents')) b += '<p class="ph">'+esc(T(W.fDocs))+'</p>' + g('documents');
+  b += '<p><a href="'+esc(p.url)+'" target="_blank" rel="noopener">'+esc(T(W.onMy))+' ↗</a></p>';
+  return '<details class="faq part"><summary>'+esc(title)+'</summary>'+sub+b+'</details>';
 }
 var MODE = { Online: {en:'Online',hi:'ऑनलाइन'}, Offline: {en:'Offline (at the office)',hi:'ऑफ़लाइन (कार्यालय में)'} };
 function dateText(iso){

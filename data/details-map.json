@@ -7,7 +7,8 @@
  },
  "AGR-003": {
   "slug": "bvby",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "AGR-004": {
   "note": "AIF not found on myScheme via search"
@@ -49,7 +50,8 @@
  "AGR-017": {
   "slug": "ispimsfsc",
   "confidence": "partial",
-  "note": "myScheme entry covers the SC-farmer tractor/implement component only, not farmer groups"
+  "note": "myScheme entry covers the SC-farmer tractor/implement component only, not farmer groups",
+  "sheet": true
  },
  "AGR-018": {
   "slug": "pkvy",
@@ -72,12 +74,14 @@
  },
  "AGR-024": {
   "slug": "pmkmdy",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "AGR-025": {
   "slug": "acabc",
   "confidence": "exact",
-  "note": "acandabc is a duplicate-ish entry under DARE"
+  "note": "acandabc is a duplicate-ish entry under DARE",
+  "sheet": true
  },
  "AGR-026": {
   "slug": "iaep",
@@ -98,34 +102,66 @@
  "AH-001": {
   "slug": "mbbpuyhr",
   "confidence": "partial",
-  "note": "myScheme entry covers SC track only; our row also covers BPL/widow/landless"
+  "note": "myScheme entry covers SC track only; our row also covers BPL/widow/landless",
+  "sheet": true
  },
  "AH-002": {
   "slug": "sebpu",
-  "confidence": "exact"
+  "confidence": "exact",
+  "parts": [
+   {
+    "slug": "sebpummapuy"
+   }
+  ],
+  "sheet": true
  },
  "AH-003": {
   "slug": "pdduspby",
-  "confidence": "exact"
+  "confidence": "exact",
+  "parts": [
+   {
+    "slug": "slisc"
+   }
+  ],
+  "sheet": true
  },
  "AH-004": {
   "slug": "speoepsgug",
   "confidence": "exact",
-  "note": "General credit-linked 25% subsidy scheme"
+  "note": "General credit-linked 25% subsidy scheme",
+  "parts": [
+   {
+    "slug": "speoepsgugmmapuy"
+   }
+  ],
+  "sheet": true
  },
  "AH-005": {
   "slug": "sehtmdu",
   "confidence": "partial",
-  "note": "Covers Hi-Tech/Mini Dairy part only; PKCC not on myScheme"
+  "note": "Covers Hi-Tech/Mini Dairy part only; PKCC not on myScheme",
+  "parts": [
+   {
+    "slug": "seh-tmdummapuy"
+   }
+  ],
+  "sheet": true
  },
  "AH-006": {
   "slug": "speoscelu",
   "confidence": "exact",
-  "note": "MMAPUY variant also exists: speoselummapuy"
+  "note": "MMAPUY variant also exists: speoselummapuy",
+  "parts": [
+   {
+    "slug": "speoselummapuy"
+   }
+  ],
+  "sheet": true
  },
  "AH-007": {
   "slug": "scdicmd",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "AH-008": {
   "slug": "lhadc",
@@ -133,123 +169,181 @@
   "note": "Central LH&DC scheme"
  },
  "AH-009": {
-  "note": "Group row; components on myScheme: eebdrp (rural poultry breeding) and eebdsrs (sheep/goat, found via search)"
+  "note": "Group row; components on myScheme: eebdrp (rural poultry breeding) and eebdsrs (sheep/goat, found via search)",
+  "parts": [
+   {
+    "slug": "eebdrp",
+    "sub": "AH-009a"
+   },
+   {
+    "slug": "eebdsrs",
+    "sub": "AH-009b"
+   }
+  ],
+  "sheet": true
  },
  "BOCW-001": {
   "note": "Panjikaran Protsahan Yojana not found"
  },
  "BOCW-002": {
   "slug": "mbs-hbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-003": {
   "slug": "pbs-hbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-004": {
   "slug": "faecrw-hbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "parts": [
+   {
+    "slug": "faptchbocwwb"
+   }
+  ],
+  "sheet": true
  },
  "BOCW-005": {
   "slug": "gpt-hbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-006": {
   "slug": "smshbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-007": {
   "slug": "bs-hbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-008": {
   "slug": "mmmnssyhbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-009": {
   "slug": "fvhthbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-010": {
   "slug": "ftfhbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-011": {
   "slug": "kshbocwwb",
   "confidence": "partial",
-  "note": "Kanyadaan Rs 51k component; marriage assistance part is famc-hbocwwb"
+  "note": "Kanyadaan Rs 51k component; marriage assistance part is famc-hbocwwb",
+  "sheet": true
  },
  "BOCW-012": {
   "slug": "famc-hbocwwb",
   "confidence": "partial",
-  "note": "Covers marriage of children; woman worker self-marriage is separate fasmrwwhbocwwb"
+  "note": "Covers marriage of children; woman worker self-marriage is separate fasmrwwhbocwwb",
+  "parts": [
+   {
+    "slug": "fasmrwwhbocwwb"
+   }
+  ],
+  "sheet": true
  },
  "BOCW-013": {
   "slug": "fatcdhbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-014": {
   "slug": "mawcihbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-015": {
   "slug": "fadc-hbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-016": {
   "slug": "pshbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-017": {
   "slug": "wphbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-018": {
   "slug": "haryana-building-and-other-construction-workers-welfare-board",
   "confidence": "exact",
-  "note": "Family Pension (HBOCWWB)"
+  "note": "Family Pension (HBOCWWB)",
+  "sheet": true
  },
  "BOCW-019": {
   "slug": "dprw-hbocwwb",
   "confidence": "partial",
-  "note": "Pension component; one-time disability assistance is darwhbocwwb"
+  "note": "Pension component; one-time disability assistance is darwhbocwwb",
+  "parts": [
+   {
+    "slug": "darwhbocwwb"
+   }
+  ],
+  "sheet": true
  },
  "BOCW-020": {
   "slug": "mmssydfahbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "parts": [
+   {
+    "slug": "fahbocwwb"
+   }
+  ],
+  "sheet": true
  },
  "BOCW-021": {
   "slug": "aduw-hbocwwb",
   "confidence": "partial",
-  "note": "Death component for unregistered workers; disability part not separately listed"
+  "note": "Death component for unregistered workers; disability part not separately listed",
+  "sheet": true
  },
  "BOCW-022": {
   "slug": "facchbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-023": {
   "slug": "aphhbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-024": {
   "slug": "mmspvyhbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-025": {
   "slug": "darw-hbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-027": {
   "slug": "fahfptihbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-028": {
   "slug": "ipesdrcwhbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "BOCW-029": {
   "slug": "imcsw1012chbocwwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "CEN-002": {
   "note": "Summary row of many national awards; no single entry"
@@ -266,7 +360,13 @@
  "DC-002": {
   "slug": "dayalu",
   "confidence": "exact",
-  "note": "DAYALU"
+  "note": "DAYALU",
+  "parts": [
+   {
+    "slug": "dayalu-ii"
+   }
+  ],
+  "sheet": true
  },
  "DC-003": {
   "note": "MMAPUY is convergence umbrella; myScheme has only individual sub-schemes"
@@ -280,15 +380,20 @@
   "note": "Only central SSSPS (sssps) exists; Haryana state Samman pension is a different scheme"
  },
  "DC-007": {
-  "note": "No Loktantra Senani pension entry found"
+  "note": "No Loktantra Senani pension entry found | main entry from the workbook's Scrape Reconciliation sheet",
+  "slug": "hsjps",
+  "confidence": "exact",
+  "sheet": true
  },
  "DC-008": {
   "slug": "msps",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DC-009": {
   "slug": "pmsswsutpp",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DC-010": {
   "note": "PPP/Family ID is a service, not on myScheme (searched)"
@@ -333,11 +438,13 @@
  },
  "DIC-036": {
   "slug": "mszcs",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DIC-037": {
   "slug": "sclcss",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DIC-038": {
   "slug": "financial-assistance-scheme",
@@ -379,23 +486,28 @@
  },
  "DWO-001": {
   "slug": "mmvsy",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-002": {
   "slug": "mssavsy-haryana",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-003": {
   "slug": "mrvah",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-004": {
   "slug": "amcsy",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-005": {
   "slug": "lascvjs",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-006": {
   "slug": "pre-sc",
@@ -419,41 +531,56 @@
  },
  "DWO-010": {
   "slug": "braany",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-011": {
   "slug": "ttscandbc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-012": {
   "slug": "amas-haryana",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-013": {
   "slug": "fashceescbcs",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-014": {
   "slug": "svayhr",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-015": {
   "slug": "freecoach",
   "confidence": "exact",
-  "note": "DNT free coaching"
+  "note": "DNT free coaching",
+  "sheet": true
  },
  "DWO-016": {
   "slug": "css-umscs",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-017": {
   "slug": "srms",
   "confidence": "partial",
-  "note": "Group row (NAMASTE/SRMS); benefit described (Rs 40,000 one-time cash, training, loan subsidy) is SRMS; myScheme NAMASTE entry is only the ERSU component"
+  "note": "Group row (NAMASTE/SRMS); benefit described (Rs 40,000 one-time cash, training, loan subsidy) is SRMS; myScheme NAMASTE entry is only the ERSU component",
+  "parts": [
+   {
+    "slug": "namaste-ersufaf",
+    "sub": "DWO-017a"
+   }
+  ],
+  "sheet": true
  },
  "DWO-018": {
   "slug": "dacssiselosobcebc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "DWO-019": {
   "slug": "cegssc",
@@ -501,7 +628,8 @@
  "EDU-004": {
   "slug": "eees",
   "confidence": "partial",
-  "note": "eees = Rajiv Gandhi Scholarship (EEE) for cl.6-12 merit; our row is cl.9-12 topper slab"
+  "note": "eees = Rajiv Gandhi Scholarship (EEE) for cl.6-12 merit; our row is cl.9-12 topper slab",
+  "sheet": true
  },
  "EDU-005": {
   "note": "CM one-time Rs1.11L SC scholarship not found"
@@ -526,12 +654,24 @@
  "EDU-011": {
   "slug": "wsbcas",
   "confidence": "exact",
-  "note": "BC-A monthly stipend"
+  "note": "BC-A monthly stipend",
+  "parts": [
+   {
+    "slug": "wcbpls"
+   }
+  ],
+  "sheet": true
  },
  "EDU-012": {
   "slug": "wcbpls",
   "confidence": "exact",
-  "note": "BPL monthly stipend"
+  "note": "BPL monthly stipend",
+  "parts": [
+   {
+    "slug": "wsbcas"
+   }
+  ],
+  "sheet": true
  },
  "EDU-013": {
   "note": "Uniform grant not found"
@@ -545,7 +685,8 @@
  "EDU-016": {
   "slug": "eees",
   "confidence": "partial",
-  "note": "eees = Rajiv Gandhi Scholarship (EEE) cl.6-12; our row is cl.6-8 topper slab"
+  "note": "eees = Rajiv Gandhi Scholarship (EEE) cl.6-12; our row is cl.6-8 topper slab",
+  "sheet": true
  },
  "EDU-017": {
   "note": "Meri Pasand Meri Cycle not found"
@@ -562,7 +703,8 @@
  "EDU-021": {
   "slug": "freetablet",
   "confidence": "exact",
-  "note": "e-Adhigam free tablet"
+  "note": "e-Adhigam free tablet",
+  "sheet": true
  },
  "EDU-022": {
   "slug": "pm-poshan",
@@ -575,7 +717,8 @@
  "EDU-025": {
   "slug": "eeepl",
   "confidence": "exact",
-  "note": "Punjabi Language Scholarship (merit in Punjabi, class 8/10 HBSE)"
+  "note": "Punjabi Language Scholarship (merit in Punjabi, class 8/10 HBSE)",
+  "sheet": true
  },
  "EDU-026": {
   "note": "No Samagra Shiksha IE/CWSN entry found"
@@ -595,7 +738,8 @@
  "EMP-001": {
   "slug": "sys",
   "confidence": "exact",
-  "note": "Saksham Yuva (allowance+honorarium); ueas is the older general allowance"
+  "note": "Saksham Yuva (allowance+honorarium); ueas is the older general allowance",
+  "sheet": true
  },
  "EMP-002": {
   "note": "HKRN portal, not a scheme"
@@ -603,15 +747,18 @@
  "EMP-003": {
   "slug": "ueas",
   "confidence": "partial",
-  "note": "Same allowance scheme lineage, but myScheme entry describes the 1988 scheme; our row is the 2005 version - verify rates"
+  "note": "Same allowance scheme lineage, but myScheme entry describes the 1988 scheme; our row is the 2005 version - verify rates",
+  "sheet": true
  },
  "EMP-004": {
   "slug": "ofojs",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "EMP-005": {
   "slug": "itsys",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "EMP-006": {
   "slug": "ncscscst",
@@ -648,17 +795,128 @@
  "FISH-001": {
   "slug": "pmmsy",
   "confidence": "exact",
-  "note": "PMMSY umbrella"
+  "note": "PMMSY umbrella",
+  "parts": [
+   {
+    "slug": "lfvcs"
+   },
+   {
+    "slug": "enffhr"
+   },
+   {
+    "slug": "sffppc"
+   },
+   {
+    "slug": "msofru"
+   },
+   {
+    "slug": "twibierfv"
+   },
+   {
+    "slug": "cnrphr"
+   },
+   {
+    "slug": "cwibhr"
+   },
+   {
+    "slug": "pmmsycrmhr"
+   },
+   {
+    "slug": "pplcnpsaahr"
+   },
+   {
+    "slug": "sfiffwa"
+   },
+   {
+    "slug": "scfkikaofhr"
+   },
+   {
+    "slug": "scnpsaahr"
+   },
+   {
+    "slug": "sfipcs"
+   },
+   {
+    "slug": "cngophr"
+   },
+   {
+    "slug": "sfiocir"
+   },
+   {
+    "slug": "ebmrasuhr"
+   },
+   {
+    "slug": "sfifsawa"
+   },
+   {
+    "slug": "mffmpc2td"
+   },
+   {
+    "slug": "ivs"
+   },
+   {
+    "slug": "lffmpc20td"
+   },
+   {
+    "slug": "sfipcsom"
+   },
+   {
+    "slug": "mcwibs"
+   },
+   {
+    "slug": "sfipcsomc"
+   },
+   {
+    "slug": "mffmpc8tds"
+   },
+   {
+    "slug": "sfipcsomtc"
+   },
+   {
+    "slug": "eos"
+   },
+   {
+    "slug": "eol"
+   },
+   {
+    "slug": "sfrv"
+   },
+   {
+    "slug": "eom"
+   }
+  ],
+  "sheet": true
  },
  "FISH-002": {
   "slug": "safpofn",
   "confidence": "partial",
-  "note": "Umbrella IFDP; myScheme has components: safpofn (SC nets), ssfschr (solar), socfwv (vehicles), soipfsci (shrimp insurance)"
+  "note": "Umbrella IFDP; myScheme has components: safpofn (SC nets), ssfschr (solar), socfwv (vehicles), soipfsci (shrimp insurance)",
+  "parts": [
+   {
+    "slug": "ssfschr"
+   },
+   {
+    "slug": "soipfsci"
+   },
+   {
+    "slug": "socfwv"
+   }
+  ],
+  "sheet": true
  },
  "FISH-003": {
   "slug": "so1ylm",
   "confidence": "partial",
-  "note": "Umbrella; components: so1ylm (1st-yr lease), so2yt5ylm (2nd-5th yr), faotaaonw (annual auction)"
+  "note": "Umbrella; components: so1ylm (1st-yr lease), so2yt5ylm (2nd-5th yr), faotaaonw (annual auction)",
+  "parts": [
+   {
+    "slug": "faotaaonw"
+   },
+   {
+    "slug": "so2yt5ylm"
+   }
+  ],
+  "sheet": true
  },
  "FISH-004": {
   "slug": "msofru",
@@ -670,7 +928,8 @@
  },
  "FISH-006": {
   "slug": "pm-mkssy",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "FOR-001": {
   "note": "Paudhagiri not found"
@@ -688,13 +947,106 @@
   "note": "Pran Vayu Devta Pension not found"
  },
  "HBCKN-001": {
-  "note": "Group row; components: tlsbc, elsbch, sstlsbc, ssbc, msybc"
+  "note": "Group row; components: tlsbc, elsbch, sstlsbc, ssbc, msybc",
+  "parts": [
+   {
+    "slug": "tlsbc",
+    "sub": "HBCKN-001a"
+   },
+   {
+    "slug": "sstlsbc",
+    "sub": "HBCKN-001b"
+   },
+   {
+    "slug": "msybc",
+    "sub": "HBCKN-001c"
+   },
+   {
+    "slug": "elsbch",
+    "sub": "HBCKN-001d"
+   },
+   {
+    "slug": "nssgbcdc",
+    "sub": "HBCKN-001e"
+   },
+   {
+    "slug": "ssbc",
+    "sub": "HBCKN-001f"
+   }
+  ],
+  "sheet": true
  },
  "HBCKN-002": {
-  "note": "Group row; components: tls-cl1mc, tlscl2mc, els-cl1mc, els-cl2mc, mfs-cl1mc, mfs-cl2mc"
+  "note": "Group row; components: tls-cl1mc, tlscl2mc, els-cl1mc, els-cl2mc, mfs-cl1mc, mfs-cl2mc",
+  "parts": [
+   {
+    "slug": "tls-cl1mc",
+    "sub": "HBCKN-002a"
+   },
+   {
+    "slug": "tlscl2mc",
+    "sub": "HBCKN-002b"
+   },
+   {
+    "slug": "mfs-cl1mc",
+    "sub": "HBCKN-002c"
+   },
+   {
+    "slug": "mfs-cl2mc",
+    "sub": "HBCKN-002d"
+   },
+   {
+    "slug": "els-cl1mc",
+    "sub": "HBCKN-002e"
+   },
+   {
+    "slug": "els-cl2mc",
+    "sub": "HBCKN-002f"
+   },
+   {
+    "slug": "msymc",
+    "sub": "HBCKN-002g"
+   }
+  ],
+  "sheet": true
  },
  "HBCKN-003": {
-  "note": "Group row; components: sbstspddsy, elpd, aapd, fadpd, siupd, sdbppd"
+  "note": "Group row; components: sbstspddsy, elpd, aapd, fadpd, siupd, sdbppd",
+  "parts": [
+   {
+    "slug": "sbstspddsy",
+    "sub": "HBCKN-003a"
+   },
+   {
+    "slug": "pvcppd",
+    "sub": "HBCKN-003b"
+   },
+   {
+    "slug": "sdbppd",
+    "sub": "HBCKN-003c"
+   },
+   {
+    "slug": "aapd",
+    "sub": "HBCKN-003d"
+   },
+   {
+    "slug": "fadpd",
+    "sub": "HBCKN-003e"
+   },
+   {
+    "slug": "siupd",
+    "sub": "HBCKN-003f"
+   },
+   {
+    "slug": "elpd",
+    "sub": "HBCKN-003g"
+   },
+   {
+    "slug": "sdyp",
+    "sub": "HBCKN-003h"
+   }
+  ],
+  "sheet": true
  },
  "HED-001": {
   "slug": "pmsfss",
@@ -704,39 +1056,48 @@
  "HED-002": {
   "slug": "pmsoeds",
   "confidence": "exact",
-  "note": "Haryana entry of CSS PMS for OBC/EBC/DNT"
+  "note": "Haryana entry of CSS PMS for OBC/EBC/DNT",
+  "sheet": true
  },
  "HED-003": {
   "slug": "csfbscss",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HED-004": {
   "slug": "ssgff",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HED-005": {
   "slug": "fbsscsphe",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HED-006": {
   "slug": "smsuggs",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HED-007": {
   "slug": "hsmis",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HED-008": {
   "slug": "hrcbsefp",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HED-009": {
   "slug": "smcsugpg",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HED-010": {
   "slug": "pmslig",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HED-011": {
   "note": "Kalpana Chawla scholarship not found"
@@ -747,11 +1108,13 @@
  },
  "HED-013": {
   "slug": "freepassport",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HED-014": {
   "slug": "pm-uspycsiss",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HED-015": {
   "note": "Group row of many UGC/AICTE scholarships; no umbrella"
@@ -807,10 +1170,22 @@
  },
  "HLTH-012": {
   "slug": "suman",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLTH-013": {
-  "note": "Group row; no RAN umbrella on myScheme; cancer component = hmcpf"
+  "note": "Group row; no RAN umbrella on myScheme; cancer component = hmcpf",
+  "parts": [
+   {
+    "slug": "hmcpf",
+    "sub": "HLTH-013a"
+   },
+   {
+    "slug": "hmdg",
+    "sub": "HLTH-013b"
+   }
+  ],
+  "sheet": true
  },
  "HLTH-014": {
   "slug": "pmbjp",
@@ -823,95 +1198,121 @@
  },
  "HLWB-001": {
   "slug": "sswc-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-002": {
   "slug": "fapsubnc1t12cw-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-003": {
   "slug": "faewcpsa-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-004": {
   "slug": "faewcpca-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-005": {
   "slug": "fac-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-006": {
   "slug": "fasmmwsw-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-007": {
   "slug": "bs-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-008": {
   "slug": "sshlwb",
   "confidence": "exact",
-  "note": "Found via search"
+  "note": "Found via search",
+  "sheet": true
  },
  "HLWB-009": {
   "slug": "famwwdwhlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-010": {
   "slug": "fawwwwmwmhlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-011": {
   "slug": "daors-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-012": {
   "slug": "dcs-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-013": {
   "slug": "faalwd-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-014": {
   "slug": "fahmhawd-hlwb",
   "confidence": "exact",
-  "note": "myScheme lists Rs 5,000; our row Rs 10,000 (revised amount)"
+  "note": "myScheme lists Rs 5,000; our row Rs 10,000 (revised amount)",
+  "sheet": true
  },
  "HLWB-015": {
   "slug": "sms-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-016": {
   "slug": "fatcwd-hlwb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HLWB-017": {
   "slug": "ltcs-hlwb",
   "confidence": "exact",
-  "note": "HLWB LTC Rs1500"
+  "note": "HLWB LTC Rs1500",
+  "sheet": true
  },
  "HLWB-018": {
   "slug": "fawvpmdc-hlwb",
   "confidence": "exact",
-  "note": "HLWB disabled children of workers"
+  "note": "HLWB disabled children of workers",
+  "sheet": true
  },
  "HLWB-019": {
   "slug": "fawddwhlwb",
   "confidence": "exact",
-  "note": "HLWB widow/dependent on worker death; myScheme shows Rs2L vs our Rs3L (amount revision)"
+  "note": "HLWB widow/dependent on worker death; myScheme shows Rs2L vs our Rs3L (amount revision)",
+  "sheet": true
  },
  "HLWB-020": {
   "slug": "fafoahr",
   "confidence": "exact",
-  "note": "HLWB funeral assistance Rs15000"
+  "note": "HLWB funeral assistance Rs15000",
+  "sheet": true
  },
  "HLWB-021": {
-  "note": "CM Employees Social Security (Rs5L) not found on myScheme"
+  "note": "CM Employees Social Security (Rs5L) not found on myScheme | main entry from the workbook's Scrape Reconciliation sheet",
+  "slug": "mmssy-hlwb",
+  "confidence": "exact",
+  "sheet": true
  },
  "HORT-001": {
-  "note": "ihdpsscf is SC-families-only variant; general IHD state plan not found"
+  "note": "ihdpsscf is SC-families-only variant; general IHD state plan not found | main entry from the workbook's Scrape Reconciliation sheet",
+  "slug": "ihdpsscf",
+  "confidence": "exact",
+  "sheet": true
  },
  "HORT-002": {
   "note": "MBBY not on myScheme; searched"
@@ -925,15 +1326,18 @@
  },
  "HSFDC-002": {
   "slug": "isshsfdc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-003": {
   "slug": "tbsshsfdc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-004": {
   "slug": "pseshsfdc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-005": {
   "slug": "gbs",
@@ -942,23 +1346,28 @@
  },
  "HSFDC-006": {
   "slug": "maynskfdc-h",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-007": {
   "slug": "msynskfdc-h",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-008": {
   "slug": "tlnskfdch",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-009": {
   "slug": "mcfnskfdc-h",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-010": {
   "slug": "elsnskfdch",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-011": {
   "slug": "mcfnsfdc",
@@ -971,50 +1380,61 @@
  "HSFDC-013": {
   "slug": "elsnsfdc",
   "confidence": "exact",
-  "note": "Loan caps differ (row says 40 lakh) but same NSFDC education loan via HSFDC"
+  "note": "Loan caps differ (row says 40 lakh) but same NSFDC education loan via HSFDC",
+  "sheet": true
  },
  "HSFDC-014": {
   "note": "No Haryana Drone Udyami entry; Namo Drone Didi is different"
  },
  "HSFDC-015": {
   "slug": "jbcmcshsfdc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-016": {
   "slug": "srshsfdc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-017": {
   "slug": "pfs-hsfdc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-018": {
   "slug": "pfshsfdc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-019": {
   "slug": "dfshsfdc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-020": {
   "slug": "ssyh",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-021": {
   "slug": "mkyh",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-022": {
   "slug": "gbshr",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "HSFDC-023": {
   "slug": "lvsh",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "IPR-001": {
   "slug": "mpps",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "IPR-002": {
   "note": "No media welfare fund entry found"
@@ -1054,11 +1474,13 @@
  },
  "ITI-007": {
   "slug": "sscssgi",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "ITI-008": {
   "slug": "nsat",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "ITI-009": {
   "slug": "cts-msde",
@@ -1068,19 +1490,57 @@
   "note": "e-Shram not found"
  },
  "LAB-002": {
-  "note": "Group row; components: srp-hsb, ra-hsb, fa-hsb, ad-hsb, fp-hsb, fae-hsb, fams-hsb, fakomd-hsb"
+  "note": "Group row; components: srp-hsb, ra-hsb, fa-hsb, ad-hsb, fp-hsb, fae-hsb, fams-hsb, fakomd-hsb",
+  "parts": [
+   {
+    "slug": "srp-hsb",
+    "sub": "LAB-002a"
+   },
+   {
+    "slug": "fp-hsb",
+    "sub": "LAB-002b"
+   },
+   {
+    "slug": "ra-hsb",
+    "sub": "LAB-002c"
+   },
+   {
+    "slug": "ad-hsb",
+    "sub": "LAB-002d"
+   },
+   {
+    "slug": "fa-hsb",
+    "sub": "LAB-002e"
+   },
+   {
+    "slug": "fae-hsb",
+    "sub": "LAB-002f"
+   },
+   {
+    "slug": "fakomd-hsb",
+    "sub": "LAB-002g"
+   },
+   {
+    "slug": "fams-hsb",
+    "sub": "LAB-002h"
+   }
+  ],
+  "sheet": true
  },
  "LAB-003": {
   "slug": "pmvbry",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "LAB-004": {
   "slug": "abvky",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "LAB-005": {
   "slug": "cssrbl",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "LAB-006": {
   "slug": "eps",
@@ -1119,7 +1579,8 @@
  },
  "LDM-008": {
   "slug": "sl",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "LDM-009": {
   "note": "Group row; components: posa, pomis, mssc etc."
@@ -1132,7 +1593,8 @@
  },
  "NRE-002": {
   "slug": "sswps",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "NRE-005": {
   "slug": "pmsgmb",
@@ -1141,15 +1603,18 @@
  },
  "NRE-006": {
   "slug": "sic",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "NRE-007": {
   "slug": "sms-mj",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "NRE-008": {
   "slug": "swhsds",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "RCS-001": {
   "note": "Red Cross free aids; sadppfaa is central ADIP scheme, different implementer"
@@ -1220,22 +1685,56 @@
  },
  "SAI-001": {
   "slug": "faesmw",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SAI-002": {
   "slug": "fadesm",
   "confidence": "partial",
-  "note": "Combined row; components on myScheme: fadesm (disabled), fabesm (blind), fappesm (para/tetra/hemiplegic), apdesmc (addl pension 100% disabled w/ children)"
+  "note": "Combined row; components on myScheme: fadesm (disabled), fabesm (blind), fappesm (para/tetra/hemiplegic), apdesmc (addl pension 100% disabled w/ children)",
+  "parts": [
+   {
+    "slug": "apwesmc"
+   },
+   {
+    "slug": "apdesmc"
+   },
+   {
+    "slug": "apwesmnc"
+   },
+   {
+    "slug": "apdemnc"
+   },
+   {
+    "slug": "fappesm"
+   }
+  ],
+  "sheet": true
  },
  "SAI-003": {
   "slug": "faocesm",
   "confidence": "exact",
-  "note": "HR state scheme (rmewf-faocesm is a separate central KSB scheme)"
+  "note": "HR state scheme (rmewf-faocesm is a separate central KSB scheme)",
+  "parts": [
+   {
+    "slug": "fadesm"
+   },
+   {
+    "slug": "fabesm"
+   }
+  ],
+  "sheet": true
  },
  "SAI-004": {
   "slug": "e-ggddfp",
   "confidence": "partial",
-  "note": "Only the disability ex-gratia component (Defence) found; e-ggdcapfp covers CAPF disability; no battle-casualty death ex-gratia entry found"
+  "note": "Only the disability ex-gratia component (Defence) found; e-ggdcapfp covers CAPF disability; no battle-casualty death ex-gratia entry found",
+  "parts": [
+   {
+    "slug": "e-ggdcapfp"
+   }
+  ],
+  "sheet": true
  },
  "SAI-005": {
   "note": "No Haryana gallantry cash-award entry found (searched)"
@@ -1244,22 +1743,79 @@
   "note": "Only central Agnipath Yojana (ay) exists; Haryana Agniveer policy not on myScheme"
  },
  "SAI-007": {
-  "note": "Group row; myScheme lists components separately: mgwwdesm, mgmdwesmww, mgmdwdesmd, mgodesm"
+  "note": "Group row; myScheme lists components separately: mgwwdesm, mgmdwesmww, mgmdwdesmd, mgodesm",
+  "parts": [
+   {
+    "slug": "mgodesm",
+    "sub": "SAI-007a"
+   },
+   {
+    "slug": "mgmdwdesmd",
+    "sub": "SAI-007b"
+   },
+   {
+    "slug": "mgwwdesm",
+    "sub": "SAI-007c"
+   },
+   {
+    "slug": "mgmdwesmww",
+    "sub": "SAI-007d"
+   }
+  ],
+  "sheet": true
  },
  "SAI-008": {
   "slug": "fawwiivwwwiiv",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SAI-009": {
   "slug": "fawwdf",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SAI-010": {
-  "note": "Group row; components: rmewf-penury, rmewf-education, rmewf, rmewf-disabled-child, rmewf-vocational-training, affdf-serious-disease-treatment"
+  "note": "Group row; components: rmewf-penury, rmewf-education, rmewf, rmewf-disabled-child, rmewf-vocational-training, affdf-serious-disease-treatment",
+  "parts": [
+   {
+    "slug": "rmewf-penury",
+    "sub": "SAI-010a"
+   },
+   {
+    "slug": "rmewf-education",
+    "sub": "SAI-010b"
+   },
+   {
+    "slug": "rmewf-disabled-child",
+    "sub": "SAI-010c"
+   },
+   {
+    "slug": "rmewf",
+    "sub": "SAI-010d"
+   },
+   {
+    "slug": "affdf-serious-disease-treatment",
+    "sub": "SAI-010e"
+   },
+   {
+    "slug": "faishl",
+    "sub": "SAI-010f"
+   },
+   {
+    "slug": "affdf",
+    "sub": "SAI-010g"
+   },
+   {
+    "slug": "rmewf-vocational-training",
+    "sub": "SAI-010h"
+   }
+  ],
+  "sheet": true
  },
  "SAI-011": {
   "slug": "pmss",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SAI-012": {
   "slug": "ay",
@@ -1267,57 +1823,79 @@
  },
  "SEWA-001": {
   "slug": "oasas",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-002": {
   "slug": "ptwadw",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-003": {
   "slug": "hdps",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-004": {
   "slug": "fadcs",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-005": {
   "slug": "lssas",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-006": {
   "slug": "fawus",
   "confidence": "partial",
-  "note": "myScheme splits into widower (fawus) and unmarried (faups) entries"
+  "note": "myScheme splits into widower (fawus) and unmarried (faups) entries",
+  "parts": [
+   {
+    "slug": "faups"
+   }
+  ],
+  "sheet": true
  },
  "SEWA-007": {
   "slug": "fansgdcs",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-008": {
   "slug": "fawgav",
-  "confidence": "exact"
+  "confidence": "exact",
+  "parts": [
+   {
+    "slug": "srrwav"
+   }
+  ],
+  "sheet": true
  },
  "SEWA-009": {
   "note": "Only women/girl acid-victim entries on myScheme; male/transgender scheme not found"
  },
  "SEWA-010": {
   "slug": "atd",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-011": {
   "slug": "aes",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-012": {
   "slug": "fasiiiaivcp",
   "confidence": "exact",
-  "note": "Stage III/IV cancer patients allowance"
+  "note": "Stage III/IV cancer patients allowance",
+  "sheet": true
  },
  "SEWA-013": {
   "slug": "fapsrd",
   "confidence": "exact",
-  "note": "Rare diseases allowance"
+  "note": "Rare diseases allowance",
+  "sheet": true
  },
  "SEWA-014": {
   "slug": "pmajay-ag",
@@ -1330,51 +1908,116 @@
  "SEWA-016": {
   "slug": "mtyy",
   "confidence": "exact",
-  "note": "Mukhyamantri Tirth Yatra"
+  "note": "Mukhyamantri Tirth Yatra",
+  "sheet": true
  },
  "SEWA-017": {
   "note": "UDID not found"
  },
  "SEWA-018": {
   "slug": "fakmfs",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-019": {
   "slug": "hgsspa",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-020": {
   "slug": "dspmdsy",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-021": {
   "slug": "nfbsbpl",
   "confidence": "exact",
-  "note": "Haryana implementation of NFBS"
+  "note": "Haryana implementation of NFBS",
+  "sheet": true
  },
  "SEWA-022": {
   "slug": "hpms",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-023": {
   "slug": "hmcms",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-024": {
   "note": "Samarth Vriddh SEWA Ashram not on myScheme (searched); AVYAY is a different (central) scheme"
  },
  "SEWA-025": {
-  "note": "Group row; components: pre-dis, post-dis, tce-swd, nos-swd, fcfswd, sn2408"
+  "note": "Group row; components: pre-dis, post-dis, tce-swd, nos-swd, fcfswd, sn2408",
+  "parts": [
+   {
+    "slug": "pre-dis",
+    "sub": "SEWA-025a"
+   },
+   {
+    "slug": "post-dis",
+    "sub": "SEWA-025b"
+   },
+   {
+    "slug": "tce-swd",
+    "sub": "SEWA-025c"
+   },
+   {
+    "slug": "nos-swd",
+    "sub": "SEWA-025d"
+   },
+   {
+    "slug": "fcfswd",
+    "sub": "SEWA-025e"
+   }
+  ],
+  "sheet": true
  },
  "SEWA-026": {
-  "note": "Group row (National Trust); Niramaya component = nhis (found via search); no umbrella entry"
+  "note": "Group row (National Trust); Niramaya component = nhis (found via search); no umbrella entry",
+  "parts": [
+   {
+    "slug": "nhis",
+    "sub": "SEWA-026a"
+   },
+   {
+    "slug": "vdcspds",
+    "sub": "SEWA-026b"
+   },
+   {
+    "slug": "gghas",
+    "sub": "SEWA-026c"
+   },
+   {
+    "slug": "srcs",
+    "sub": "SEWA-026d"
+   }
+  ],
+  "sheet": true
  },
  "SEWA-027": {
   "slug": "avyay-napsc-hssc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "SEWA-028": {
-  "note": "Group row; components: smile (Garima Greh), smile-scholarship, cmhtp-crwtp-smile, sfsmttpotc"
+  "note": "Group row; components: smile (Garima Greh), smile-scholarship, cmhtp-crwtp-smile, sfsmttpotc",
+  "parts": [
+   {
+    "slug": "smile",
+    "sub": "SEWA-028a"
+   },
+   {
+    "slug": "smile-scholarship",
+    "sub": "SEWA-028b"
+   },
+   {
+    "slug": "sfsmttpotc",
+    "sub": "SEWA-028c"
+   }
+  ],
+  "sheet": true
  },
  "SEWA-029": {
   "slug": "nap-sdp",
@@ -1428,22 +2071,41 @@
  },
  "TECH-002": {
   "slug": "rttsc",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "TECH-003": {
-  "note": "Group row; components: sak-dip, sak-deg, psgs-dip (Pragati)"
+  "note": "Group row; components: sak-dip, sak-deg, psgs-dip (Pragati)",
+  "parts": [
+   {
+    "slug": "psgs-dip",
+    "sub": "TECH-003a"
+   },
+   {
+    "slug": "psgs-deg",
+    "sub": "TECH-003b"
+   },
+   {
+    "slug": "sak-dip",
+    "sub": "TECH-003c"
+   }
+  ],
+  "sheet": true
  },
  "TOUR-001": {
   "slug": "kmys2016",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "TOUR-002": {
   "slug": "sdys2016",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "TOUR-003": {
   "slug": "sjgdys2016",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "TOUR-004": {
   "slug": "iibbe",
@@ -1493,7 +2155,8 @@
  },
  "WCD-005": {
   "slug": "abhb",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "WCD-006": {
   "slug": "pmmvy",
@@ -1502,7 +2165,8 @@
  "WCD-007": {
   "slug": "mmmsyh",
   "confidence": "exact",
-  "note": "Haryana WCD Mukhya Mantri Matritva Sahayata Yojana, Rs 5,000"
+  "note": "Haryana WCD Mukhya Mantri Matritva Sahayata Yojana, Rs 5,000",
+  "sheet": true
  },
  "WCD-008": {
   "note": "Mukhya Mantri Bal Sewa Yojana (Covid orphans) not found"
@@ -1513,7 +2177,8 @@
  "WCD-012": {
   "slug": "ilshrwcd",
   "confidence": "partial",
-  "note": "Combined row; ilshrwcd covers HWDC individual loaning part only"
+  "note": "Combined row; ilshrwcd covers HWDC individual loaning part only",
+  "sheet": true
  },
  "WCD-013": {
   "note": "No Shakti Sadan / Swadhar Greh entry for Haryana/central (only Meghalaya)"
@@ -1526,15 +2191,18 @@
  },
  "WCD-016": {
   "slug": "sswhrwcd",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "WCD-017": {
   "slug": "elshrwcd",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "WCD-018": {
   "slug": "padv",
-  "confidence": "exact"
+  "confidence": "exact",
+  "sheet": true
  },
  "WCD-019": {
   "note": "Haryana WCD state awards not found on myScheme (searched)"

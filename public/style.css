@@ -342,6 +342,7 @@ summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;display:
 .faq:first-child{border-top:0}
 .faq>summary{font-weight:700;padding:10px 0;min-height:48px;line-height:1.35}
 .faq>p,.faq>ul,.faq>ol{margin-left:0}
+.part .ph{font-weight:800;color:var(--ink);margin:10px 0 4px}
 .slip{display:none}
 /* All schemes: sticky search and chips under the header */
 .allbar{position:sticky;top:calc(var(--hdr,64px) + env(safe-area-inset-top,0px));z-index:4;background:var(--paper);margin:0 calc(-1 * var(--margin)) 4px;padding:8px var(--margin) 10px}
