@@ -4,6 +4,8 @@
   public/data.json     what the questions, matching and cards need (downloaded on every first visit)
   public/text-en.json  the long text behind "How to apply, documents, full rules", English
   public/text-hi.json  the same in Hindi; a field not translated yet is the English, listed under "en"
+  "need" on each scheme  what it gives in a citizen's words (pension, scholarship, loan…), from scripts/needs.py
+                       and data/needs-overrides.json; the site browses and groups by it
   public/d/<ID>.json   the full scheme page (official steps, FAQs, sources) from data/details.json, both languages;
                        a scheme that has one carries "dx" in data.json
 
@@ -12,12 +14,32 @@ English each translation was made from: when the sheet text changes, the old Hin
 English is shown until that item is translated again. Run:  python3 scripts/build-site-data.py
 """
 import glob, json, os, sys
+from needs import need_of
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..')
 LONG = ['benefit', 'elig_text', 'docs', 'how']                      # moved to text-*.json
 DROP = LONG + ['docs_text', 'role', 'link_text', 'btype_raw', 'level', 'inferred', 'parent', 'dc', 'event_raw']
 MAPPED = ['nodal', 'mode', 'dept', 'cat_raw', 'occ_raw', 'cls_raw', 'window_raw', 'note']   # short strings looked up in the Hindi map
+
+
+STATES = ['Andhra Pradesh', 'Arunachal', 'Assam', 'Bihar', 'Chhattisgarh', 'Goa', 'Gujarat', 'Himachal', 'Jharkhand', 'Karnataka',
+          'Kerala', 'Madhya Pradesh', 'Maharashtra', 'Manipur', 'Meghalaya', 'Mizoram', 'Nagaland', 'Odisha', 'Punjab', 'Rajasthan',
+          'Sikkim', 'Tamil Nadu', 'Telangana', 'Tripura', 'Uttar Pradesh', 'Uttarakhand', 'West Bengal', 'Jammu', 'Kashmir', 'Ladakh',
+          'Puducherry', 'आंध्र प्रदेश', 'अरुणाचल', 'असम', 'बिहार', 'छत्तीसगढ़', 'गोवा', 'गुजरात', 'हिमाचल', 'झारखंड', 'कर्नाटक', 'केरल',
+          'मध्य प्रदेश', 'महाराष्ट्र', 'मणिपुर', 'मेघालय', 'मिज़ोरम', 'मिजोरम', 'नागालैंड', 'ओडिशा', 'पंजाब', 'राजस्थान', 'सिक्किम',
+          'तमिलनाडु', 'तमिल नाडु', 'तेलंगाना', 'त्रिपुरा', 'उत्तर प्रदेश', 'उत्तराखंड', 'पश्चिम बंगाल', 'जम्मू', 'कश्मीर', 'लद्दाख', 'पुडुचेरी']
+
+
+def other_state(text, scheme_name):
+    """True when a FAQ names a state other than Haryana (and the scheme itself is not about that state)."""
+    import re
+    for s in STATES:
+        if s.lower() in scheme_name.lower():
+            continue
+        if re.search(r'(?<![\w\u0900-\u097F])' + re.escape(s) + r'(?![a-z\u0900-\u097F])', text, re.I):
+            return True
+    return False
 
 
 def load(path, default):
@@ -61,9 +83,11 @@ def main():
         if isinstance(text, str) and text in strings:
             used[text] = strings[text]
 
+    overrides = load(os.path.join(ROOT, 'data', 'needs-overrides.json'), {})
     core, text_en, text_hi = [], {}, {}
     for s in master['schemes']:
         c = {k: v for k, v in s.items() if k not in DROP}
+        c['need'] = need_of(s, overrides)
         if not c.get('benefit_short'):
             c['benefit_short'] = s.get('benefit') or ''
         sid = s['id']
@@ -109,20 +133,29 @@ def main():
     details = load(os.path.join(ROOT, 'data', 'details.json'), {}).get('schemes', {})
     ddir = os.path.join(ROOT, 'public', 'd')
     os.makedirs(ddir, exist_ok=True)
-    for old in glob.glob(os.path.join(ddir, '*.json')):
-        if os.path.basename(old)[:-5] not in details:
-            os.remove(old)
     ids = {c['id'] for c in core}
-    for sid, d in details.items():
-        if sid in ids:
-            write(os.path.join('d', sid + '.json'), d)
+    for old in glob.glob(os.path.join(ddir, '*.json')):
+        if os.path.basename(old)[:-5] not in ids:
+            os.remove(old)
+    names = {c['id']: c['name'] for c in core}
+    dropped = 0
+    for sid in sorted(ids):
+        page = dict(details.get(sid, {}))
+        for lg in ('en', 'hi'):                        # FAQs about another state's version of the scheme do not help in Karnal
+            L = page.get(lg)
+            if L and L.get('faqs'):
+                keep = [f for f in L['faqs'] if not other_state(f.get('q', '') + ' ' + (f.get('a') or ''), names[sid])]
+                dropped += len(L['faqs']) - len(keep)
+                page[lg] = dict(L, faqs=keep)
+        page['dist'] = {'en': text_en.get(sid, {}), 'hi': text_hi.get(sid, {})}   # the district's own long text, so the page needs one file
+        write(os.path.join('d', sid + '.json'), page)
     for c in core:
         if c['id'] in details:
             c['dx'] = 'p' if details[c['id']].get('confidence') == 'partial' else 1
     sizes = [write('data.json', {'meta': master['meta'], 'hi': used, 'schemes': core}),
              write('text-en.json', text_en), write('text-hi.json', text_hi)]
     print('public/data.json %d KB, text-en.json %d KB, text-hi.json %d KB' % tuple(n // 1024 for n in sizes))
-    print('Scheme pages: %d in public/d/' % sum(1 for c in core if c.get('dx')))
+    print('Scheme pages: %d in public/d/, %d with full details; %d FAQs about other states left out' % (len(ids), sum(1 for c in core if c.get('dx')), dropped))
     print('Hindi: %d short strings; %d fields not translated yet, %d dropped because the sheet text changed' % (len(used), missing, stale))
 
 

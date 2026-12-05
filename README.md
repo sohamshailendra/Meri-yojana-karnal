@@ -78,12 +78,23 @@ import. Rows that are Superseded, Discontinued or "Searched – not found online
 4. Push. Render redeploys; visitors see "the scheme list was updated on …" on their next online visit, and
    the installed app refreshes itself.
 
+## Browsing by need
+
+All schemes opens on *What do you need?*: pension or monthly money, studies, treatment and insurance, house and
+ration, farming, loans and business, jobs, help on a birth / marriage / death / illness, tools, legal help, and
+travel / sport / awards. Departments are the second way in. Each scheme's `need` list (most fitting first) is set by
+`scripts/needs.py` from its name, benefit, sector, who it is for and its life events; correct any scheme in
+`data/needs-overrides.json` and run `scripts/build-site-data.py`. A list can be narrowed by who it is for and by how
+it is reached: online or at a CSC, or given automatically. Long result lists fold by need; up to 10 stay flat.
+
 ## Scheme pages (full details)
 
-Every scheme has its own page at `#/scheme/<Scheme ID>` with a share button. Below the district's own card it shows
-the full details: how to apply step by step, documents, benefits, who can and cannot apply, common questions and
-official links, in Hindi and English. Each page is a separate file, `public/d/<ID>.json`, fetched only when the page
-is opened and then kept for offline use.
+Every scheme has its own page at `#/scheme/<Scheme ID>`, laid out in the order people ask: what it gives, *can I get
+it?* (the record's conditions in plain lines, and the person's own verdict when they came from their results), what
+you get, how to apply, documents to keep ready, whom to contact. The official long text follows, folded: how to apply
+step by step, documents, benefits, who can and cannot apply, common questions (five shown, the rest one tap away;
+FAQs about another state's version are left out) and official links, in Hindi and English. Each page is one file,
+`public/d/<ID>.json` (the district's long text plus the official text), fetched only when the page is opened.
 
 Where the text comes from:
 - **myScheme.gov.in** (264 schemes): `data/details-map.json` says which myScheme entry belongs to which Scheme ID

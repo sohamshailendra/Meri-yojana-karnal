@@ -73,18 +73,30 @@ check('site files match data/master.json (run scripts/build-site-data.py after a
     if (hi[s.id] && hi[s.id].docs) assert.strictEqual(hi[s.id].docs.length, s.docs.length, s.id + ': Hindi documents list has a different length');
   });
 });
-check('scheme pages in public/d/ match the "dx" flags and hold only safe markup', function () {
+check('every scheme has a page in public/d/; "dx" marks those with full details, which hold only safe markup', function () {
   var dir = path.join(PUB, 'd'), files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(function (f) { return /\.json$/.test(f); }) : [];
-  var flagged = DATA.schemes.filter(function (s) { return s.dx; }).map(function (s) { return s.id + '.json'; }).sort();
-  assert.deepStrictEqual(files.slice().sort(), flagged, 'public/d/ and data.json disagree (run scripts/build-site-data.py)');
-  files.forEach(function (f) {
-    var t = fs.readFileSync(path.join(dir, f), 'utf8'), d = JSON.parse(t);
+  assert.deepStrictEqual(files.slice().sort(), DATA.schemes.map(function (s) { return s.id + '.json'; }).sort(), 'public/d/ and data.json disagree (run scripts/build-site-data.py)');
+  DATA.schemes.forEach(function (s) {
+    var f = s.id + '.json', d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    assert(d.dist && d.dist.en && d.dist.hi, f + ' has no district text');      // plain text, escaped when shown
+    assert.strictEqual(!!s.dx, !!d.src, f + ': "dx" in data.json and the page disagree');
+    if (!d.src) return;
+    var full = JSON.stringify({ en: d.en, hi: d.hi, parts: d.parts, url: d.url });
     assert((d.en && (d.en.apply || d.en.about || d.en.benefits)) || (d.parts && d.parts.length), f + ' has no English content');
-    assert(!/<(script|style|iframe|img|object|embed|form|input)\b|\son\w+\s*=|javascript:/i.test(t), f + ' holds unsafe markup');
-    (t.match(/<\/?([a-z0-9]+)/gi) || []).forEach(function (m) {
+    assert(!/<(script|style|iframe|img|object|embed|form|input)\b|\son\w+\s*=|javascript:/i.test(full), f + ' holds unsafe markup');
+    (full.match(/<\/?([a-z0-9]+)/gi) || []).forEach(function (m) {
       assert(/^<\/?(p|ul|ol|li|strong|a|blockquote|table|tbody|tr|td)$/i.test(m), f + ' has an unexpected tag ' + m);
     });
-    (t.match(/href=\\?"([^"\\]*)/g) || []).forEach(function (h) { assert(/href=\\?"https?:\/\//.test(h), f + ' has a non-web link ' + h); });
+    (full.match(/href=\\?"([^"\\]*)/g) || []).forEach(function (h) { assert(/href=\\?"https?:\/\//.test(h), f + ' has a non-web link ' + h); });
+  });
+});
+check('every scheme says what it gives ("need"), with keys the site knows', function () {
+  var keys = ['pension', 'study', 'health', 'house', 'farm', 'loan', 'jobs', 'event', 'tools', 'legal', 'other'];
+  var app = fs.readFileSync(path.join(PUB, 'app.js'), 'utf8');
+  keys.forEach(function (k) { assert(app.indexOf("['" + k + "', {") >= 0, 'app.js NEED has no tile for ' + k); });
+  DATA.schemes.forEach(function (s) {
+    assert(Array.isArray(s.need) && s.need.length, s.id + ' has no need');
+    s.need.forEach(function (k) { assert(keys.indexOf(k) >= 0, s.id + ' has an unknown need ' + k); });
   });
 });
 check('engine snapshot unchanged', function () {

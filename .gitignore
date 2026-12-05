@@ -5,3 +5,4 @@ node_modules/
 .taste-skill/inspect/
 .cache/
 __pycache__/
+.impeccable/

@@ -1,0 +1,19 @@
+{
+  "_note": "Scheme ID -> list of needs, most fitting first, to correct scripts/needs.py. Keys: pension study health house farm loan jobs event tools legal other.",
+  "WCD-001": ["pension", "legal"],
+  "WCD-002": ["pension", "jobs"],
+  "RD-001": ["jobs"],
+  "WCD-009": ["health"],
+  "LDM-001": ["health", "pension"],
+  "LDM-006": ["other"],
+  "LDM-009": ["other"],
+  "SAI-012": ["jobs"],
+  "HLTH-011": ["health"],
+  "HLTH-014": ["loan", "health"],
+  "BOCW-008": ["other"],
+  "EMP-004": ["jobs"],
+  "LAB-001": ["other", "health", "pension"],
+  "DC-010": ["other"],
+  "SEWA-017": ["other"],
+  "DC-003": ["other"]
+}
