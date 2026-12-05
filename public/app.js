@@ -711,7 +711,7 @@ function renderScheme(){
   var h = '<h1 class="q" id="qh" tabindex="-1">'+esc(T(W.schemeH))+'</h1>';
   if (!s) return h + '<p class="empty">'+esc(T(W.notFound))+'</p>';
   h += '<p class="hint">'+esc(T(W.schemeNote))+'</p>' + card({ scheme: s, ev: E.evaluate(s, {}, {}) }, 'info');
-  h += '<div class="share noprint"><button type="button" class="btn" id="b-share">'+esc(T(W.share))+'</button></div>';
+  h += '<div class="share noprint"><button type="button" class="btn quiet" id="b-share">'+esc(T(W.share))+'</button></div>';
   if (s.dx) h += '<section class="full" id="full" aria-labelledby="full-h"><h2 class="sec" id="full-h">'+esc(T(W.fullH))+'</h2><div id="full-b">'+fullHTML(s)+'</div></section>';
   return h + '<p class="foot">'+esc(T(W.foot))+'</p>';
 }

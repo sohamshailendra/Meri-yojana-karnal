@@ -23,6 +23,7 @@ Output: data/details.json = {"meta": {...}, "schemes": {"<Scheme ID>": {
 Every text value is a small, already-escaped HTML fragment (p, ul, ol, li, strong, a, table, blockquote).
 """
 import json, os, re, sys, time, html, datetime, urllib.request, urllib.parse
+from html.parser import HTMLParser
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..')
@@ -109,7 +110,62 @@ def block(n):
 
 def rich(v):
     out = block(v or []).strip()
+    out = re.sub(r'(:|：)</strong>(?=[^\s<])', r'\1</strong> ', out)   # "Step 1:</strong>Visit" -> "Step 1: Visit"
+    out = re.sub(r'<strong>\s*</strong>', '', out)
     return out or None
+
+
+class _Clean(HTMLParser):
+    """Keep only p, ul, ol, li, strong/b, br, blockquote and http(s) links; everything else becomes text."""
+    OK = {'p', 'ul', 'ol', 'li', 'strong', 'blockquote'}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.open = [], []
+
+    def handle_starttag(self, tag, attrs):
+        tag = 'strong' if tag == 'b' else tag
+        if tag in self.OK:
+            self.out.append('<%s>' % tag); self.open.append(tag)
+        elif tag == 'a':
+            h = _href(dict(attrs).get('href'))
+            if h:
+                self.out.append('<a href="%s" target="_blank" rel="noopener">' % html.escape(h)); self.open.append('a')
+        elif tag == 'br':
+            self.out.append(' ')
+
+    def handle_endtag(self, tag):
+        tag = 'strong' if tag == 'b' else tag
+        if tag in self.open:
+            while self.open:
+                t = self.open.pop(); self.out.append('</%s>' % t)
+                if t == tag:
+                    break
+
+    def handle_data(self, d):
+        self.out.append(html.escape(d, quote=False))
+
+
+def clean(h):
+    if not isinstance(h, str):
+        return None
+    c = _Clean(); c.feed(h); c.close()
+    out = ''.join(c.out) + ''.join('</%s>' % t for t in reversed(c.open))
+    return out.strip() or None
+
+
+def clean_part(x):
+    out = {}
+    for k in ('name', 'about', 'benefits', 'eligibility', 'exclusions', 'documents'):
+        v = clean(x.get(k)) if k != 'name' else x.get(k)
+        if v: out[k] = v
+    ap = [{'mode': a.get('mode'), 'steps': clean(a.get('steps'))} for a in x.get('apply') or [] if isinstance(a, dict)]
+    if [a for a in ap if a['steps']]: out['apply'] = [a for a in ap if a['steps']]
+    fq = [{'q': html.escape(html.unescape(re.sub(r'<[^>]+>', '', f.get('q') or '')), quote=False), 'a': clean(f.get('a'))} for f in x.get('faqs') or [] if isinstance(f, dict) and f.get('q')]
+    if fq: out['faqs'] = fq
+    rf = [{'title': str(r.get('title') or r.get('url')), 'url': r['url']} for r in x.get('refs') or [] if isinstance(r, dict) and _href(r.get('url'))]
+    if rf: out['refs'] = rf
+    return out
 
 
 # ---- one scheme ---------------------------------------------------------------------------------
@@ -175,8 +231,12 @@ def main():
     if os.path.exists(RESEARCH):
         with open(RESEARCH, encoding='utf-8') as f:
             for sid, r in json.load(f).items():
-                if sid not in schemes and not sid.startswith('_'):
-                    schemes[sid] = dict(r, src='research')
+                if sid in schemes or sid.startswith('_') or r.get('none') or not r.get('en'):
+                    continue
+                e = {'src': 'research', 'url': r.get('url') if _href(r.get('url')) else None, 'confidence': r.get('confidence') or 'exact',
+                     'fetched': r.get('fetched') or today, 'en': clean_part(r.get('en') or {}), 'hi': clean_part(r.get('hi') or {})}
+                if r.get('note'): e['note'] = r['note']
+                if e['en']: schemes[sid] = {k: v for k, v in e.items() if v is not None}
     meta = {'built': today, 'from_myscheme': sum(1 for s in schemes.values() if s['src'] == 'myscheme'),
             'from_research': sum(1 for s in schemes.values() if s['src'] == 'research')}
     with open(OUT, 'w', encoding='utf-8') as f:

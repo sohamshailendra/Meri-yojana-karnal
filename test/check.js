@@ -73,6 +73,20 @@ check('site files match data/master.json (run scripts/build-site-data.py after a
     if (hi[s.id] && hi[s.id].docs) assert.strictEqual(hi[s.id].docs.length, s.docs.length, s.id + ': Hindi documents list has a different length');
   });
 });
+check('scheme pages in public/d/ match the "dx" flags and hold only safe markup', function () {
+  var dir = path.join(PUB, 'd'), files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(function (f) { return /\.json$/.test(f); }) : [];
+  var flagged = DATA.schemes.filter(function (s) { return s.dx; }).map(function (s) { return s.id + '.json'; }).sort();
+  assert.deepStrictEqual(files.slice().sort(), flagged, 'public/d/ and data.json disagree (run scripts/build-site-data.py)');
+  files.forEach(function (f) {
+    var t = fs.readFileSync(path.join(dir, f), 'utf8'), d = JSON.parse(t);
+    assert(d.en && (d.en.apply || d.en.about || d.en.benefits), f + ' has no English content');
+    assert(!/<(script|style|iframe|img|object|embed|form|input)\b|\son\w+\s*=|javascript:/i.test(t), f + ' holds unsafe markup');
+    (t.match(/<\/?([a-z0-9]+)/gi) || []).forEach(function (m) {
+      assert(/^<\/?(p|ul|ol|li|strong|a|blockquote|table|tbody|tr|td)$/i.test(m), f + ' has an unexpected tag ' + m);
+    });
+    (t.match(/href=\\?"([^"\\]*)/g) || []).forEach(function (h) { assert(/href=\\?"https?:\/\//.test(h), f + ' has a non-web link ' + h); });
+  });
+});
 check('engine snapshot unchanged', function () {
   var r = require('child_process').spawnSync(process.execPath, [path.join(__dirname, 'engine.test.js')], { encoding: 'utf8' });
   assert.strictEqual(r.status, 0, r.stdout + r.stderr);
