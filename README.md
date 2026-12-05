@@ -78,6 +78,29 @@ import. Rows that are Superseded, Discontinued or "Searched – not found online
 4. Push. Render redeploys; visitors see "the scheme list was updated on …" on their next online visit, and
    the installed app refreshes itself.
 
+## Scheme pages (full details)
+
+Every scheme has its own page at `#/scheme/<Scheme ID>` with a share button. Below the district's own card it shows
+the full details: how to apply step by step, documents, benefits, who can and cannot apply, common questions and
+official links, in Hindi and English. Each page is a separate file, `public/d/<ID>.json`, fetched only when the page
+is opened and then kept for offline use.
+
+Where the text comes from:
+- **myScheme.gov.in** (264 schemes): `data/details-map.json` says which myScheme entry belongs to which Scheme ID
+  (matched by hand, plus the links in the workbook's *Scrape Reconciliation* sheet). Umbrella rows also list their
+  component entries as "parts". `python3 scripts/fetch-details.py` reads myScheme's public JSON in both languages
+  (cached in `.cache/myscheme/`, not committed) and writes `data/details.json`.
+- **Researched** (132 schemes not on myScheme): `data/details-research.json`, written from the district record,
+  government notices and news (Dec 2026). Each entry's `note` says what its sources were; the page tells the reader
+  to confirm with the office. Two schemes (AGR-021, AGR-022) have no page: nothing beyond the sheet could be found.
+
+The card (the district's record) always comes first; where the two differ, the page says the office's word counts.
+After changing either file run `python3 scripts/fetch-details.py && python3 scripts/build-site-data.py`.
+
+To put the details back into the workbook: `python3 scripts/export-details-xlsx.py Karnal_Schemes_Master_vX_Y.xlsx`
+writes a copy with a **Scheme Details** sheet, one row per Scheme ID in the master's order (source, URL, match,
+date, and each section as plain text).
+
 ## Hindi text
 
 Every scheme's benefit, eligibility rules, documents, steps, exclusions and rate table, and every office,

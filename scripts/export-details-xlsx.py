@@ -14,6 +14,7 @@ import json, os, re, sys, html
 from openpyxl import load_workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.table import Table, TableStyleInfo
+from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DETAILS = os.path.join(HERE, '..', 'data', 'details.json')
@@ -32,7 +33,11 @@ def text(h):
                if html.unescape(m.group(1)) not in html.unescape(m.group(2)) else m.group(2), h)
     h = html.unescape(re.sub(r'<[^>]+>', '', h))
     h = re.sub(r'[ \t]+\n', '\n', re.sub(r'\n{3,}', '\n\n', h)).strip()
-    return h[:CELL_MAX]
+    return safe(h)
+
+
+def safe(t):
+    return ILLEGAL_CHARACTERS_RE.sub('', t or '')[:CELL_MAX]
 
 
 def main():
@@ -61,7 +66,7 @@ def main():
     ws = wb.create_sheet(SHEET)
     cols = ['Scheme ID', 'Name of Scheme', 'On site', 'Details source', 'Source URL', 'Match', 'Match note', 'Fetched on',
             'Hindi available', 'About', 'Benefits (detailed)', 'Eligibility (detailed)', 'Exclusions', 'How to apply (steps)',
-            'Documents required (detailed)', 'FAQs', 'Official links']
+            'Documents required (detailed)', 'FAQs', 'Official links', 'Parts (other myScheme entries counted under this row)']
     ws.append(cols)
     on_site = {s['id'] for s in master}
     for sid, name in order:
@@ -73,12 +78,13 @@ def main():
         apply = '\n\n'.join(((a.get('mode') + ':\n') if a.get('mode') else '') + text(a.get('steps')) for a in en.get('apply', []))
         faqs = '\n\n'.join('Q: ' + text(f['q']) + '\nA: ' + text(f.get('a')) for f in en.get('faqs', []))
         refs = '\n'.join('%s: %s' % (r.get('title') or '', r['url']) for r in en.get('refs', []))
-        ws.append([sid, name, 'Y' if sid in on_site else 'N', 'myScheme.gov.in' if d['src'] == 'myscheme' else 'Official sources (researched)',
-                   d.get('url', ''), d.get('confidence', ''), d.get('note', ''), d.get('fetched', ''),
+        parts = '\n'.join('%s%s: %s' % ((p['sub'] + ' ') if p.get('sub') else '', p.get('label') or p.get('en', {}).get('name', ''), p['url']) for p in d.get('parts', []))
+        ws.append([sid, name, 'Y' if sid in on_site else 'N', 'myScheme.gov.in' if d['src'] == 'myscheme' else 'Researched (district record, notices, news)',
+                   d.get('url', ''), d.get('confidence', ''), safe(d.get('note', '')), d.get('fetched', ''),
                    'Y' if hi.get('apply') or hi.get('about') else 'N',
                    text(en.get('about')), text(en.get('benefits')), text(en.get('eligibility')), text(en.get('exclusions')),
-                   apply[:CELL_MAX], text(en.get('documents')), faqs[:CELL_MAX], refs])
-    widths = [12, 40, 8, 18, 34, 9, 30, 11, 9] + [60] * 8
+                   safe(apply), text(en.get('documents')), safe(faqs), safe(refs), safe(parts)])
+    widths = [12, 40, 8, 18, 34, 9, 30, 11, 9] + [60] * 9
     for i, w in enumerate(widths):
         ws.column_dimensions[ws.cell(1, i + 1).column_letter].width = w
     for c in ws[1]:

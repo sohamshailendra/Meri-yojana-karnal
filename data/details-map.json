@@ -1144,9 +1144,7 @@
   "note": "Family Planning Indemnity Scheme not found"
  },
  "HLTH-005": {
-  "slug": "ab-pmjay",
-  "confidence": "partial",
-  "note": "Bundle row; PM-JAY covers core; Chirayu/Vay Vandana not separate on myScheme"
+  "note": "Bundle row; PM-JAY covers core; Chirayu/Vay Vandana not separate on myScheme | myScheme returned no details for ab-pmjay on 05-12-2026; page written from the district record"
  },
  "HLTH-006": {
   "note": "Nirogi Haryana not found"

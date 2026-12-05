@@ -12977,5 +12977,99 @@
     }
    ]
   }
+ },
+ "HLTH-005": {
+  "url": "https://chirayuayushmanharyana.in",
+  "fetched": "2026-12-05",
+  "confidence": "exact",
+  "note": "District record only: myScheme lists ab-pmjay but returned no details on 05-12-2026. Written from the district workbook row; amounts and slabs to be confirmed with the Civil Surgeon.",
+  "en": {
+   "about": "<p>One health cover with three parts: Ayushman Bharat PM-JAY (Government of India), CHIRAYU Haryana, which extends it to more families in the state, and Ayushman Vay Vandana for everyone aged 70 or more.</p>",
+   "benefits": "<ul><li>Cashless treatment in hospital up to <strong>₹5 lakh per family per year</strong> at empanelled government and private hospitals (about 1,900 treatment packages).</li><li>Members aged 70 or more get a separate ₹5 lakh cover of their own.</li><li>No cost to join for families with income up to ₹1.8 lakh a year.</li></ul>",
+   "eligibility": "<ul><li><strong>PM-JAY:</strong> families listed as deprived in SECC-2011.</li><li><strong>CHIRAYU:</strong> every family verified in Parivar Pehchan Patra (PPP) with yearly income up to ₹1,80,000 – free.</li><li><strong>CHIRAYU extension:</strong> income ₹1.8–3 lakh on a yearly contribution of ₹1,500; income ₹3–6 lakh on a higher yearly contribution (ask the Civil Surgeon office for the current amount).</li><li><strong>Ayushman Vay Vandana:</strong> every person aged 70 or more, whatever the income.</li></ul>",
+   "apply": [
+    {
+     "mode": "Online",
+     "steps": "<ol><li>Make your card on <a href=\"https://chirayuayushmanharyana.in\" target=\"_blank\" rel=\"noopener\">chirayuayushmanharyana.in</a>, on <a href=\"https://beneficiary.nha.gov.in\" target=\"_blank\" rel=\"noopener\">beneficiary.nha.gov.in</a> or in the Ayushman app, using e-KYC with your Aadhaar.</li><li>If your family is in a contributory slab, pay the yearly contribution online and keep the receipt.</li><li>Download or print the Ayushman card.</li></ol>"
+    },
+    {
+     "mode": "Offline",
+     "steps": "<ol><li>Go to an Antyodaya SARAL Kendra or a Common Service Centre (CSC) with your PPP Family ID and Aadhaar; they will make the card.</li><li>When you need treatment, go to the Ayushman Mitra desk at an empanelled hospital with your card or Aadhaar.</li></ol>"
+    }
+   ],
+   "documents": "<ul><li>Parivar Pehchan Patra (Family ID) – required</li><li>Aadhaar</li><li>Mobile number</li><li>For contributory slabs: the online payment receipt</li><li>For Vay Vandana: Aadhaar only (age is taken from Aadhaar)</li></ul>",
+   "faqs": [
+    {
+     "q": "Do I pay anything at the hospital?",
+     "a": "<p>No. Treatment covered by the scheme is cashless at empanelled hospitals, up to the family's ₹5 lakh yearly limit.</p>"
+    },
+    {
+     "q": "My father is 72. Does he need an income certificate?",
+     "a": "<p>No. Under Ayushman Vay Vandana everyone aged 70 or more is covered whatever the income; Aadhaar is enough.</p>"
+    },
+    {
+     "q": "Our family income is ₹2.5 lakh. Can we join?",
+     "a": "<p>Yes, through the CHIRAYU extension, on a yearly contribution of ₹1,500. Pay it online when you make the card.</p>"
+    },
+    {
+     "q": "Whom do I contact in Karnal?",
+     "a": "<p>The Civil Surgeon office (Nodal Officer for AB-PMJAY/CHIRAYU), or the Ayushman Mitra desk at any empanelled hospital.</p>"
+    }
+   ],
+   "refs": [
+    {
+     "title": "CHIRAYU Ayushman Haryana",
+     "url": "https://chirayuayushmanharyana.in"
+    },
+    {
+     "title": "Ayushman card (NHA beneficiary portal)",
+     "url": "https://beneficiary.nha.gov.in"
+    }
+   ]
+  },
+  "hi": {
+   "about": "<p>एक स्वास्थ्य बीमा के तीन हिस्से: आयुष्मान भारत PM-JAY (भारत सरकार), CHIRAYU हरियाणा, जो इसे राज्य के और परिवारों तक बढ़ाता है, और 70 वर्ष या उससे अधिक के हर व्यक्ति के लिए आयुष्मान वय वंदना।</p>",
+   "benefits": "<ul><li>सूचीबद्ध सरकारी और निजी अस्पतालों में <strong>प्रति परिवार प्रति वर्ष ₹5 लाख</strong> तक मुफ़्त (कैशलेस) इलाज (लगभग 1,900 इलाज पैकेज)।</li><li>70 वर्ष या अधिक के सदस्यों को अपना अलग ₹5 लाख का कवर मिलता है।</li><li>₹1.8 लाख तक सालाना आय वाले परिवारों के लिए जुड़ना मुफ़्त।</li></ul>",
+   "eligibility": "<ul><li><strong>PM-JAY:</strong> SECC-2011 में वंचित के रूप में दर्ज परिवार।</li><li><strong>CHIRAYU:</strong> परिवार पहचान पत्र (PPP) में सत्यापित हर परिवार जिसकी सालाना आय ₹1,80,000 तक है – मुफ़्त।</li><li><strong>CHIRAYU विस्तार:</strong> आय ₹1.8–3 लाख पर ₹1,500 सालाना अंशदान; आय ₹3–6 लाख पर अधिक सालाना अंशदान (मौजूदा राशि सिविल सर्जन कार्यालय से पूछें)।</li><li><strong>आयुष्मान वय वंदना:</strong> 70 वर्ष या अधिक का हर व्यक्ति, आय चाहे जो हो।</li></ul>",
+   "apply": [
+    {
+     "mode": "Online",
+     "steps": "<ol><li>अपना कार्ड <a href=\"https://chirayuayushmanharyana.in\" target=\"_blank\" rel=\"noopener\">chirayuayushmanharyana.in</a>, <a href=\"https://beneficiary.nha.gov.in\" target=\"_blank\" rel=\"noopener\">beneficiary.nha.gov.in</a> या आयुष्मान ऐप पर आधार से ई-केवाईसी करके बनाएँ।</li><li>यदि आपका परिवार अंशदान वाली श्रेणी में है, तो सालाना अंशदान ऑनलाइन जमा करें और रसीद रखें।</li><li>आयुष्मान कार्ड डाउनलोड या प्रिंट करें।</li></ol>"
+    },
+    {
+     "mode": "Offline",
+     "steps": "<ol><li>अपनी PPP फैमिली आईडी और आधार लेकर अंत्योदय सरल केंद्र या कॉमन सर्विस सेंटर (CSC) जाएँ; वे कार्ड बना देंगे।</li><li>इलाज की ज़रूरत हो तो सूचीबद्ध अस्पताल में आयुष्मान मित्र डेस्क पर अपना कार्ड या आधार लेकर जाएँ।</li></ol>"
+    }
+   ],
+   "documents": "<ul><li>परिवार पहचान पत्र (फैमिली आईडी) – ज़रूरी</li><li>आधार</li><li>मोबाइल नंबर</li><li>अंशदान वाली श्रेणी के लिए: ऑनलाइन भुगतान की रसीद</li><li>वय वंदना के लिए: केवल आधार (उम्र आधार से ली जाती है)</li></ul>",
+   "faqs": [
+    {
+     "q": "क्या अस्पताल में कुछ पैसा देना होगा?",
+     "a": "<p>नहीं। योजना में शामिल इलाज सूचीबद्ध अस्पतालों में परिवार की ₹5 लाख सालाना सीमा तक मुफ़्त (कैशलेस) है।</p>"
+    },
+    {
+     "q": "मेरे पिता 72 वर्ष के हैं। क्या उन्हें आय प्रमाण पत्र चाहिए?",
+     "a": "<p>नहीं। आयुष्मान वय वंदना में 70 वर्ष या अधिक का हर व्यक्ति आय देखे बिना शामिल है; आधार काफ़ी है।</p>"
+    },
+    {
+     "q": "हमारी पारिवारिक आय ₹2.5 लाख है। क्या हम जुड़ सकते हैं?",
+     "a": "<p>हाँ, CHIRAYU विस्तार के तहत ₹1,500 सालाना अंशदान पर। कार्ड बनाते समय इसे ऑनलाइन जमा करें।</p>"
+    },
+    {
+     "q": "करनाल में किससे संपर्क करें?",
+     "a": "<p>सिविल सर्जन कार्यालय (AB-PMJAY/CHIRAYU नोडल अधिकारी), या किसी भी सूचीबद्ध अस्पताल का आयुष्मान मित्र डेस्क।</p>"
+    }
+   ],
+   "refs": [
+    {
+     "title": "चिरायु आयुष्मान हरियाणा",
+     "url": "https://chirayuayushmanharyana.in"
+    },
+    {
+     "title": "आयुष्मान कार्ड (NHA लाभार्थी पोर्टल)",
+     "url": "https://beneficiary.nha.gov.in"
+    }
+   ]
+  }
  }
 }
