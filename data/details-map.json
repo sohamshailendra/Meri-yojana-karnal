@@ -1,0 +1,1542 @@
+{
+ "AGR-001": {
+  "note": "No HR entry for Kisan Evam Khetihar Mazdoor Jiwan Suraksha Yojana; searched"
+ },
+ "AGR-002": {
+  "note": "MFMB is a registration portal; not on myScheme"
+ },
+ "AGR-003": {
+  "slug": "bvby",
+  "confidence": "exact"
+ },
+ "AGR-004": {
+  "note": "AIF not found on myScheme via search"
+ },
+ "AGR-005": {
+  "slug": "pmfby",
+  "confidence": "exact"
+ },
+ "AGR-007": {
+  "slug": "rkvyshfshc",
+  "confidence": "exact"
+ },
+ "AGR-008": {
+  "note": "Mera Pani Meri Virasat not found"
+ },
+ "AGR-009": {
+  "note": "DSR incentive not found"
+ },
+ "AGR-010": {
+  "slug": "pm-kisan",
+  "confidence": "exact"
+ },
+ "AGR-011": {
+  "note": "Haryana natural farming desi-cow subsidy; nmnf is central mission with different benefit"
+ },
+ "AGR-012": {
+  "note": "CRM operational incentive not found"
+ },
+ "AGR-014": {
+  "note": "Budget announcements bundle, no match"
+ },
+ "AGR-015": {
+  "note": "Only PMFBY exists; HFSY is a separate state cover"
+ },
+ "AGR-016": {
+  "slug": "smam",
+  "confidence": "exact"
+ },
+ "AGR-017": {
+  "slug": "ispimsfsc",
+  "confidence": "partial",
+  "note": "myScheme entry covers the SC-farmer tractor/implement component only, not farmer groups"
+ },
+ "AGR-018": {
+  "slug": "pkvy",
+  "confidence": "exact"
+ },
+ "AGR-019": {
+  "note": "nmeo-op is the Oil Palm mission, not NMEO-Oilseeds; no oilseeds entry found"
+ },
+ "AGR-020": {
+  "note": "No sugarcane mission entry found"
+ },
+ "AGR-021": {
+  "note": "No trial boring entry found"
+ },
+ "AGR-022": {
+  "note": "No matching entry"
+ },
+ "AGR-023": {
+  "note": "MM Pragatisheel Kisan Samman not found on myScheme (searched)"
+ },
+ "AGR-024": {
+  "slug": "pmkmdy",
+  "confidence": "exact"
+ },
+ "AGR-025": {
+  "slug": "acabc",
+  "confidence": "exact",
+  "note": "acandabc is a duplicate-ish entry under DARE"
+ },
+ "AGR-026": {
+  "slug": "iaep",
+  "confidence": "exact"
+ },
+ "AGR-027": {
+  "slug": "affsre",
+  "confidence": "exact"
+ },
+ "AGR-028": {
+  "slug": "ami",
+  "confidence": "exact"
+ },
+ "AGR-029": {
+  "slug": "e-nam",
+  "confidence": "exact"
+ },
+ "AH-001": {
+  "slug": "mbbpuyhr",
+  "confidence": "partial",
+  "note": "myScheme entry covers SC track only; our row also covers BPL/widow/landless"
+ },
+ "AH-002": {
+  "slug": "sebpu",
+  "confidence": "exact"
+ },
+ "AH-003": {
+  "slug": "pdduspby",
+  "confidence": "exact"
+ },
+ "AH-004": {
+  "slug": "speoepsgug",
+  "confidence": "exact",
+  "note": "General credit-linked 25% subsidy scheme"
+ },
+ "AH-005": {
+  "slug": "sehtmdu",
+  "confidence": "partial",
+  "note": "Covers Hi-Tech/Mini Dairy part only; PKCC not on myScheme"
+ },
+ "AH-006": {
+  "slug": "speoscelu",
+  "confidence": "exact",
+  "note": "MMAPUY variant also exists: speoselummapuy"
+ },
+ "AH-007": {
+  "slug": "scdicmd",
+  "confidence": "exact"
+ },
+ "AH-008": {
+  "slug": "lhadc",
+  "confidence": "exact",
+  "note": "Central LH&DC scheme"
+ },
+ "AH-009": {
+  "note": "Group row; components on myScheme: eebdrp (rural poultry breeding) and eebdsrs (sheep/goat, found via search)"
+ },
+ "BOCW-001": {
+  "note": "Panjikaran Protsahan Yojana not found"
+ },
+ "BOCW-002": {
+  "slug": "mbs-hbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-003": {
+  "slug": "pbs-hbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-004": {
+  "slug": "faecrw-hbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-005": {
+  "slug": "gpt-hbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-006": {
+  "slug": "smshbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-007": {
+  "slug": "bs-hbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-008": {
+  "slug": "mmmnssyhbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-009": {
+  "slug": "fvhthbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-010": {
+  "slug": "ftfhbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-011": {
+  "slug": "kshbocwwb",
+  "confidence": "partial",
+  "note": "Kanyadaan Rs 51k component; marriage assistance part is famc-hbocwwb"
+ },
+ "BOCW-012": {
+  "slug": "famc-hbocwwb",
+  "confidence": "partial",
+  "note": "Covers marriage of children; woman worker self-marriage is separate fasmrwwhbocwwb"
+ },
+ "BOCW-013": {
+  "slug": "fatcdhbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-014": {
+  "slug": "mawcihbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-015": {
+  "slug": "fadc-hbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-016": {
+  "slug": "pshbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-017": {
+  "slug": "wphbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-018": {
+  "slug": "haryana-building-and-other-construction-workers-welfare-board",
+  "confidence": "exact",
+  "note": "Family Pension (HBOCWWB)"
+ },
+ "BOCW-019": {
+  "slug": "dprw-hbocwwb",
+  "confidence": "partial",
+  "note": "Pension component; one-time disability assistance is darwhbocwwb"
+ },
+ "BOCW-020": {
+  "slug": "mmssydfahbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-021": {
+  "slug": "aduw-hbocwwb",
+  "confidence": "partial",
+  "note": "Death component for unregistered workers; disability part not separately listed"
+ },
+ "BOCW-022": {
+  "slug": "facchbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-023": {
+  "slug": "aphhbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-024": {
+  "slug": "mmspvyhbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-025": {
+  "slug": "darw-hbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-027": {
+  "slug": "fahfptihbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-028": {
+  "slug": "ipesdrcwhbocwwb",
+  "confidence": "exact"
+ },
+ "BOCW-029": {
+  "slug": "imcsw1012chbocwwb",
+  "confidence": "exact"
+ },
+ "CEN-002": {
+  "note": "Summary row of many national awards; no single entry"
+ },
+ "COOP-001": {
+  "note": "No PACS interest-free crop loan entry found"
+ },
+ "COOP-002": {
+  "note": "No Ekmusht Niptan / PACS OTS entry found"
+ },
+ "COOP-003": {
+  "note": "No Haryana milk producer incentive entry found"
+ },
+ "DC-002": {
+  "slug": "dayalu",
+  "confidence": "exact",
+  "note": "DAYALU"
+ },
+ "DC-003": {
+  "note": "MMAPUY is convergence umbrella; myScheme has only individual sub-schemes"
+ },
+ "DC-005": {
+  "slug": "dayalu-ii",
+  "confidence": "exact",
+  "note": "DAYALU-II"
+ },
+ "DC-006": {
+  "note": "Only central SSSPS (sssps) exists; Haryana state Samman pension is a different scheme"
+ },
+ "DC-007": {
+  "note": "No Loktantra Senani pension entry found"
+ },
+ "DC-008": {
+  "slug": "msps",
+  "confidence": "exact"
+ },
+ "DC-009": {
+  "slug": "pmsswsutpp",
+  "confidence": "exact"
+ },
+ "DC-010": {
+  "note": "PPP/Family ID is a service, not on myScheme (searched)"
+ },
+ "DC-011": {
+  "slug": "icwf",
+  "confidence": "exact"
+ },
+ "DC-012": {
+  "slug": "pbby",
+  "confidence": "exact"
+ },
+ "DC-013": {
+  "slug": "pmsswcapfar",
+  "confidence": "exact"
+ },
+ "DC-014": {
+  "slug": "pmssrpf",
+  "confidence": "exact"
+ },
+ "DC-015": {
+  "slug": "sssps",
+  "confidence": "exact"
+ },
+ "DIC-003": {
+  "slug": "pmegp",
+  "confidence": "exact",
+  "note": "PMEGP"
+ },
+ "DIC-004": {
+  "slug": "pmfmpe",
+  "confidence": "exact",
+  "note": "PMFME (slug pmfmpe, seen in FCS-001 candidates)"
+ },
+ "DIC-030": {
+  "slug": "pmv",
+  "confidence": "exact",
+  "note": "PM Vishwakarma"
+ },
+ "DIC-034": {
+  "note": "Haryana Agri-Business & Food Processing Policy not on myScheme (searched)"
+ },
+ "DIC-036": {
+  "slug": "mszcs",
+  "confidence": "exact"
+ },
+ "DIC-037": {
+  "slug": "sclcss",
+  "confidence": "exact"
+ },
+ "DIC-038": {
+  "slug": "financial-assistance-scheme",
+  "confidence": "exact"
+ },
+ "DIC-039": {
+  "note": "Group row; components: sisfs-fs, cgss"
+ },
+ "DIC-040": {
+  "note": "Group row; EPCG = epcg; no Advance Authorisation entry"
+ },
+ "DIC-041": {
+  "note": "Group row; National SC-ST Hub reimbursements not found on myScheme except epcmrs (EPC membership reimbursement component)"
+ },
+ "DIC-042": {
+  "note": "Group row; NSIC components found via search: sprs, rmas, ctms"
+ },
+ "DIC-043": {
+  "note": "Group row; components: ds, ipr, is"
+ },
+ "DIC-044": {
+  "slug": "esdp",
+  "confidence": "exact"
+ },
+ "DIC-045": {
+  "note": "Group row; components: kvyoj, gvyoj"
+ },
+ "DIC-046": {
+  "note": "Group row; components: ics-mda, ics-cbfte"
+ },
+ "DIC-048": {
+  "note": "Group row; only scholarship component nhdpsc seen; no umbrella"
+ },
+ "DLSA-001": {
+  "note": "No Haryana Victim Compensation Scheme entry; srrwav/fawgav are separate acid-victim schemes"
+ },
+ "DLSA-002": {
+  "note": "No LSA Act free legal aid entry; lascvjs is a different SC-only legal aid scheme"
+ },
+ "DWO-001": {
+  "slug": "mmvsy",
+  "confidence": "exact"
+ },
+ "DWO-002": {
+  "slug": "mssavsy-haryana",
+  "confidence": "exact"
+ },
+ "DWO-003": {
+  "slug": "mrvah",
+  "confidence": "exact"
+ },
+ "DWO-004": {
+  "slug": "amcsy",
+  "confidence": "exact"
+ },
+ "DWO-005": {
+  "slug": "lascvjs",
+  "confidence": "exact"
+ },
+ "DWO-006": {
+  "slug": "pre-sc",
+  "confidence": "exact",
+  "note": "Central Pre-Matric SC (cl.9-10)"
+ },
+ "DWO-007": {
+  "slug": "pmyasasvipmsobcebcdnts",
+  "confidence": "partial",
+  "note": "Covers BC/EBC/DNT pre-matric part only; minority pre-matric not found"
+ },
+ "DWO-008": {
+  "slug": "pm-daksh",
+  "confidence": "exact",
+  "note": "PM-DAKSH"
+ },
+ "DWO-009": {
+  "slug": "tce-sc",
+  "confidence": "partial",
+  "note": "Combined row: Top Class (tce-sc) + National Overseas Scholarship (nos-sc is the overseas part)"
+ },
+ "DWO-010": {
+  "slug": "braany",
+  "confidence": "exact"
+ },
+ "DWO-011": {
+  "slug": "ttscandbc",
+  "confidence": "exact"
+ },
+ "DWO-012": {
+  "slug": "amas-haryana",
+  "confidence": "exact"
+ },
+ "DWO-013": {
+  "slug": "fashceescbcs",
+  "confidence": "exact"
+ },
+ "DWO-014": {
+  "slug": "svayhr",
+  "confidence": "exact"
+ },
+ "DWO-015": {
+  "slug": "freecoach",
+  "confidence": "exact",
+  "note": "DNT free coaching"
+ },
+ "DWO-016": {
+  "slug": "css-umscs",
+  "confidence": "exact"
+ },
+ "DWO-017": {
+  "slug": "srms",
+  "confidence": "partial",
+  "note": "Group row (NAMASTE/SRMS); benefit described (Rs 40,000 one-time cash, training, loan subsidy) is SRMS; myScheme NAMASTE entry is only the ERSU component"
+ },
+ "DWO-018": {
+  "slug": "dacssiselosobcebc",
+  "confidence": "exact"
+ },
+ "DWO-019": {
+  "slug": "cegssc",
+  "confidence": "exact"
+ },
+ "DWO-020": {
+  "slug": "asiim",
+  "confidence": "exact"
+ },
+ "DWO-021": {
+  "note": "Group row; components: pm-yasasvitcseobcebcdnts (school), pm-yasasvitcceobcebcdnts (college)"
+ },
+ "DWO-022": {
+  "slug": "seed-ee",
+  "confidence": "exact"
+ },
+ "DWO-023": {
+  "slug": "shrestha-m1-ssbcprs",
+  "confidence": "exact"
+ },
+ "DWO-024": {
+  "slug": "vcf-sc",
+  "confidence": "exact"
+ },
+ "DWO-025": {
+  "slug": "visvas",
+  "confidence": "exact",
+  "note": "covers SHGs and individuals"
+ },
+ "DWO-026": {
+  "slug": "pmscteoicphh",
+  "confidence": "exact"
+ },
+ "EDU-001": {
+  "slug": "wcbpls",
+  "confidence": "partial",
+  "note": "Our row combines SC/BC-A/BPL stipend cl.9-12; wcbpls covers BPL part only (BC-A = wsbcas); no SC school stipend entry"
+ },
+ "EDU-002": {
+  "note": "Free cycle scheme not found"
+ },
+ "EDU-003": {
+  "note": "Medhavi (95% in cl.10) not found; amcsy is a different SC/BC merit scheme"
+ },
+ "EDU-004": {
+  "slug": "eees",
+  "confidence": "partial",
+  "note": "eees = Rajiv Gandhi Scholarship (EEE) for cl.6-12 merit; our row is cl.9-12 topper slab"
+ },
+ "EDU-005": {
+  "note": "CM one-time Rs1.11L SC scholarship not found"
+ },
+ "EDU-006": {
+  "note": "ssgff is Higher Education Dept stipend for higher education; ours is School Ed cl.1-12 - different scheme"
+ },
+ "EDU-007": {
+  "note": "Local pilot, not on myScheme"
+ },
+ "EDU-008": {
+  "slug": "nmmss",
+  "confidence": "exact",
+  "note": "NMMS (central)"
+ },
+ "EDU-009": {
+  "note": "SC one-time stipend (school) not found"
+ },
+ "EDU-010": {
+  "note": "SC monthly stipend cl.1-8 not found; csfbscss is higher education"
+ },
+ "EDU-011": {
+  "slug": "wsbcas",
+  "confidence": "exact",
+  "note": "BC-A monthly stipend"
+ },
+ "EDU-012": {
+  "slug": "wcbpls",
+  "confidence": "exact",
+  "note": "BPL monthly stipend"
+ },
+ "EDU-013": {
+  "note": "Uniform grant not found"
+ },
+ "EDU-014": {
+  "note": "Stationery grant not found"
+ },
+ "EDU-015": {
+  "note": "Bag grant not found"
+ },
+ "EDU-016": {
+  "slug": "eees",
+  "confidence": "partial",
+  "note": "eees = Rajiv Gandhi Scholarship (EEE) cl.6-12; our row is cl.6-8 topper slab"
+ },
+ "EDU-017": {
+  "note": "Meri Pasand Meri Cycle not found"
+ },
+ "EDU-018": {
+  "note": "Mukhyamantri Saksham merit scholarship not found"
+ },
+ "EDU-019": {
+  "note": "CHEERAG not found"
+ },
+ "EDU-020": {
+  "note": "Super-100/Buniyaad not found"
+ },
+ "EDU-021": {
+  "slug": "freetablet",
+  "confidence": "exact",
+  "note": "e-Adhigam free tablet"
+ },
+ "EDU-022": {
+  "slug": "pm-poshan",
+  "confidence": "exact",
+  "note": "PM POSHAN"
+ },
+ "EDU-024": {
+  "note": "No Mukhyamantri Saksham school merit scholarship; ssbc/sys are unrelated"
+ },
+ "EDU-025": {
+  "slug": "eeepl",
+  "confidence": "exact",
+  "note": "Punjabi Language Scholarship (merit in Punjabi, class 8/10 HBSE)"
+ },
+ "EDU-026": {
+  "note": "No Samagra Shiksha IE/CWSN entry found"
+ },
+ "EDU-027": {
+  "note": "No Samagra Shiksha girls-with-disabilities stipend entry found"
+ },
+ "EDU-028": {
+  "slug": "ddsy",
+  "confidence": "exact"
+ },
+ "EDU-029": {
+  "slug": "msssgc",
+  "confidence": "exact",
+  "note": "amount differs (Rs 500 vs Rs 1,000 on myScheme) - same scheme, revised rate"
+ },
+ "EMP-001": {
+  "slug": "sys",
+  "confidence": "exact",
+  "note": "Saksham Yuva (allowance+honorarium); ueas is the older general allowance"
+ },
+ "EMP-002": {
+  "note": "HKRN portal, not a scheme"
+ },
+ "EMP-003": {
+  "slug": "ueas",
+  "confidence": "partial",
+  "note": "Same allowance scheme lineage, but myScheme entry describes the 1988 scheme; our row is the 2005 version - verify rates"
+ },
+ "EMP-004": {
+  "slug": "ofojs",
+  "confidence": "exact"
+ },
+ "EMP-005": {
+  "slug": "itsys",
+  "confidence": "exact"
+ },
+ "EMP-006": {
+  "slug": "ncscscst",
+  "confidence": "exact"
+ },
+ "EMP-007": {
+  "slug": "pmis",
+  "confidence": "exact"
+ },
+ "EMP-008": {
+  "slug": "fspip",
+  "confidence": "exact"
+ },
+ "FCS-001": {
+  "note": "NFSA ration entitlement not on myScheme (onorc is portability only)"
+ },
+ "FCS-002": {
+  "note": "Har Ghar Har Grihini not found"
+ },
+ "FCS-003": {
+  "slug": "pmuy2",
+  "confidence": "exact",
+  "note": "PMUY 2.0 (pmuy = original)"
+ },
+ "FCS-004": {
+  "slug": "pm-gkay",
+  "confidence": "exact",
+  "note": "PMGKAY; ONORC separate (onorc)"
+ },
+ "FCS-005": {
+  "slug": "pahal-dbtl",
+  "confidence": "exact"
+ },
+ "FISH-001": {
+  "slug": "pmmsy",
+  "confidence": "exact",
+  "note": "PMMSY umbrella"
+ },
+ "FISH-002": {
+  "slug": "safpofn",
+  "confidence": "partial",
+  "note": "Umbrella IFDP; myScheme has components: safpofn (SC nets), ssfschr (solar), socfwv (vehicles), soipfsci (shrimp insurance)"
+ },
+ "FISH-003": {
+  "slug": "so1ylm",
+  "confidence": "partial",
+  "note": "Umbrella; components: so1ylm (1st-yr lease), so2yt5ylm (2nd-5th yr), faotaaonw (annual auction)"
+ },
+ "FISH-004": {
+  "slug": "msofru",
+  "confidence": "partial",
+  "note": "PMMSY medium-scale ornamental unit matches the PMMSY part of our row; state ornamental scheme itself not found"
+ },
+ "FISH-005": {
+  "note": "No fisheries training entry found"
+ },
+ "FISH-006": {
+  "slug": "pm-mkssy",
+  "confidence": "exact"
+ },
+ "FOR-001": {
+  "note": "Paudhagiri not found"
+ },
+ "FOR-003": {
+  "note": "Sapling supply not on myScheme"
+ },
+ "FOR-005": {
+  "note": "Farm forestry clonal seedlings not found"
+ },
+ "FOR-006": {
+  "note": "Van Mitra not found"
+ },
+ "FOR-007": {
+  "note": "Pran Vayu Devta Pension not found"
+ },
+ "HBCKN-001": {
+  "note": "Group row; components: tlsbc, elsbch, sstlsbc, ssbc, msybc"
+ },
+ "HBCKN-002": {
+  "note": "Group row; components: tls-cl1mc, tlscl2mc, els-cl1mc, els-cl2mc, mfs-cl1mc, mfs-cl2mc"
+ },
+ "HBCKN-003": {
+  "note": "Group row; components: sbstspddsy, elpd, aapd, fadpd, siupd, sdbppd"
+ },
+ "HED-001": {
+  "slug": "pmsfss",
+  "confidence": "exact",
+  "note": "Central PMS-SC implemented by state"
+ },
+ "HED-002": {
+  "slug": "pmsoeds",
+  "confidence": "exact",
+  "note": "Haryana entry of CSS PMS for OBC/EBC/DNT"
+ },
+ "HED-003": {
+  "slug": "csfbscss",
+  "confidence": "exact"
+ },
+ "HED-004": {
+  "slug": "ssgff",
+  "confidence": "exact"
+ },
+ "HED-005": {
+  "slug": "fbsscsphe",
+  "confidence": "exact"
+ },
+ "HED-006": {
+  "slug": "smsuggs",
+  "confidence": "exact"
+ },
+ "HED-007": {
+  "slug": "hsmis",
+  "confidence": "exact"
+ },
+ "HED-008": {
+  "slug": "hrcbsefp",
+  "confidence": "exact"
+ },
+ "HED-009": {
+  "slug": "smcsugpg",
+  "confidence": "exact"
+ },
+ "HED-010": {
+  "slug": "pmslig",
+  "confidence": "exact"
+ },
+ "HED-011": {
+  "note": "Kalpana Chawla scholarship not found"
+ },
+ "HED-012": {
+  "slug": "csss-cus",
+  "confidence": "exact"
+ },
+ "HED-013": {
+  "slug": "freepassport",
+  "confidence": "exact"
+ },
+ "HED-014": {
+  "slug": "pm-uspycsiss",
+  "confidence": "exact"
+ },
+ "HED-015": {
+  "note": "Group row of many UGC/AICTE scholarships; no umbrella"
+ },
+ "HFA-001": {
+  "slug": "pmay-u",
+  "confidence": "exact",
+  "note": "PMAY-Urban (myScheme page may describe 1.0; no separate 2.0 slug found)"
+ },
+ "HFA-002": {
+  "note": "MMSAY not found"
+ },
+ "HLTH-001": {
+  "slug": "jsy1",
+  "confidence": "exact",
+  "note": "JSY"
+ },
+ "HLTH-002": {
+  "slug": "nikshay",
+  "confidence": "exact",
+  "note": "Nikshay Poshan Yojana"
+ },
+ "HLTH-003": {
+  "note": "RBSK not found on myScheme"
+ },
+ "HLTH-004": {
+  "note": "Family Planning Indemnity Scheme not found"
+ },
+ "HLTH-005": {
+  "slug": "ab-pmjay",
+  "confidence": "partial",
+  "note": "Bundle row; PM-JAY covers core; Chirayu/Vay Vandana not separate on myScheme"
+ },
+ "HLTH-006": {
+  "note": "Nirogi Haryana not found"
+ },
+ "HLTH-007": {
+  "note": "Muft Ilaj not found"
+ },
+ "HLTH-008": {
+  "slug": "jssk",
+  "confidence": "exact"
+ },
+ "HLTH-009": {
+  "slug": "pmsma",
+  "confidence": "exact"
+ },
+ "HLTH-010": {
+  "note": "No Devi Rupak entry found"
+ },
+ "HLTH-011": {
+  "note": "No sterilisation compensation entry found"
+ },
+ "HLTH-012": {
+  "slug": "suman",
+  "confidence": "exact"
+ },
+ "HLTH-013": {
+  "note": "Group row; no RAN umbrella on myScheme; cancer component = hmcpf"
+ },
+ "HLTH-014": {
+  "slug": "pmbjp",
+  "confidence": "exact"
+ },
+ "HLTH-015": {
+  "slug": "sgs",
+  "confidence": "exact",
+  "note": "Rah-Veer is the renamed Good Samaritan scheme (award raised to Rs 25,000)"
+ },
+ "HLWB-001": {
+  "slug": "sswc-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-002": {
+  "slug": "fapsubnc1t12cw-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-003": {
+  "slug": "faewcpsa-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-004": {
+  "slug": "faewcpca-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-005": {
+  "slug": "fac-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-006": {
+  "slug": "fasmmwsw-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-007": {
+  "slug": "bs-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-008": {
+  "slug": "sshlwb",
+  "confidence": "exact",
+  "note": "Found via search"
+ },
+ "HLWB-009": {
+  "slug": "famwwdwhlwb",
+  "confidence": "exact"
+ },
+ "HLWB-010": {
+  "slug": "fawwwwmwmhlwb",
+  "confidence": "exact"
+ },
+ "HLWB-011": {
+  "slug": "daors-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-012": {
+  "slug": "dcs-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-013": {
+  "slug": "faalwd-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-014": {
+  "slug": "fahmhawd-hlwb",
+  "confidence": "exact",
+  "note": "myScheme lists Rs 5,000; our row Rs 10,000 (revised amount)"
+ },
+ "HLWB-015": {
+  "slug": "sms-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-016": {
+  "slug": "fatcwd-hlwb",
+  "confidence": "exact"
+ },
+ "HLWB-017": {
+  "slug": "ltcs-hlwb",
+  "confidence": "exact",
+  "note": "HLWB LTC Rs1500"
+ },
+ "HLWB-018": {
+  "slug": "fawvpmdc-hlwb",
+  "confidence": "exact",
+  "note": "HLWB disabled children of workers"
+ },
+ "HLWB-019": {
+  "slug": "fawddwhlwb",
+  "confidence": "exact",
+  "note": "HLWB widow/dependent on worker death; myScheme shows Rs2L vs our Rs3L (amount revision)"
+ },
+ "HLWB-020": {
+  "slug": "fafoahr",
+  "confidence": "exact",
+  "note": "HLWB funeral assistance Rs15000"
+ },
+ "HLWB-021": {
+  "note": "CM Employees Social Security (Rs5L) not found on myScheme"
+ },
+ "HORT-001": {
+  "note": "ihdpsscf is SC-families-only variant; general IHD state plan not found"
+ },
+ "HORT-002": {
+  "note": "MBBY not on myScheme; searched"
+ },
+ "HORT-003": {
+  "slug": "midh",
+  "confidence": "exact"
+ },
+ "HSFDC-001": {
+  "note": "No agriculture-sector umbrella entry; allied sub-schemes are separate (dfshsfdc, pfshsfdc, pfs-hsfdc, srshsfdc)"
+ },
+ "HSFDC-002": {
+  "slug": "isshsfdc",
+  "confidence": "exact"
+ },
+ "HSFDC-003": {
+  "slug": "tbsshsfdc",
+  "confidence": "exact"
+ },
+ "HSFDC-004": {
+  "slug": "pseshsfdc",
+  "confidence": "exact"
+ },
+ "HSFDC-005": {
+  "slug": "gbs",
+  "confidence": "exact",
+  "note": "Central NSKFDC Green Business (safai karamcharis); gbshr is the separate SC version (HSFDC-022)"
+ },
+ "HSFDC-006": {
+  "slug": "maynskfdc-h",
+  "confidence": "exact"
+ },
+ "HSFDC-007": {
+  "slug": "msynskfdc-h",
+  "confidence": "exact"
+ },
+ "HSFDC-008": {
+  "slug": "tlnskfdch",
+  "confidence": "exact"
+ },
+ "HSFDC-009": {
+  "slug": "mcfnskfdc-h",
+  "confidence": "exact"
+ },
+ "HSFDC-010": {
+  "slug": "elsnskfdch",
+  "confidence": "exact"
+ },
+ "HSFDC-011": {
+  "slug": "mcfnsfdc",
+  "confidence": "exact",
+  "note": "Central NSFDC Micro Credit Finance implemented via HSFDC"
+ },
+ "HSFDC-012": {
+  "note": "No NSFDC term loan entry found (only NSKFDC/NMDFC/BC term loans)"
+ },
+ "HSFDC-013": {
+  "slug": "elsnsfdc",
+  "confidence": "exact",
+  "note": "Loan caps differ (row says 40 lakh) but same NSFDC education loan via HSFDC"
+ },
+ "HSFDC-014": {
+  "note": "No Haryana Drone Udyami entry; Namo Drone Didi is different"
+ },
+ "HSFDC-015": {
+  "slug": "jbcmcshsfdc",
+  "confidence": "exact"
+ },
+ "HSFDC-016": {
+  "slug": "srshsfdc",
+  "confidence": "exact"
+ },
+ "HSFDC-017": {
+  "slug": "pfs-hsfdc",
+  "confidence": "exact"
+ },
+ "HSFDC-018": {
+  "slug": "pfshsfdc",
+  "confidence": "exact"
+ },
+ "HSFDC-019": {
+  "slug": "dfshsfdc",
+  "confidence": "exact"
+ },
+ "HSFDC-020": {
+  "slug": "ssyh",
+  "confidence": "exact"
+ },
+ "HSFDC-021": {
+  "slug": "mkyh",
+  "confidence": "exact"
+ },
+ "HSFDC-022": {
+  "slug": "gbshr",
+  "confidence": "exact"
+ },
+ "HSFDC-023": {
+  "slug": "lvsh",
+  "confidence": "exact"
+ },
+ "IPR-001": {
+  "slug": "mpps",
+  "confidence": "exact"
+ },
+ "IPR-002": {
+  "note": "No media welfare fund entry found"
+ },
+ "IPR-003": {
+  "slug": "asyadcf",
+  "confidence": "exact"
+ },
+ "IPR-004": {
+  "slug": "sasjfopfc",
+  "confidence": "exact"
+ },
+ "IPR-005": {
+  "slug": "sfava",
+  "confidence": "exact"
+ },
+ "ITI-001": {
+  "note": "Girl trainees promotion scheme not found"
+ },
+ "ITI-002": {
+  "note": "freepassport is Higher Education Dept scheme for UG/PG students, not ITI trainees"
+ },
+ "ITI-003": {
+  "slug": "naps",
+  "confidence": "exact"
+ },
+ "ITI-004": {
+  "note": "ITI tool kit scheme not found"
+ },
+ "ITI-005": {
+  "slug": "pmkvy-stt",
+  "confidence": "partial",
+  "note": "PMKVY 4.0 split on myScheme: stt / rpl / sp"
+ },
+ "ITI-006": {
+  "note": "No poverty-cum-merit ITI scholarship entry; sscssgi is SC-only (ITI-007)"
+ },
+ "ITI-007": {
+  "slug": "sscssgi",
+  "confidence": "exact"
+ },
+ "ITI-008": {
+  "slug": "nsat",
+  "confidence": "exact"
+ },
+ "ITI-009": {
+  "slug": "cts-msde",
+  "confidence": "exact"
+ },
+ "LAB-001": {
+  "note": "e-Shram not found"
+ },
+ "LAB-002": {
+  "note": "Group row; components: srp-hsb, ra-hsb, fa-hsb, ad-hsb, fp-hsb, fae-hsb, fams-hsb, fakomd-hsb"
+ },
+ "LAB-003": {
+  "slug": "pmvbry",
+  "confidence": "exact"
+ },
+ "LAB-004": {
+  "slug": "abvky",
+  "confidence": "exact"
+ },
+ "LAB-005": {
+  "slug": "cssrbl",
+  "confidence": "exact"
+ },
+ "LAB-006": {
+  "slug": "eps",
+  "confidence": "exact"
+ },
+ "LAB-007": {
+  "slug": "nps-tsep",
+  "confidence": "exact"
+ },
+ "LDM-001": {
+  "slug": "pmjjby",
+  "confidence": "partial",
+  "note": "Bundle of 5; also pmsby, apy, pm-sym, pmkmdy exist separately"
+ },
+ "LDM-002": {
+  "slug": "kcc",
+  "confidence": "exact",
+  "note": "KCC with interest subvention"
+ },
+ "LDM-003": {
+  "slug": "pmjdy",
+  "confidence": "exact",
+  "note": "PMJDY"
+ },
+ "LDM-004": {
+  "slug": "pmmy",
+  "confidence": "exact",
+  "note": "MUDRA"
+ },
+ "LDM-006": {
+  "note": "SSY not found in search"
+ },
+ "LDM-007": {
+  "slug": "pmvs",
+  "confidence": "exact"
+ },
+ "LDM-008": {
+  "slug": "sl",
+  "confidence": "exact"
+ },
+ "LDM-009": {
+  "note": "Group row; components: posa, pomis, mssc etc."
+ },
+ "MI-001": {
+  "note": "No Haryana MICADA micro-irrigation entry found"
+ },
+ "NRE-001": {
+  "note": "Biogas programme not found"
+ },
+ "NRE-002": {
+  "slug": "sswps",
+  "confidence": "exact"
+ },
+ "NRE-005": {
+  "slug": "pmsgmb",
+  "confidence": "exact",
+  "note": "PM Surya Ghar (Haryana top-up not covered on page)"
+ },
+ "NRE-006": {
+  "slug": "sic",
+  "confidence": "exact"
+ },
+ "NRE-007": {
+  "slug": "sms-mj",
+  "confidence": "exact"
+ },
+ "NRE-008": {
+  "slug": "swhsds",
+  "confidence": "exact"
+ },
+ "RCS-001": {
+  "note": "Red Cross free aids; sadppfaa is central ADIP scheme, different implementer"
+ },
+ "RCS-002": {
+  "slug": "sadppfaa",
+  "confidence": "exact",
+  "note": "ADIP"
+ },
+ "RD-001": {
+  "note": "VB-G RAM G Act 2025 replaces MGNREGA (125 days); mgnrega entry is the predecessor act, no myScheme entry found for new act"
+ },
+ "RD-002": {
+  "slug": "sbm-g-ii",
+  "confidence": "exact"
+ },
+ "RD-003": {
+  "slug": "day-nrlm",
+  "confidence": "partial",
+  "note": "SHG bank linkage/interest subvention is a component of DAY-NRLM"
+ },
+ "RD-004": {
+  "slug": "ddugku",
+  "confidence": "exact",
+  "note": "DDU-GKY"
+ },
+ "RD-005": {
+  "note": "RSETI not found"
+ },
+ "RD-006": {
+  "note": "PMKSY-WDC not found (pmksypdmc is Per Drop More Crop, different component)"
+ },
+ "RD-007": {
+  "note": "VANGY not found"
+ },
+ "RD-012": {
+  "note": "Institutional, no individual scheme"
+ },
+ "RD-014": {
+  "note": "MGGBY plots not found"
+ },
+ "RD-018": {
+  "note": "SVEP not found"
+ },
+ "RD-019": {
+  "slug": "pmay-g",
+  "confidence": "exact",
+  "note": "PMAY-G"
+ },
+ "RD-020": {
+  "note": "MMGAY not found"
+ },
+ "RD-021": {
+  "slug": "ndd",
+  "confidence": "exact",
+  "note": "Namo Drone Didi"
+ },
+ "RD-022": {
+  "note": "Lakhpati Didi not found"
+ },
+ "REV-001": {
+  "note": "No e-Kshatipurti / crop-loss compensation entry found"
+ },
+ "REV-002": {
+  "slug": "pmsy",
+  "confidence": "exact",
+  "note": "SVAMITVA central scheme"
+ },
+ "SAI-001": {
+  "slug": "faesmw",
+  "confidence": "exact"
+ },
+ "SAI-002": {
+  "slug": "fadesm",
+  "confidence": "partial",
+  "note": "Combined row; components on myScheme: fadesm (disabled), fabesm (blind), fappesm (para/tetra/hemiplegic), apdesmc (addl pension 100% disabled w/ children)"
+ },
+ "SAI-003": {
+  "slug": "faocesm",
+  "confidence": "exact",
+  "note": "HR state scheme (rmewf-faocesm is a separate central KSB scheme)"
+ },
+ "SAI-004": {
+  "slug": "e-ggddfp",
+  "confidence": "partial",
+  "note": "Only the disability ex-gratia component (Defence) found; e-ggdcapfp covers CAPF disability; no battle-casualty death ex-gratia entry found"
+ },
+ "SAI-005": {
+  "note": "No Haryana gallantry cash-award entry found (searched)"
+ },
+ "SAI-006": {
+  "note": "Only central Agnipath Yojana (ay) exists; Haryana Agniveer policy not on myScheme"
+ },
+ "SAI-007": {
+  "note": "Group row; myScheme lists components separately: mgwwdesm, mgmdwesmww, mgmdwdesmd, mgodesm"
+ },
+ "SAI-008": {
+  "slug": "fawwiivwwwiiv",
+  "confidence": "exact"
+ },
+ "SAI-009": {
+  "slug": "fawwdf",
+  "confidence": "exact"
+ },
+ "SAI-010": {
+  "note": "Group row; components: rmewf-penury, rmewf-education, rmewf, rmewf-disabled-child, rmewf-vocational-training, affdf-serious-disease-treatment"
+ },
+ "SAI-011": {
+  "slug": "pmss",
+  "confidence": "exact"
+ },
+ "SAI-012": {
+  "slug": "ay",
+  "confidence": "exact"
+ },
+ "SEWA-001": {
+  "slug": "oasas",
+  "confidence": "exact"
+ },
+ "SEWA-002": {
+  "slug": "ptwadw",
+  "confidence": "exact"
+ },
+ "SEWA-003": {
+  "slug": "hdps",
+  "confidence": "exact"
+ },
+ "SEWA-004": {
+  "slug": "fadcs",
+  "confidence": "exact"
+ },
+ "SEWA-005": {
+  "slug": "lssas",
+  "confidence": "exact"
+ },
+ "SEWA-006": {
+  "slug": "fawus",
+  "confidence": "partial",
+  "note": "myScheme splits into widower (fawus) and unmarried (faups) entries"
+ },
+ "SEWA-007": {
+  "slug": "fansgdcs",
+  "confidence": "exact"
+ },
+ "SEWA-008": {
+  "slug": "fawgav",
+  "confidence": "exact"
+ },
+ "SEWA-009": {
+  "note": "Only women/girl acid-victim entries on myScheme; male/transgender scheme not found"
+ },
+ "SEWA-010": {
+  "slug": "atd",
+  "confidence": "exact"
+ },
+ "SEWA-011": {
+  "slug": "aes",
+  "confidence": "exact"
+ },
+ "SEWA-012": {
+  "slug": "fasiiiaivcp",
+  "confidence": "exact",
+  "note": "Stage III/IV cancer patients allowance"
+ },
+ "SEWA-013": {
+  "slug": "fapsrd",
+  "confidence": "exact",
+  "note": "Rare diseases allowance"
+ },
+ "SEWA-014": {
+  "slug": "pmajay-ag",
+  "confidence": "exact",
+  "note": "PMAGY merged into PM-AJAY Adarsh Gram; legacy entry pmagy also exists"
+ },
+ "SEWA-015": {
+  "note": "Lado Lakshmi not found"
+ },
+ "SEWA-016": {
+  "slug": "mtyy",
+  "confidence": "exact",
+  "note": "Mukhyamantri Tirth Yatra"
+ },
+ "SEWA-017": {
+  "note": "UDID not found"
+ },
+ "SEWA-018": {
+  "slug": "fakmfs",
+  "confidence": "exact"
+ },
+ "SEWA-019": {
+  "slug": "hgsspa",
+  "confidence": "exact"
+ },
+ "SEWA-020": {
+  "slug": "dspmdsy",
+  "confidence": "exact"
+ },
+ "SEWA-021": {
+  "slug": "nfbsbpl",
+  "confidence": "exact",
+  "note": "Haryana implementation of NFBS"
+ },
+ "SEWA-022": {
+  "slug": "hpms",
+  "confidence": "exact"
+ },
+ "SEWA-023": {
+  "slug": "hmcms",
+  "confidence": "exact"
+ },
+ "SEWA-024": {
+  "note": "Samarth Vriddh SEWA Ashram not on myScheme (searched); AVYAY is a different (central) scheme"
+ },
+ "SEWA-025": {
+  "note": "Group row; components: pre-dis, post-dis, tce-swd, nos-swd, fcfswd, sn2408"
+ },
+ "SEWA-026": {
+  "note": "Group row (National Trust); Niramaya component = nhis (found via search); no umbrella entry"
+ },
+ "SEWA-027": {
+  "slug": "avyay-napsc-hssc",
+  "confidence": "exact"
+ },
+ "SEWA-028": {
+  "note": "Group row; components: smile (Garima Greh), smile-scholarship, cmhtp-crwtp-smile, sfsmttpotc"
+ },
+ "SEWA-029": {
+  "slug": "nap-sdp",
+  "confidence": "exact"
+ },
+ "SEWA-030": {
+  "slug": "dky",
+  "confidence": "exact"
+ },
+ "SEWA-031": {
+  "slug": "fanf-pwd",
+  "confidence": "exact"
+ },
+ "SEWA-034": {
+  "slug": "pm-vikas",
+  "confidence": "exact"
+ },
+ "SEWA-035": {
+  "slug": "gstecs",
+  "confidence": "exact"
+ },
+ "SPT-001": {
+  "note": "Haryana sports scholarship not on myScheme; candidates are unrelated"
+ },
+ "SPT-002": {
+  "note": "Haryana sports scholarship not on myScheme; candidates are unrelated"
+ },
+ "SPT-003": {
+  "note": "Haryana Khel cash award not found; central itsp is a different (GoI) scheme"
+ },
+ "SPT-004": {
+  "note": "Gradation certificate is a service, not on myScheme"
+ },
+ "SPT-006": {
+  "slug": "itsp",
+  "confidence": "exact"
+ },
+ "SPT-007": {
+  "slug": "nyc",
+  "confidence": "exact"
+ },
+ "SPT-008": {
+  "slug": "kissctd",
+  "confidence": "exact"
+ },
+ "TCP-001": {
+  "note": "Housing policy, not on myScheme"
+ },
+ "TECH-001": {
+  "note": "No polytechnic merit scholarship entry found"
+ },
+ "TECH-002": {
+  "slug": "rttsc",
+  "confidence": "exact"
+ },
+ "TECH-003": {
+  "note": "Group row; components: sak-dip, sak-deg, psgs-dip (Pragati)"
+ },
+ "TOUR-001": {
+  "slug": "kmys2016",
+  "confidence": "exact"
+ },
+ "TOUR-002": {
+  "slug": "sdys2016",
+  "confidence": "exact"
+ },
+ "TOUR-003": {
+  "slug": "sjgdys2016",
+  "confidence": "exact"
+ },
+ "TOUR-004": {
+  "slug": "iibbe",
+  "confidence": "exact"
+ },
+ "TPT-001": {
+  "note": "Roadways cancer-patient free travel not found"
+ },
+ "TPT-002": {
+  "note": "HAPPY card not found on myScheme"
+ },
+ "TPT-003": {
+  "note": "No Haryana Roadways student bus pass entry found"
+ },
+ "TPT-004": {
+  "note": "No Haryana Roadways senior citizen concession entry found"
+ },
+ "ULB-004": {
+  "note": "SUH not found"
+ },
+ "ULB-005": {
+  "note": "Dairy shifting not on myScheme"
+ },
+ "ULB-008": {
+  "note": "DAY-NULM not found (day-nrlm is rural)"
+ },
+ "ULB-009": {
+  "slug": "pm-svanidhi",
+  "confidence": "exact",
+  "note": "PM SVANidhi"
+ },
+ "WCD-001": {
+  "slug": "mvcppsacws",
+  "confidence": "partial",
+  "note": "Sponsorship/foster care component of Mission Vatsalya umbrella"
+ },
+ "WCD-002": {
+  "slug": "mvcppsacws",
+  "confidence": "partial",
+  "note": "After-care component of Mission Vatsalya umbrella"
+ },
+ "WCD-003": {
+  "note": "POCSO special relief not found"
+ },
+ "WCD-004": {
+  "note": "HARIHAR policy not found"
+ },
+ "WCD-005": {
+  "slug": "abhb",
+  "confidence": "exact"
+ },
+ "WCD-006": {
+  "slug": "pmmvy",
+  "confidence": "exact"
+ },
+ "WCD-007": {
+  "slug": "mmmsyh",
+  "confidence": "exact",
+  "note": "Haryana WCD Mukhya Mantri Matritva Sahayata Yojana, Rs 5,000"
+ },
+ "WCD-008": {
+  "note": "Mukhya Mantri Bal Sewa Yojana (Covid orphans) not found"
+ },
+ "WCD-009": {
+  "note": "Doodh Uphar not found"
+ },
+ "WCD-012": {
+  "slug": "ilshrwcd",
+  "confidence": "partial",
+  "note": "Combined row; ilshrwcd covers HWDC individual loaning part only"
+ },
+ "WCD-013": {
+  "note": "No Shakti Sadan / Swadhar Greh entry for Haryana/central (only Meghalaya)"
+ },
+ "WCD-014": {
+  "note": "No after-care home entry found"
+ },
+ "WCD-015": {
+  "note": "No Mahila Ashram entry; ptwadw is a pension, not residential care"
+ },
+ "WCD-016": {
+  "slug": "sswhrwcd",
+  "confidence": "exact"
+ },
+ "WCD-017": {
+  "slug": "elshrwcd",
+  "confidence": "exact"
+ },
+ "WCD-018": {
+  "slug": "padv",
+  "confidence": "exact"
+ },
+ "WCD-019": {
+  "note": "Haryana WCD state awards not found on myScheme (searched)"
+ }
+}
