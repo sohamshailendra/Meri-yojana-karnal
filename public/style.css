@@ -318,6 +318,30 @@ summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;display:
 .card.check .next,.card.cond .next{background:var(--paper)}
 .next b{display:block;color:var(--ink);font-size:14px;text-transform:uppercase;letter-spacing:.02em}
 .next a.go{display:inline-block;margin-top:6px;background:var(--ink);color:var(--paper);padding:10px 14px;min-height:44px;font-weight:800;text-decoration:none;word-break:break-all}
+.share{margin:0 0 8px}
+.share .btn{width:100%;min-height:52px;font-size:17px}
+/* Full scheme page: official steps, documents, FAQs, sources */
+.full{margin-top:22px}
+.srcline{font-size:15px;color:var(--muted);margin:0 0 10px}
+.dsec{background:var(--card);margin:0 0 8px;padding:0 16px}
+.dsec>summary{font-size:18px;min-height:56px;gap:10px;list-style:none;justify-content:space-between}
+.dsec>summary::-webkit-details-marker{display:none}
+.dsec>summary::after{content:"+";font-size:24px;line-height:1;color:var(--ink-soft);flex:none}
+.dsec[open]>summary::after{content:"−"}
+.rich{font-size:16px;line-height:1.55;padding:0 0 14px;overflow-wrap:anywhere}
+.rich p{margin:0 0 8px}
+.rich ul,.rich ol{margin:0 0 10px;padding-left:22px}
+.rich li{margin:0 0 4px}
+.rich blockquote{margin:4px 0 8px;padding:0}
+.rich a{color:var(--ink);text-underline-offset:.2em}
+.rich .mode{font-weight:800;color:var(--ink);margin:10px 0 4px;font-family:var(--head);font-size:17px}
+.rich table{display:block;overflow-x:auto;border-collapse:collapse;margin:0 0 10px;font-size:15px;max-width:100%}
+.rich td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;min-width:90px}
+.rich td p{margin:0}
+.faq{border-top:1px solid var(--line);margin:0}
+.faq:first-child{border-top:0}
+.faq>summary{font-weight:700;padding:10px 0;min-height:48px;line-height:1.35}
+.faq>p,.faq>ul,.faq>ol{margin-left:0}
 .slip{display:none}
 /* All schemes: sticky search and chips under the header */
 .allbar{position:sticky;top:calc(var(--hdr,64px) + env(safe-area-inset-top,0px));z-index:4;background:var(--paper);margin:0 calc(-1 * var(--margin)) 4px;padding:8px var(--margin) 10px}

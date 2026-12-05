@@ -3,3 +3,5 @@ node_modules/
 .taste-skill/before/
 .taste-skill/after*/
 .taste-skill/inspect/
+.cache/
+__pycache__/

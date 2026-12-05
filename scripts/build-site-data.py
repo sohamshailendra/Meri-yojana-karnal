@@ -4,6 +4,8 @@
   public/data.json     what the questions, matching and cards need (downloaded on every first visit)
   public/text-en.json  the long text behind "How to apply, documents, full rules", English
   public/text-hi.json  the same in Hindi; a field not translated yet is the English, listed under "en"
+  public/d/<ID>.json   the full scheme page (official steps, FAQs, sources) from data/details.json, both languages;
+                       a scheme that has one carries "dx" in data.json
 
 Hindi comes from i18n/hi/ (machine translated, to be reviewed by the district team). i18n/src/ holds the
 English each translation was made from: when the sheet text changes, the old Hindi is dropped and the
@@ -104,9 +106,23 @@ def main():
             f.write(json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + '\n')
         return os.path.getsize(p)
 
+    details = load(os.path.join(ROOT, 'data', 'details.json'), {}).get('schemes', {})
+    ddir = os.path.join(ROOT, 'public', 'd')
+    os.makedirs(ddir, exist_ok=True)
+    for old in glob.glob(os.path.join(ddir, '*.json')):
+        if os.path.basename(old)[:-5] not in details:
+            os.remove(old)
+    ids = {c['id'] for c in core}
+    for sid, d in details.items():
+        if sid in ids:
+            write(os.path.join('d', sid + '.json'), d)
+    for c in core:
+        if c['id'] in details:
+            c['dx'] = 'p' if details[c['id']].get('confidence') == 'partial' else 1
     sizes = [write('data.json', {'meta': master['meta'], 'hi': used, 'schemes': core}),
              write('text-en.json', text_en), write('text-hi.json', text_hi)]
     print('public/data.json %d KB, text-en.json %d KB, text-hi.json %d KB' % tuple(n // 1024 for n in sizes))
+    print('Scheme pages: %d in public/d/' % sum(1 for c in core if c.get('dx')))
     print('Hindi: %d short strings; %d fields not translated yet, %d dropped because the sheet text changed' % (len(used), missing, stale))
 
 

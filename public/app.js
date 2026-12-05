@@ -107,6 +107,15 @@ var W = {
   office:{en:'Office',hi:'कार्यालय'}, site:{en:'Check again at',hi:'दोबारा देखें'},
   schemeH:{en:'Scheme',hi:'योजना'}, schemeNote:{en:'Conditions are shown as recorded. Answer the questions to see whether they apply to you.',hi:'शर्तें रिकॉर्ड अनुसार दिखाई गई हैं। जानने के लिए कि ये आप पर लागू हैं या नहीं, सवालों के जवाब दें।'},
   findMine:{en:'Find my schemes',hi:'मेरी योजनाएँ खोजें'}, linkThis:{en:'Link to this scheme',hi:'इस योजना का लिंक'},
+  fullLink:{en:'Full details, FAQs and share',hi:'पूरी जानकारी, सवाल-जवाब और साझा करें'}, share:{en:'Share this scheme',hi:'यह योजना साझा करें'},
+  fullH:{en:'Full details',hi:'पूरी जानकारी'}, fApply:{en:'How to apply, step by step',hi:'आवेदन कैसे करें, चरण-दर-चरण'},
+  fDocs:{en:'Documents required',hi:'ज़रूरी दस्तावेज़'}, fBen:{en:'Benefits in detail',hi:'लाभ विस्तार से'}, fElig:{en:'Who can apply',hi:'कौन आवेदन कर सकता है'},
+  fExcl:{en:'Who cannot apply',hi:'कौन आवेदन नहीं कर सकता'}, fAbout:{en:'About the scheme',hi:'योजना के बारे में'},
+  fFaq:{en:'Common questions',hi:'आम सवाल'}, fRefs:{en:'Official links and sources',hi:'आधिकारिक लिंक और स्रोत'},
+  fromMy:{en:'From myScheme.gov.in (Government of India), as on {d}.',hi:'myScheme.gov.in (भारत सरकार) से, {d} की स्थिति।'},
+  fromOff:{en:'Collected from official government pages, as on {d}.',hi:'सरकारी आधिकारिक पेजों से संकलित, {d} की स्थिति।'},
+  officeWins:{en:'Where this differs from the card above, the office\'s word counts.',hi:'जहाँ यह ऊपर के कार्ड से अलग हो, वहाँ कार्यालय की बात मानें।'},
+  partOf:{en:'This describes the wider scheme; the card above is the part that applies here.',hi:'यह पूरी योजना का विवरण है; ऊपर का कार्ड इसका वह हिस्सा है जो यहाँ लागू होता है।'},
   notFound:{en:'No scheme with this id.',hi:'इस आईडी की कोई योजना नहीं।'}
 };
 var REASON = {
@@ -592,7 +601,7 @@ function detHTML(s){
   if (s.link) h += '<h5>'+esc(T(W.linkH))+'</h5><p><a href="'+esc(s.link)+'" target="_blank" rel="noopener">'+esc(s.link.replace(/^https?:\/\//,''))+'</a></p>';
   if (docs && docs.length) h += '<h5>'+esc(T(W.docsList))+'</h5><ul>'+docs.map(function(d){ return '<li>'+esc(d)+'</li>'; }).join('')+'</ul>';
   if (rules) h += '<h5>'+esc(T(W.rulesH))+'</h5><p>'+esc(rules)+'</p>';
-  return h + '<p class="meta">'+esc(s.id)+' | '+esc(H(s.dept))+'</p>'+(st.screen === 'scheme' ? '' : '<a class="plink" href="#/scheme/'+esc(s.id)+'">'+esc(T(W.linkThis))+' ↗</a>');
+  return h + '<p class="meta">'+esc(s.id)+' | '+esc(H(s.dept))+'</p>'+(st.screen === 'scheme' ? '' : '<a class="plink" href="#/scheme/'+esc(s.id)+'">'+esc(T(s.dx ? W.fullLink : W.linkThis))+' ↗</a>');
 }
 function fillDetails(){
   app.querySelectorAll('details[data-det][open]').forEach(function(d){
@@ -702,7 +711,62 @@ function renderScheme(){
   var h = '<h1 class="q" id="qh" tabindex="-1">'+esc(T(W.schemeH))+'</h1>';
   if (!s) return h + '<p class="empty">'+esc(T(W.notFound))+'</p>';
   h += '<p class="hint">'+esc(T(W.schemeNote))+'</p>' + card({ scheme: s, ev: E.evaluate(s, {}, {}) }, 'info');
+  h += '<div class="share noprint"><button type="button" class="btn" id="b-share">'+esc(T(W.share))+'</button></div>';
+  if (s.dx) h += '<section class="full" id="full" aria-labelledby="full-h"><h2 class="sec" id="full-h">'+esc(T(W.fullH))+'</h2><div id="full-b">'+fullHTML(s)+'</div></section>';
   return h + '<p class="foot">'+esc(T(W.foot))+'</p>';
+}
+/* The full scheme page: official description, steps, documents, FAQs and sources, kept per scheme in d/<ID>.json
+   (both languages in one file, so switching language needs nothing more). Built from myScheme or from official
+   pages by scripts/fetch-details.py; the card above stays the district's own record. */
+var DX = {}, DX_STATE = {};
+function loadFull(id){
+  if (DX_STATE[id] === 'ok' || DX_STATE[id] === 'wait') return;
+  DX_STATE[id] = 'wait';
+  fetch('d/' + encodeURIComponent(id) + '.json').then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(d){ DX[id] = d; DX_STATE[id] = 'ok'; refillFull(id); })
+    .catch(function(){ DX_STATE[id] = 'fail'; refillFull(id); });
+}
+function refillFull(id){
+  var b = document.getElementById('full-b');
+  if (!b || st.screen !== 'scheme' || st.scheme !== id) return;
+  var s = S.filter(function(x){ return x.id === id; })[0];
+  b.innerHTML = fullHTML(s);
+}
+function fullHTML(s){
+  var d = DX[s.id], k = DX_STATE[s.id];
+  if (k !== 'ok'){ if (!k) setTimeout(function(){ loadFull(s.id); }, 0);
+    return '<p class="meta"'+(k === 'fail' ? ' role="alert"' : '')+'>'+esc(T(k === 'fail' ? W.textFail : W.loading))+'</p>'; }
+  var L = d[lang] || {}, en = d.en || {}, fell = false;
+  function pick(key){ var v = L[key]; if (v == null || (Array.isArray(v) && !v.length)){ v = en[key]; if (v != null && lang !== 'en' && !(Array.isArray(v) && !v.length)) fell = true; } return v; }
+  function sec(key, title, open, body){ return body ? '<details class="dsec"'+(open ? ' open' : '')+' data-k="'+key+'"><summary>'+esc(T(title))+'</summary><div class="rich">'+body+'</div></details>' : ''; }
+  var apply = pick('apply') || [], faqs = pick('faqs') || [], refs = pick('refs') || [];
+  var steps = apply.map(function(a){ return (apply.length > 1 && a.mode ? '<p class="mode">'+esc(T(MODE[a.mode] || {en:a.mode,hi:a.mode}))+'</p>' : '')+a.steps; }).join('');
+  var h = '<p class="srcline">'+(d.src === 'myscheme' ? fill(T(W.fromMy), {d: esc(dateText(d.fetched))}) : fill(T(W.fromOff), {d: esc(dateText(d.fetched))}))+' '+esc(T(W.officeWins))+'</p>';
+  if (d.confidence === 'partial') h += '<p class="note">'+esc(T(W.partOf))+'</p>';
+  h += sec('apply', W.fApply, true, steps);
+  h += sec('documents', W.fDocs, false, pick('documents'));
+  h += sec('benefits', W.fBen, false, pick('benefits'));
+  h += sec('eligibility', W.fElig, false, pick('eligibility'));
+  h += sec('exclusions', W.fExcl, false, pick('exclusions'));
+  h += sec('about', W.fAbout, false, pick('about'));
+  if (faqs.length) h += sec('faqs', {en: W.fFaq.en + ' (' + faqs.length + ')', hi: W.fFaq.hi + ' (' + faqs.length + ')'}, false,
+    faqs.map(function(f){ return '<details class="faq"><summary>'+f.q+'</summary>'+(f.a || '')+'</details>'; }).join(''));
+  var links = refs.slice(); if (d.url && !links.some(function(r){ return r.url === d.url; })) links.push({ title: d.src === 'myscheme' ? 'myScheme.gov.in' : d.url, url: d.url });
+  if (links.length) h += sec('refs', W.fRefs, false, '<ul>'+links.map(function(r){ return '<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.title)+'</a></li>'; }).join('')+'</ul>');
+  if (fell && W.hiNote[lang]) h = '<p class="meta">'+esc(W.hiNote[lang])+'</p>' + h;
+  return h;
+}
+var MODE = { Online: {en:'Online',hi:'ऑनलाइन'}, Offline: {en:'Offline (at the office)',hi:'ऑफ़लाइन (कार्यालय में)'} };
+function dateText(iso){
+  var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(iso || ''); if (!m) return iso || '';
+  return (+m[3]) + ' ' + MONTHS[lang][m[2]-1] + ' ' + m[1];
+}
+function shareScheme(){
+  var s = S.filter(function(x){ return x.id === st.scheme; })[0]; if (!s) return;
+  var url = location.origin + location.pathname + '#/scheme/' + encodeURIComponent(s.id);
+  var text = nameOf(s) + (s.benefit_short ? ' – ' + benefitLine(s) : '');
+  if (navigator.share) { navigator.share({ title: nameOf(s), text: text, url: url }).catch(function(){}); return; }
+  window.open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener');
 }
 var RES_CACHE, TOP_N = 5;
 function renderResults(){
@@ -864,6 +928,7 @@ function wire(){
   app.querySelectorAll('details[data-det]').forEach(function(d){ d.addEventListener('toggle', function(){ if (d.open) fillDetails(); }); });
   fillDetails();
   var p = document.getElementById('b-print'); if (p) p.onclick = function(){ window.print(); };
+  var sh = document.getElementById('b-share'); if (sh) sh.onclick = shareScheme;
   app.querySelectorAll('.say').forEach(function(b){ b.addEventListener('click', function(){ speak(b); }); });
   app.querySelectorAll('.chk input').forEach(function(c){ c.addEventListener('change', function(){ st.ticked[c.getAttribute('data-doc')] = c.checked; }); });
   var w = document.getElementById('b-wa'); if (w) w.href = 'https://wa.me/?text=' + encodeURIComponent(waText());
