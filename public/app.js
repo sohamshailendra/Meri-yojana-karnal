@@ -129,7 +129,7 @@ W.fCsc = {en:'Online or at a CSC',hi:'ऑनलाइन या CSC पर'};
 W.fAuto = {en:'Given automatically',hi:'अपने-आप मिलती है'};
 W.otherSchemes = {en:'Other schemes',hi:'अन्य योजनाएँ'};
 W.restH = {en:'{n} more',hi:'{n} और'};
-W.typesIn = {en:'Schemes for yourself and your family (pension, ration, housing, health) are always included.',hi:'आपकी और आपके परिवार की योजनाएँ (पेंशन, राशन, घर, स्वास्थ्य) हमेशा शामिल हैं।'};
+W.typesIn = {en:'Schemes for you as a person (pension, health, personal support) are always included. Tick your family too if you want family schemes.',hi:'आपकी अपनी योजनाएँ (पेंशन, स्वास्थ्य, व्यक्तिगत सहायता) हमेशा शामिल हैं। परिवार की योजनाएँ भी देखनी हों तो "मेरा परिवार" पर निशान लगाएँ।'};
 W.fullLink = {en:'Open the full page',hi:'पूरी जानकारी देखें'};
 W.canGet = {en:'Can I get it?',hi:'क्या मुझे मिल सकती है?'};
 W.getH = {en:'What you get',hi:'क्या मिलेगा'};
@@ -209,9 +209,9 @@ var SECTOR = {'Agriculture':'कृषि','Disability / Social Security':'द�
 
 /* ---------------------------------------------------------------- questions */
 var TYPES = [
-  {v:'Student',en:'Student',hi:'विद्यार्थी',sen:'School, ITI, polytechnic or college',shi:'स्कूल, आईटीआई, पॉलिटेक्निक या कॉलेज'},
   {v:'Individual',en:'Myself as a person',hi:'स्वयं व्यक्ति के रूप में',sen:'Pensions, health, personal support',shi:'पेंशन, स्वास्थ्य, व्यक्तिगत सहायता'},
   {v:'Household',en:'My family / household',hi:'मेरा परिवार',sen:'Ration, housing, gas, family schemes',shi:'राशन, आवास, गैस, पारिवारिक योजनाएँ'},
+  {v:'Student',en:'Student',hi:'विद्यार्थी',sen:'School, ITI, polytechnic or college',shi:'स्कूल, आईटीआई, पॉलिटेक्निक या कॉलेज'},
   {v:'Worker',en:'Worker / labourer',hi:'श्रमिक / मज़दूर',sen:'Construction, factory, unorganised work',shi:'निर्माण, फ़ैक्टरी, असंगठित कार्य'},
   {v:'Farmer',en:'Farmer / livestock / fish',hi:'किसान / पशुपालक / मत्स्य पालक',sen:'Crops, animals, fisheries',shi:'फसल, पशु, मछली पालन'},
   {v:'Enterprise',en:'Own business or self-help group',hi:'अपना व्यवसाय या स्वयं सहायता समूह',sen:'Loans, subsidies, SHG support',shi:'ऋण, अनुदान, SHG सहायता'}
@@ -311,7 +311,10 @@ function reset(){ st = { screen:'start', ans:{}, draft:null, history:[], skipped
 reset();
 var KEY = {types:'types',category:'cats',economic:'econ',income:'income',occupation:'occ',service:'service','class':'cls',disability:'dis',event:'events',situation:'situ',residence:'res'};
 var SINGLE = {income:1,'class':1,disability:1,residence:1};
-var BASE_TYPES = ['Individual','Household'];   // everyone is a person in a family: always searched, never a tick box
+var BASE_TYPES = ['Individual'];                // everyone is a person: always searched, never a tick box
+var SELF_TYPES = ['Individual','Household'];    // 'Myself or my family' when browsing All schemes
+/* Family (Household) schemes are a tick box, never assumed: someone looking only for themselves should not get ration
+   and housing schemes they did not ask about. */
 var EXCLUSIVE = {GEN:1,UNK:1,none:1};
 
 function asked(){ return st.history.filter(function(q){ return q !== 'types'; }); }
@@ -429,7 +432,7 @@ window.addEventListener('resize', headerHeight);
 function sectorList(){ var out = []; S.forEach(function(x){ if (out.indexOf(x.sector) < 0) out.push(x.sector); }); return out.sort(); }
 function countFor(types){ return S.filter(function(x){ return types.indexOf(x.btype) >= 0; }).length; }
 var WHO = [['Student','art-student','qsStudent','qsStudentS',['Student']],['Farmer','art-farmer','qsFarmer','qsFarmerS',['Farmer']],['Worker','art-worker','qsWorker','qsWorkerS',['Worker']],
-  ['Enterprise','art-business','qsEnt','qsEntS',['Enterprise']],['','art-family','qsSelf','qsSelfS',['Individual','Household']]];
+  ['Enterprise','art-business','qsEnt','qsEntS',['Enterprise']],['','art-family','qsSelf','qsSelfS',SELF_TYPES]];
 function menuWho(){
   return WHO.map(function(w, i){ return '<li data-reveal data-i="'+i+'"><button type="button" data-start="'+w[0]+'"><span class="art" aria-hidden="true"><svg><use href="#'+w[1]+'"/></svg></span>'+
     '<span class="name"><span>'+esc(T(W[w[2]]))+'</span><span class="n">'+(S.length ? esc(fill(T(W.nSchemes), {n: countFor(w[4])})) : '')+'</span></span>'+
@@ -740,7 +743,7 @@ function searchSchemes(q, f){
   return index().filter(function(e){
     if (f.sector && e.s.sector !== f.sector) return false;
     if (need && !hasNeed(e.s, need)) return false;
-    if (f.btype && (f.btype === 'Self' ? BASE_TYPES.indexOf(e.s.btype) < 0 : e.s.btype !== f.btype)) return false;
+    if (f.btype && (f.btype === 'Self' ? SELF_TYPES.indexOf(e.s.btype) < 0 : e.s.btype !== f.btype)) return false;
     if (f.how && howOf(e.s) !== f.how) return false;
     return toks.every(function(t){ return e.t.indexOf(t.length <= 2 ? ' ' + t + ' ' : ' ' + t) >= 0; });   // word prefix; whole word when short
   }).map(function(e, i){ return { s: e.s, r: toks.length ? named(e) : 0, p: need && primaryNeed(e.s) !== need ? 1 : 0, i: i }; })
@@ -804,7 +807,14 @@ function renderScheme(){
   return h + '<div id="sp-b">'+spBody(s)+'</div></article><p class="foot">'+esc(T(W.foot))+'</p>';
 }
 function answered(){ return st.ans && Object.keys(st.ans).length > 0; }
-function evalHere(s){ return answered() ? E.evaluate(s, st.ans, st.skipped) : E.evaluate(s, {}, {}); }
+/* On a scheme's own page the person chose to look at it, so not having ticked its group (family, farmer…) on screen 1
+   is not a reason to call it "not for you": judge it on the other answers. */
+function evalHere(s){
+  if (!answered()) return E.evaluate(s, {}, {});
+  var a = st.ans;
+  if (a.types && a.types.indexOf(s.btype) < 0){ a = JSON.parse(JSON.stringify(a)); a.types.push(s.btype); }
+  return E.evaluate(s, a, st.skipped);
+}
 function ageLine(s){
   var a = s.age_min, b = s.age_max;
   if (a != null && b != null) return fill(T({en:'Age {a} to {b} years',hi:'उम्र {a} से {b} वर्ष'}), {a: a, b: b});
@@ -1062,7 +1072,9 @@ function wire(){
   ['b-all', 'b-all2'].forEach(function(id){ var al = document.getElementById(id); if (al) al.onclick = function(e){ e.preventDefault(); st.screen = 'all'; st.filter = null; render(); remember(); window.scrollTo(0,0); }; });
   app.querySelectorAll('[data-start]:not([data-wired])').forEach(function(b){ b.setAttribute('data-wired', '1'); b.addEventListener('click', function(){
     if (!S.length) return;
-    reset(); var t = b.getAttribute('data-start'); st.ans.types = t ? ['Individual','Household',t] : ['Individual','Household']; st.history = ['types'];
+    reset(); var t = b.getAttribute('data-start'); st.history = ['types'];
+    if (!t){ go('types'); return; }            // 'Myself or my family': let them say whether family schemes are wanted
+    st.ans.types = BASE_TYPES.concat([t]);
     var n = E.nextQuestion(S, st.ans, []); st.skipped = n.skipped;
     if (n.next){ st.history.push(n.next); go(n.next); } else { st.screen = 'results'; render(); remember(); window.scrollTo(0,0); }
   }); });
