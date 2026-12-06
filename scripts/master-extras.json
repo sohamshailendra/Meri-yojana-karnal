@@ -2024,9 +2024,33 @@
      "iti",
      "diploma",
      "ug"
+    ],
+    "slabs": [
+     {
+      "id": "EDU-024a",
+      "label": "Classes 11–12: top 1,000 Govt-school students with >95% in Class 10 board.",
+      "benefit": "₹12,000 a year (top 500) / ₹8,000 a year (next 500).",
+      "cls": [
+       "c10",
+       "c11",
+       "c12"
+      ],
+      "gender": "Any"
+     },
+     {
+      "id": "EDU-024b",
+      "label": "Post-Class 12: top 500 Govt-school students with >95% in Class 12 board.",
+      "benefit": "₹25,000 one-time.",
+      "cls": [
+       "c12",
+       "diploma",
+       "ug"
+      ],
+      "gender": "Any"
+     }
     ]
    },
-   "why": "Merit scholarship chosen on Class 9 / 10 / 12 results of government-school students; it was listed for postgraduates and PhD scholars.",
+   "why": "Merit scholarship chosen on Class 9 / 10 / 12 results of government-school students; it was listed for postgraduates and PhD scholars. The post-Class 12 award is a one-time ₹25,000 after the Class 12 board, so its sub-row no longer lists PG and PhD.",
    "source": "eligibility text: \"Post-Class 12: top 500 Govt-school students with >95% in Class 12 board.\""
   },
   {
@@ -2038,6 +2062,14 @@
    },
    "why": "Cash award only for state, national and international medal winners; it was shown to everyone.",
    "source": "eligibility text: \"Target: Senior State, National & International Sports tournament medalist\""
+  },
+  {
+   "id": "BOCW-019",
+   "set": {
+    "dis_min": 70
+   },
+   "why": "The sheet's disability minimum was 0, so any disability counted; the rule asks for 70–100%.",
+   "source": "eligibility text: \"Certificate in regard to percentage of disability issued by the Government Medical Board ( 70-100% disability)\""
   }
  ]
 }

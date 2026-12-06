@@ -99,6 +99,10 @@ check('every scheme says what it gives ("need"), with keys the site knows', func
     s.need.forEach(function (k) { assert(keys.indexOf(k) >= 0, s.id + ' has an unknown need ' + k); });
   });
 });
+check('eligibility tests (integrity, reachability, differential, reported cases)', function () {
+  var r = require('child_process').spawnSync(process.execPath, [path.join(__dirname, 'eligibility.test.js')], { encoding: 'utf8' });
+  assert.strictEqual(r.status, 0, r.stdout + r.stderr);
+});
 check('engine snapshot unchanged', function () {
   var r = require('child_process').spawnSync(process.execPath, [path.join(__dirname, 'engine.test.js')], { encoding: 'utf8' });
   assert.strictEqual(r.status, 0, r.stdout + r.stderr);

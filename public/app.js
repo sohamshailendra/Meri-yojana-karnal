@@ -807,14 +807,7 @@ function renderScheme(){
   return h + '<div id="sp-b">'+spBody(s)+'</div></article><p class="foot">'+esc(T(W.foot))+'</p>';
 }
 function answered(){ return st.ans && Object.keys(st.ans).length > 0; }
-/* On a scheme's own page the person chose to look at it, so not having ticked its group (family, farmer…) on screen 1
-   is not a reason to call it "not for you": judge it on the other answers. */
-function evalHere(s){
-  if (!answered()) return E.evaluate(s, {}, {});
-  var a = st.ans;
-  if (a.types && a.types.indexOf(s.btype) < 0){ a = JSON.parse(JSON.stringify(a)); a.types.push(s.btype); }
-  return E.evaluate(s, a, st.skipped);
-}
+function evalHere(s){ return answered() ? E.verdict(s, st.ans, st.skipped) : E.evaluate(s, {}, {}); }   // see verdict() in engine.js
 function ageLine(s){
   var a = s.age_min, b = s.age_max;
   if (a != null && b != null) return fill(T({en:'Age {a} to {b} years',hi:'उम्र {a} से {b} वर्ष'}), {a: a, b: b});

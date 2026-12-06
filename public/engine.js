@@ -153,6 +153,19 @@
     return { status: status, reasons: dedupe(R), window: windowNote, slabs: matchSlabs(s, ans) };
   }
 
+  /* The verdict on one scheme's own page. The person chose to look at it, so it counts as being for them even if
+     its group (student, farmer, family…) was not ticked on screen 1; but then the questions for that group were
+     never asked, so every unanswered question counts as not asked and shows up as something to check, never as met. */
+  var ANS_KEY = { about: 'about_done', category: 'cats', economic: 'econ', income: 'income', occupation: 'occ', service: 'service',
+    'class': 'cls', disability: 'dis', event: 'events', situation: 'situ', residence: 'res' };
+  function verdict(s, ans, skipped) {
+    var a = JSON.parse(JSON.stringify(ans || {})), k = {};
+    if (a.types && a.types.indexOf(s.btype) < 0) a.types.push(s.btype);
+    Object.keys(skipped || {}).forEach(function (q) { k[q] = skipped[q]; });
+    ORDER.forEach(function (q) { if (a[ANS_KEY[q]] == null) k[q] = true; });
+    return evaluate(s, a, k);
+  }
+
   function expandBC(cats) { return (cats.indexOf('BC-A') >= 0 || cats.indexOf('BC-B') >= 0) ? ['BC'] : []; }
   function dedupe(R) {
     var seen = {}; return R.filter(function (r) { var k = r.key + '|' + r.text; if (seen[k]) return false; seen[k] = 1; return true; });
@@ -276,7 +289,7 @@
   }
 
   var API = { LEVELS: LEVELS, INCOME_BANDS: INCOME_BANDS, MAX_SCREENS: MAX_SCREENS, ORDER: ORDER,
-    evaluate: evaluate, specificity: specificity, nextQuestion: nextQuestion, remainingEstimate: remainingEstimate,
+    evaluate: evaluate, verdict: verdict, specificity: specificity, nextQuestion: nextQuestion, remainingEstimate: remainingEstimate,
     results: results, occOptions: occOptions, eventOptions: eventOptions, serviceOptions: serviceOptions, situationOptions: situationOptions, ECON: ECON, candidates: candidates,
     docsChecklist: docsChecklist, hardEvents: hardEvents };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.YojanaEngine = API;
