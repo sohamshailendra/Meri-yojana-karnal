@@ -1253,9 +1253,10 @@
   {
    "id": "SEWA-007",
    "set": {
-    "age_max": 18
+    "age_max": 18,
+    "dis_min": 1
    },
-   "why": "Eligibility text: children 0–18 years.",
+   "why": "Eligibility text: children 0–18 years. Only for disabled children; was shown to every child.",
    "source": "sheet text; DATA-ISSUES.md"
   },
   {
@@ -1296,9 +1297,23 @@
   {
    "id": "EDU-006",
    "set": {
-    "gender": "Any"
+    "gender": "Any",
+    "cls": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12"
+    ]
    },
-   "why": "The department's notification is titled 'Monthly Stipend to Grandson and Granddaughter of Freedom Fighters studying in classes Ist to XIIth' (boys and girls); the sheet's Gender = F hid it from boys. The SC/BC-A condition is also not in the notification but is left for the DEO to confirm.",
+   "why": "The department's notification is titled 'Monthly Stipend to Grandson and Granddaughter of Freedom Fighters studying in classes Ist to XIIth' (boys and girls); the sheet's Gender = F hid it from boys. The SC/BC-A condition is also not in the notification but is left for the DEO to confirm. Only school students (Classes 1-12) qualify. DATA NOTE: existing cat ['BC','SC'] contradicts its own text ('neither limit is in the notification; DEO to confirm') - not loosened, flag for review. School stipend, Classes 1-12 only; cls was blank.",
    "source": "Directorate of School Education memo dated 24-08-2021, cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2021/08/2021082523.pdf (opened 02-12-2026)"
   },
   {
@@ -1326,9 +1341,12 @@
    "set": {
     "link": "https://haryanaforest.gov.in/van-mitra-scheme/",
     "note": "The Forest Department's page says the portal closed for registration on 27-03-2024. Ask the DFO office when the next registration opens.",
-    "note_hi": "वन विभाग के पृष्ठ के अनुसार पंजीकरण पोर्टल 27-03-2024 को बंद हुआ। अगला पंजीकरण कब खुलेगा, DFO कार्यालय से पूछें।"
+    "note_hi": "वन विभाग के पृष्ठ के अनुसार पंजीकरण पोर्टल 27-03-2024 को बंद हुआ। अगला पंजीकरण कब खुलेगा, DFO कार्यालय से पूछें।",
+    "income_cap": 180000,
+    "age_min": 18,
+    "age_max": 60
    },
-   "why": "Scheme page with the gazette notification found; registration status stated there.",
+   "why": "Scheme page with the gazette notification found; registration status stated there. age 18-60 and family income <= 1.8 lakh",
    "source": "haryanaforest.gov.in/van-mitra-scheme/ (opened 02-12-2026)"
   },
   {
@@ -1405,6 +1423,621 @@
    },
    "why": "A page specific to the scheme, in place of no link or the department home page.",
    "source": "harfish.gov.in/scheme/pradhan-mantri-matsya-sampada-yojana-pmmsy-27/ – department page for the ornamental fish unit under PMMSY (opened 02-12-2026)"
+  },
+  {
+   "id": "AH-004",
+   "set": {
+    "age_min": 18,
+    "age_max": 55
+   },
+   "why": "age 18-55; existing age_min 10 was clearly wrong",
+   "source": "eligibility text: \"The applicant should be of 18 to 55 years of age and a resident of Haryana.\""
+  },
+  {
+   "id": "AH-006",
+   "set": {
+    "age_min": 18,
+    "age_max": 55
+   },
+   "why": "Age 18-55 stated in scheme rules.",
+   "source": "eligibility text: \"The applicant should be of 18 to 55 years of age and a resident of Haryana.\""
+  },
+  {
+   "id": "BOCW-002",
+   "set": {
+    "gender": "F"
+   },
+   "why": "Maternity benefit is claimed by the woman construction worker herself.",
+   "source": "eligibility text: \"The registered woman worker must have minimum one year’s regular membership.\""
+  },
+  {
+   "id": "BOCW-003",
+   "set": {
+    "gender": "M"
+   },
+   "why": "Paternity benefit is claimed by the male worker only.",
+   "source": "eligibility text: \"The applicant should be a male construction worker.\""
+  },
+  {
+   "id": "BOCW-006",
+   "set": {
+    "gender": "F"
+   },
+   "why": "Sewing machine benefit only for registered women workers.",
+   "source": "eligibility text: \"The applicant should be a woman and engaged in building or construction work.\""
+  },
+  {
+   "id": "BOCW-008",
+   "set": {
+    "gender": "F"
+   },
+   "why": "Mahila Nirman Shramik scheme only for women workers.",
+   "source": "eligibility text: \"The applicant should be a woman engaged in building or construction work.\""
+  },
+  {
+   "id": "BOCW-016",
+   "set": {
+    "age_min": 60
+   },
+   "why": "pension payable only after age 60",
+   "source": "eligibility text: \"₹3,500 per month after age 60\""
+  },
+  {
+   "id": "BOCW-017",
+   "set": {
+    "gender": "F"
+   },
+   "why": "Applicant must be the widow (special widow already set).",
+   "source": "eligibility text: \"The applicant should be the widow of a deceased construction worker.\""
+  },
+  {
+   "id": "DWO-004",
+   "set": {
+    "cls": [
+     "c11",
+     "c12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
+    ]
+   },
+   "why": "Merit incentive covers Class 11 to PG only; cls was blank.",
+   "source": "eligibility text: \"For meritorious students (Class XI to UG/PG)\""
+  },
+  {
+   "id": "DWO-012",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC",
+      "ST"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 100000
+   },
+   "why": "SC/ST only, family income <= 1 lakh",
+   "source": "eligibility text: \"The applicant shall belong to Scheduled Caste and Scheduled Tribe Community.\""
+  },
+  {
+   "id": "DWO-014",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC"
+     ],
+     "other": [],
+     "note": ""
+    }
+   },
+   "why": "SC only",
+   "source": "eligibility text: \"The applicant should belong to the Scheduled Caste.\""
+  },
+  {
+   "id": "DWO-015",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "DNT"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 250000
+   },
+   "why": "Coaching only for DNT communities with family income <= 2.5 lakh (elig_text: 'must belong to De-Notified, Nomadic and Semi-Nomadic (DNT) communities'). Class not encoded (coaching for Class 12 students and graduates, incl. non-students). DNT only, family income <= 2.5 lakh",
+   "source": "eligibility text: \"for DNT students with family income up to ₹2.5 lakh\""
+  },
+  {
+   "id": "DWO-021",
+   "set": {
+    "income_cap": 250000,
+    "cls": [
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg",
+     "phd"
+    ]
+   },
+   "why": "Both sub-rows share the 2.5 lakh cap; school component is 'Class 9 onwards', college component is post-school, so classes 1-8 excluded.",
+   "source": "eligibility text: \"Total family income from all sources up to ₹2.5 lakh a year.\""
+  },
+  {
+   "id": "EDU-004",
+   "set": {
+    "gender": "Any",
+    "cls": [
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "why": "CORRECTION: gender was 'F' but award goes to one boy and one girl. Class: master says 9-12, d-file 'Class VI to Class XII' - used the wider 6-12.",
+   "source": "eligibility text: \"9th to 12th class topper one boy & one Girl\""
+  },
+  {
+   "id": "EDU-026",
+   "set": {
+    "cls": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "why": "Samagra Shiksha IE covers only school students, Classes 1-12.",
+   "source": "eligibility text: \"Children with disabilities in Govt schools (Classes 1–12).\""
+  },
+  {
+   "id": "EDU-027",
+   "set": {
+    "cls": [
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "c5",
+     "c6",
+     "c7",
+     "c8",
+     "c9",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "why": "Stipend only for school girls, Classes 1-12.",
+   "source": "eligibility text: \"Girls with disabilities studying in Govt schools (Classes 1–12).\""
+  },
+  {
+   "id": "EMP-007",
+   "set": {
+    "income_cap": 800000
+   },
+   "why": "family income <= 8 lakh",
+   "source": "eligibility text: \"The candidate family income should not exceed ₹8,00,000/-.\""
+  },
+  {
+   "id": "FCS-001",
+   "set": {
+    "income_cap": 180000
+   },
+   "why": "NFSA ration: family income under 1.8 lakh",
+   "source": "eligibility text: \"Target: Annual Income under 1,80000 Rs\""
+  },
+  {
+   "id": "HBCKN-001",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "BC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 300000
+   },
+   "why": "all sub-rows BC only, family income <= 3 lakh",
+   "source": "eligibility text: \"Belongs to a Backward Class.</li><li>Annual family income up to ₹3,00,000 (rural and urban).\""
+  },
+  {
+   "id": "HBCKN-002",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "MINORITY"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 800000
+   },
+   "why": "all sub-rows minority only; highest income line (Credit Line 2) is 8 lakh",
+   "source": "eligibility text: \"belongs to a notified minority community.\""
+  },
+  {
+   "id": "HBCKN-003",
+   "set": {
+    "dis_min": 40,
+    "age_min": 14
+   },
+   "why": "All NDFDC sub-loans need 40%+ disability; d-file: 'Disability of 40% or more' and minimum age 14 (intellectual disability) / 18 others.",
+   "source": "eligibility text: \"for persons with 40% or more disability\""
+  },
+  {
+   "id": "HED-006",
+   "set": {
+    "cls": [
+     "ug"
+    ]
+   },
+   "why": "UG-only scholarship; existing cls (c11..phd) was clearly wrong, narrowed to ug",
+   "source": "eligibility text: \"pursuing an undergraduate general degree course in a Government College in Haryana\""
+  },
+  {
+   "id": "HED-014",
+   "set": {
+    "income_cap": 450000
+   },
+   "why": "family income <= 4.5 lakh",
+   "source": "eligibility text: \"gross parental/ family income up to ₹4.5 lakhs per annum from all sources\""
+  },
+  {
+   "id": "HLTH-001",
+   "set": {
+    "age_min": 19
+   },
+   "why": "Haryana is HPS: women 19+",
+   "source": "eligibility text: \"HPS States: BPL/SC/ST women (age ≥19 years)\""
+  },
+  {
+   "id": "HLTH-010",
+   "set": {
+    "special": [
+     "family_planning"
+    ]
+   },
+   "why": "Every beneficiary couple must have undergone sterilisation.",
+   "source": "eligibility text: \"Couples who adopt sterilisation after one child, or after two children who are both daughters.\""
+  },
+  {
+   "id": "HLTH-012",
+   "set": {
+    "gender": "F"
+   },
+   "why": "applicant is the pregnant woman / mother Beneficiaries are pregnant women / lactating mothers (newborn covered through mother).",
+   "source": "eligibility text: \"All pregnant women and newborns are eligible\""
+  },
+  {
+   "id": "HLWB-001",
+   "set": {
+    "occ": [
+     "hlwb"
+    ]
+   },
+   "why": "children of HLWB contributory workers only (same as HLWB-002..005 which carry occ hlwb)",
+   "source": "eligibility text: \"The worker should be registered with the Haryana Labour Welfare Board.\""
+  },
+  {
+   "id": "HLWB-015",
+   "set": {
+    "gender": "F"
+   },
+   "why": "Sewing machine assistance only to women workers.",
+   "source": "eligibility text: \"The applicant should be a woman worker employed in an industrial or commercial establishment in Haryana.\""
+  },
+  {
+   "id": "HSFDC-010",
+   "set": {
+    "age_min": 18,
+    "age_max": 55
+   },
+   "why": "Age 18-55 stated in scheme rules.",
+   "source": "eligibility text: \"The applicant's age should be between 18 and 55 years.\""
+  },
+  {
+   "id": "HSFDC-013",
+   "set": {
+    "age_max": 45
+   },
+   "why": "Upper age 45 stated (age_min 18 already set).",
+   "source": "eligibility text: \"The applicant's age should be between 18 and 45 years.\""
+  },
+  {
+   "id": "HSFDC-015",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 180000
+   },
+   "why": "SC BPL only; family income <= 1.8 lakh",
+   "source": "eligibility text: \"The applicant should belong to the Scheduled Caste Category.\""
+  },
+  {
+   "id": "HSFDC-016",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 180000
+   },
+   "why": "SC BPL only; family income <= 1.8 lakh",
+   "source": "eligibility text: \"The applicant should belong to the Scheduled Caste Category.\""
+  },
+  {
+   "id": "HSFDC-017",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 180000
+   },
+   "why": "SC BPL only; family income <= 1.8 lakh",
+   "source": "eligibility text: \"The applicant should belong to the Scheduled Caste Category.\""
+  },
+  {
+   "id": "HSFDC-018",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 180000
+   },
+   "why": "SC BPL only; family income <= 1.8 lakh",
+   "source": "eligibility text: \"The applicant should belong to the Scheduled Caste Category.\""
+  },
+  {
+   "id": "HSFDC-019",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 180000
+   },
+   "why": "SC BPL only; family income <= 1.8 lakh",
+   "source": "eligibility text: \"The applicant should belong to the Scheduled Caste Category.\""
+  },
+  {
+   "id": "HSFDC-020",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 300000
+   },
+   "why": "SC only (text: should belong to the Scheduled Caste category), income <= 3 lakh",
+   "source": "eligibility text: \"The applicant's annual family income should not exceed ₹3,00,000/-.\""
+  },
+  {
+   "id": "HSFDC-021",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 300000
+   },
+   "why": "SC BPL women; income ceiling at most 3 lakh",
+   "source": "eligibility text: \"The applicant should be from a 'Scheduled Caste'.\""
+  },
+  {
+   "id": "HSFDC-022",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 300000
+   },
+   "why": "SC only, family income up to 3 lakh",
+   "source": "eligibility text: \"The applicant should belong to the Scheduled Caste category.\""
+  },
+  {
+   "id": "HSFDC-023",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 300000
+   },
+   "why": "SC only; income ceiling at most 3 lakh",
+   "source": "eligibility text: \"The applicant should be from a Scheduled Caste.\""
+  },
+  {
+   "id": "ITI-001",
+   "set": {
+    "income_cap": 300000
+   },
+   "why": "family income cap Rs 3 lakh",
+   "source": "eligibility text: \"PPP income up to 3 lakhs\""
+  },
+  {
+   "id": "RCS-001",
+   "set": {
+    "dis_min": 1
+   },
+   "why": "Aids and appliances are given only to disabled persons; the condition was a prose note, so everyone got 'check'.",
+   "source": "eligibility text: \"Disabled Persons\""
+  },
+  {
+   "id": "RD-003",
+   "set": {
+    "gender": "F",
+    "occ": [
+     "shg"
+    ]
+   },
+   "why": "only women members of NRLM SHGs SHG bank-linkage only for members of women SHGs under NRLM.",
+   "source": "eligibility text: \"Women Self-Help Groups (rural) formed/recognized under DAY-NRLM\""
+  },
+  {
+   "id": "SAI-002",
+   "set": {
+    "dis_min": 1
+   },
+   "why": "Only for blind or disabled ex-servicemen.",
+   "source": "eligibility text: \"Ex-servicemen who are (a) 100% permanently blind, (b) discharged on medical grounds with disability\""
+  },
+  {
+   "id": "SEWA-021",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "BPL",
+      "AAY"
+     ],
+     "other": [
+      "destitute"
+     ],
+     "note": ""
+    }
+   },
+   "why": "BPL list or destitute (destitute has no token -> other, gives check) NFBS is for BPL/destitute families only; destitute put in other (gives check).",
+   "source": "eligibility text: \"The applicant's name should be registered in the BPL list or classified as destitute.\""
+  },
+  {
+   "id": "SEWA-025",
+   "set": {
+    "dis_min": 40,
+    "income_cap": 600000
+   },
+   "why": "All DEPwD scholarships need 40%+ disability; highest income limit across sub-rows is 6 lakh ('₹6 lakh (top class, overseas, coaching)').",
+   "source": "eligibility text: \"Disability 40% or more with a certificate from competent authority.\""
+  },
+  {
+   "id": "SEWA-026",
+   "set": {
+    "dis_min": 1
+   },
+   "why": "All National Trust schemes are only for persons with these certified disabilities (no % threshold stated).",
+   "source": "eligibility text: \"Person with Autism, Cerebral Palsy, Mental Retardation or Multiple Disabilities (National Trust Act, 1999) with valid disability certificate.\""
+  },
+  {
+   "id": "WCD-004",
+   "set": {
+    "age_min": 18
+   },
+   "why": "care-leavers aged 18-25 only; age_max already 25",
+   "source": "eligibility text: \"Abandoned/Surrendered care-leavers from CCIs of Haryana (18–25 years)\""
+  },
+  {
+   "id": "WCD-016",
+   "set": {
+    "income_cap": 300000
+   },
+   "why": "income cap 3 lakh",
+   "source": "eligibility text: \"The applicant's annual income should not exceed ₹3,00,000/- per annum.\""
+  },
+  {
+   "id": "WCD-018",
+   "set": {
+    "gender": "F"
+   },
+   "why": "Domestic-violence protection applicant must be female.",
+   "source": "eligibility text: \"The applicant should be a female.\""
+  },
+  {
+   "id": "SEWA-028",
+   "set": {
+    "gender": "T"
+   },
+   "why": "Every part of SMILE is for transgender persons (the parents' part is for parents of transgender children, who can still find it under All schemes). It was shown as eligible to everyone.",
+   "source": "public/d/SEWA-028.json: \"Transgender person with Transgender Certificate / ID card from the National Portal\""
+  },
+  {
+   "id": "EDU-024",
+   "set": {
+    "cls": [
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "iti",
+     "diploma",
+     "ug"
+    ]
+   },
+   "why": "Merit scholarship chosen on Class 9 / 10 / 12 results of government-school students; it was listed for postgraduates and PhD scholars.",
+   "source": "eligibility text: \"Post-Class 12: top 500 Govt-school students with >95% in Class 12 board.\""
+  },
+  {
+   "id": "SPT-003",
+   "set": {
+    "occ": [
+     "sports"
+    ]
+   },
+   "why": "Cash award only for state, national and international medal winners; it was shown to everyone.",
+   "source": "eligibility text: \"Target: Senior State, National & International Sports tournament medalist\""
   }
  ]
 }

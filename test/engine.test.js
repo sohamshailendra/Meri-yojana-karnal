@@ -71,7 +71,9 @@ var P = {
   emigrant_worker:  { types: ['Individual','Household'], gender: 'M', age: 27, cats: ['GEN'], income: 'i3', occ: ['none'], dis: 'none', events: ['overseas'], res: 'r4' },
   veteran_artist:   { types: ['Individual','Household'], gender: 'M', age: 66, cats: ['GEN'], income: 'i1', occ: ['none'], dis: 'none', events: ['artist'], res: 'r4' },
   capf_ward_ug:     { types: ['Student'], gender: 'F', age: 19, cats: ['GEN'], income: 'i3', occ: ['none'], cls: 'ug', dis: 'none', events: ['police_ward'], res: 'r4' },
-  jobseeker_youth:  { types: ['Individual','Household'], gender: 'M', age: 22, cats: ['EWS'], income: 'i3', occ: ['jobseeker'], dis: 'none', events: ['none'], res: 'r4' }
+  jobseeker_youth:  { types: ['Individual','Household'], gender: 'M', age: 22, cats: ['EWS'], income: 'i3', occ: ['jobseeker'], dis: 'none', events: ['none'], res: 'r4' },
+  // reported: a 25-year-old General-category woman doing a PhD, no disability, was shown disability, BC and Class 9–12 schemes
+  phd_woman_gen:    { types: ['Individual','Student'], gender: 'F', age: 25, cats: ['GEN'], income: 'i3', occ: ['none'], cls: 'phd', dis: 'none', events: ['none'], res: 'r4' }
 };
 
 var SERVICE = { exserviceman: 1, esm_child: 1, defence: 1 }, LIFE = { birth: 1, marriage: 1, death: 1, accident: 1, diagnosis: 1, acid: 1 };
