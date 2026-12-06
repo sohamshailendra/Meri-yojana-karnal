@@ -1254,9 +1254,22 @@
    "id": "SEWA-007",
    "set": {
     "age_max": 18,
-    "dis_min": 1
+    "dis_min": 1,
+    "gaps": [
+     {
+      "key": "disability",
+      "field": "Disability % min (col AF)",
+      "text": "Children 0–18 years with mental retardation or multiple disabilities who are not able to attend formal education/training due to disability; totally dependent & needing constant supervision/care; domicile of Haryana & resident for the last …"
+     },
+     {
+      "key": "non_school",
+      "field": "from the eligibility text",
+      "text": "Only for children who cannot attend school due to severe disability (MR, CP, autism)",
+      "cond": true
+     }
+    ]
    },
-   "why": "Eligibility text: children 0–18 years. Only for disabled children; was shown to every child.",
+   "why": "Eligibility text: children 0–18 years. Only for disabled children; was shown to every child. Live persona test: Only for NON-school-going children with MR/CP/autism/70%+ multiple disability; she attends Class 6 and has 60-69% hearing disability",
    "source": "sheet text; DATA-ISSUES.md"
   },
   {
@@ -1361,18 +1374,34 @@
    "set": {
     "link": "https://haryanarural.gov.in/pradhan-mantri-krishi-sinchayee-yojana-erstwhile-watershed-management-programme-iwmp-now-pmksy/",
     "note": "Karnal is not in the list of project districts on the Rural Development Department's page for this scheme.",
-    "note_hi": "ग्रामीण विकास विभाग के पृष्ठ पर इस योजना के परियोजना ज़िलों की सूची में करनाल नहीं है।"
+    "note_hi": "ग्रामीण विकास विभाग के पृष्ठ पर इस योजना के परियोजना ज़िलों की सूची में करनाल नहीं है।",
+    "gaps": [
+     {
+      "key": "watershed_village",
+      "field": "from the eligibility text",
+      "text": "Only for villages inside an approved watershed project area",
+      "cond": true
+     }
+    ]
    },
-   "why": "Area scheme; the department page names the project districts.",
+   "why": "Area scheme; the department page names the project districts. Live persona test: Eligible shown; only villages inside an approved watershed project",
    "source": "haryanarural.gov.in PMKSY watershed page (opened 02-12-2026)"
   },
   {
    "id": "COOP-002",
    "set": {
     "note": "The settlement window was reported to end on 31-03-2026 and no extension was found. Ask your PACS or the Assistant Registrar, Cooperative Societies.",
-    "note_hi": "निपटान की अवधि 31-03-2026 को समाप्त बताई गई है और कोई विस्तार नहीं मिला। अपनी PACS या सहायक रजिस्ट्रार, सहकारी समितियाँ से पूछें।"
+    "note_hi": "निपटान की अवधि 31-03-2026 को समाप्त बताई गई है और कोई विस्तार नहीं मिला। अपनी PACS या सहायक रजिस्ट्रार, सहकारी समितियाँ से पूछें।",
+    "gaps": [
+     {
+      "key": "overdue_pacs_loan",
+      "field": "from the eligibility text",
+      "text": "Only for farmers with an overdue crop loan from a PACS (or their legal heirs)",
+      "cond": true
+     }
+    ]
    },
-   "why": "Sheet's own change log records the window as reported to 31-03-2026; no extension found in the Budget 2026-27 papers or press.",
+   "why": "Sheet's own change log records the window as reported to 31-03-2026; no extension found in the Budget 2026-27 papers or press. Live persona test: One-time settlement needs an overdue PACS loan; every farmer shown eligible",
    "source": "Schemes Master v5.11 change log; Haryana Budget Speech 2026-27"
   },
   {
@@ -1394,9 +1423,23 @@
   {
    "id": "WCD-015",
    "set": {
-    "link": "https://wcdhry.gov.in/mahila-ashram-karnal/"
+    "link": "https://wcdhry.gov.in/mahila-ashram-karnal/",
+    "gaps": [
+     {
+      "key": "special",
+      "field": "Special group (no column yet – suggest adding one)",
+      "text": "Scheme name indicates it is limited to: shelter, widow. The app asks about this as a \"situation\" and hides the scheme unless it is ticked.",
+      "report_only": true
+     },
+     {
+      "key": "no_support",
+      "field": "from the eligibility text",
+      "text": "Only for widows or destitute women with no family support (residential home)",
+      "cond": true
+     }
+    ]
    },
-   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "why": "A page specific to the scheme, in place of no link or the department home page. Live persona test: Eligible shown to any widow; residential home only for widows/destitute women with no support",
    "source": "wcdhry.gov.in/mahila-ashram-karnal/ – department notice of 07-07-2026 with the admission advertisement and guidelines (opened 02-12-2026)"
   },
   {
@@ -1411,25 +1454,49 @@
   {
    "id": "RD-014",
    "set": {
-    "link": "https://haryanarural.gov.in/mahatama-gandhi-gramin-basti-yojna-scheme-mggbys/"
+    "link": "https://haryanarural.gov.in/mahatama-gandhi-gramin-basti-yojna-scheme-mggbys/",
+    "gaps": [
+     {
+      "key": "no_plot",
+      "field": "from the eligibility text",
+      "text": "Only for village families who own no residential plot or house",
+      "cond": true
+     }
+    ]
    },
-   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "why": "A page specific to the scheme, in place of no link or the department home page. Live persona test: Eligible shown; only village families owning no plot or house",
    "source": "haryanarural.gov.in/mahatama-gandhi-gramin-basti-yojna-scheme-mggbys/ – department scheme page (opened 02-12-2026)"
   },
   {
    "id": "FOR-005",
    "set": {
-    "link": "https://haryanaforest.gov.in/agro-forestry/"
+    "link": "https://haryanaforest.gov.in/agro-forestry/",
+    "gaps": [
+     {
+      "key": "own_land",
+      "field": "from the eligibility text",
+      "text": "Needs own agricultural land",
+      "cond": true
+     }
+    ]
    },
-   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "why": "A page specific to the scheme, in place of no link or the department home page. Live persona test: Land ownership required; 'farmer' answer does not establish it.",
    "source": "haryanaforest.gov.in/agro-forestry/ – department agro-forestry page (opened 02-12-2026)"
   },
   {
    "id": "FISH-004",
    "set": {
-    "link": "https://harfish.gov.in/scheme/pradhan-mantri-matsya-sampada-yojana-pmmsy-27/"
+    "link": "https://harfish.gov.in/scheme/pradhan-mantri-matsya-sampada-yojana-pmmsy-27/",
+    "gaps": [
+     {
+      "key": "land150",
+      "field": "from the eligibility text",
+      "text": "Needs 150 sq m land (owned or 7-year lease) with water supply",
+      "cond": true
+     }
+    ]
    },
-   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "why": "A page specific to the scheme, in place of no link or the department home page. Live persona test: Land/lease condition the app cannot ask.",
    "source": "harfish.gov.in/scheme/pradhan-mantri-matsya-sampada-yojana-pmmsy-27/ – department page for the ornamental fish unit under PMMSY (opened 02-12-2026)"
   },
   {
@@ -1508,9 +1575,23 @@
      "diploma",
      "ug",
      "pg"
+    ],
+    "gaps": [
+     {
+      "key": "cls",
+      "field": "Class / course (col AE)",
+      "text": "Blank for a Student scheme – the app shows it to students of every class.",
+      "report_only": true
+     },
+     {
+      "key": "merit_marks",
+      "field": "from the eligibility text",
+      "text": "Needs high marks in the last exam (60–80% by category and rural/urban)",
+      "cond": true
+     }
     ]
    },
-   "why": "Merit incentive covers Class 11 to PG only; cls was blank.",
+   "why": "Merit incentive covers Class 11 to PG only; cls was blank. Live persona test: Merit scholarship needs minimum marks the app never asks",
    "source": "eligibility text: \"For meritorious students (Class XI to UG/PG)\""
   },
   {
@@ -1575,9 +1656,17 @@
      "ug",
      "pg",
      "phd"
+    ],
+    "gaps": [
+     {
+      "key": "top_class_institution",
+      "field": "from the eligibility text",
+      "text": "Only for students in a notified Top Class school or institution",
+      "cond": true
+     }
     ]
    },
-   "why": "Both sub-rows share the 2.5 lakh cap; school component is 'Class 9 onwards', college component is post-school, so classes 1-8 excluded.",
+   "why": "Both sub-rows share the 2.5 lakh cap; school component is 'Class 9 onwards', college component is post-school, so classes 1-8 excluded. Live persona test: Needs a notified Top Class school/college; an ITI student is shown eligible",
    "source": "eligibility text: \"Total family income from all sources up to ₹2.5 lakh a year.\""
   },
   {
@@ -1589,9 +1678,23 @@
      "c10",
      "c11",
      "c12"
+    ],
+    "gaps": [
+     {
+      "key": "cls",
+      "field": "Class / course (col AE)",
+      "text": "Blank for a Student scheme – the app shows it to students of every class.",
+      "report_only": true
+     },
+     {
+      "key": "class_topper",
+      "field": "from the eligibility text",
+      "text": "Only for the class topper (first position) in a govt school",
+      "cond": true
+     }
     ]
    },
-   "why": "CORRECTION: gender was 'F' but award goes to one boy and one girl. Class: master says 9-12, d-file 'Class VI to Class XII' - used the wider 6-12. For Class 9–12 toppers; Class 6–8 toppers have their own scheme (EDU-016).",
+   "why": "CORRECTION: gender was 'F' but award goes to one boy and one girl. Class: master says 9-12, d-file 'Class VI to Class XII' - used the wider 6-12. For Class 9–12 toppers; Class 6–8 toppers have their own scheme (EDU-016). Live persona test: Only class toppers qualify; app says eligible to every Class 9–12 student.",
    "source": "eligibility text: \"9th to 12th class topper one boy & one Girl\""
   },
   {
@@ -1663,9 +1766,11 @@
      "other": [],
      "note": ""
     },
-    "income_cap": 300000
+    "income_cap": 300000,
+    "age_min": 18,
+    "age_max": 55
    },
-   "why": "all sub-rows BC only, family income <= 3 lakh",
+   "why": "all sub-rows BC only, family income <= 3 lakh Live persona test: Every sub-loan needs age 18+; a 12-year-old cannot borrow. No age fields set.",
    "source": "eligibility text: \"Belongs to a Backward Class.</li><li>Annual family income up to ₹3,00,000 (rural and urban).\""
   },
   {
@@ -1698,17 +1803,33 @@
    "set": {
     "cls": [
      "ug"
+    ],
+    "gaps": [
+     {
+      "key": "top10_govt_college",
+      "field": "from the eligibility text",
+      "text": "Only for the top 10 girls (by 10+2 marks) in a govt college",
+      "cond": true
+     }
     ]
    },
-   "why": "UG-only scholarship; existing cls (c11..phd) was clearly wrong, narrowed to ug",
+   "why": "UG-only scholarship; existing cls (c11..phd) was clearly wrong, narrowed to ug Live persona test: Merit rank + govt general-course college; app says eligible to every UG girl.",
    "source": "eligibility text: \"pursuing an undergraduate general degree course in a Government College in Haryana\""
   },
   {
    "id": "HED-014",
    "set": {
-    "income_cap": 450000
+    "income_cap": 450000,
+    "gaps": [
+     {
+      "key": "edu_loan",
+      "field": "from the eligibility text",
+      "text": "Needs an IBA-model education loan for a professional/technical course",
+      "cond": true
+     }
+    ]
    },
-   "why": "family income <= 4.5 lakh",
+   "why": "family income <= 4.5 lakh Live persona test: Interest subsidy only on an existing education loan in an accredited professional course.",
    "source": "eligibility text: \"gross parental/ family income up to ₹4.5 lakhs per annum from all sources\""
   },
   {
@@ -1724,9 +1845,17 @@
    "set": {
     "special": [
      "family_planning"
+    ],
+    "gaps": [
+     {
+      "key": "sterilisation",
+      "field": "from the eligibility text",
+      "text": "Only for couples sterilised after 1 child or 2 daughters",
+      "cond": true
+     }
     ]
    },
-   "why": "Every beneficiary couple must have undergone sterilisation.",
+   "why": "Every beneficiary couple must have undergone sterilisation. Live persona test: Shown eligible on the 'birth' event alone; sterilisation is the core condition.",
    "source": "eligibility text: \"Couples who adopt sterilisation after one child, or after two children who are both daughters.\""
   },
   {
@@ -1960,9 +2089,24 @@
     "gender": "F",
     "occ": [
      "shg"
+    ],
+    "gaps": [
+     {
+      "key": "gender",
+      "field": "Gender (col Z)",
+      "text": "Target: Women members of rural SHGs and their federations in Haryana (all rural districts); priority to vulnerable households",
+      "report_only": true,
+      "hint": "F"
+     },
+     {
+      "key": "rural_shg",
+      "field": "from the eligibility text",
+      "text": "Only for women in rural SHGs formed under DAY-NRLM",
+      "cond": true
+     }
     ]
    },
-   "why": "only women members of NRLM SHGs SHG bank-linkage only for members of women SHGs under NRLM.",
+   "why": "only women members of NRLM SHGs SHG bank-linkage only for members of women SHGs under NRLM. Live persona test: Eligible shown; only rural SHGs under DAY-NRLM (urban SHGs fall under NULM)",
    "source": "eligibility text: \"Women Self-Help Groups (rural) formed/recognized under DAY-NRLM\""
   },
   {
@@ -2149,9 +2293,24 @@
      "jobseeker"
     ],
     "btype": "Individual",
-    "age_min": 15
+    "age_min": 15,
+    "gaps": [
+     {
+      "key": "gender",
+      "field": "Gender (col Z)",
+      "text": "Target: Rural unemployed youth from poor/vulnerable households including SC/ST/minorities/Women/PwD; SHG households prioritized",
+      "report_only": true,
+      "hint": "F"
+     },
+     {
+      "key": "rural_poor",
+      "field": "from the eligibility text",
+      "text": "Only for youth from poor rural families (age 15-35; up to 45 for women, PwD)",
+      "cond": true
+     }
+    ]
    },
-   "why": "DDU-GKY is for rural unemployed youth from poor households of any category (SC/ST/minorities are prioritised, not required).",
+   "why": "DDU-GKY is for rural unemployed youth from poor households of any category (SC/ST/minorities are prioritised, not required). Live persona test: Eligible shown; only poor rural youth, and 36-45 only for women/PwD/SC-ST etc. (age_max 45 is applied to everyone)",
    "source": "eligibility text: \"Target: Rural unemployed youth from poor/vulnerable households including SC/ST/minorities/Women/PwD\""
   },
   {
@@ -2190,9 +2349,24 @@
      "c11",
      "c12",
      "ug"
+    ],
+    "gaps": [
+     {
+      "key": "gender",
+      "field": "Gender (col Z)",
+      "text": "Target: boy and girl from any caste, any family and they should be topper in 10th and 12th @state level",
+      "report_only": true,
+      "hint": "F"
+     },
+     {
+      "key": "cbse_state_topper",
+      "field": "from the eligibility text",
+      "text": "Only for the state's top boy or girl in CBSE Class 10 or 12",
+      "cond": true
+     }
     ]
    },
-   "why": "For toppers of both the 10th and the 12th board who continue studying in Haryana; Class 10 only left out 12th-class toppers.",
+   "why": "For toppers of both the 10th and the 12th board who continue studying in Haryana; Class 10 only left out 12th-class toppers. Live persona test: Two awards statewide; app says eligible to every student.",
    "source": "eligibility text: \"stood first in CBSE 10th/12th annual exams @state level\""
   },
   {
@@ -2552,9 +2726,17 @@
     "occ": [
      "shg"
     ],
-    "gender": "Any"
+    "gender": "Any",
+    "gaps": [
+     {
+      "key": "svep_block",
+      "field": "from the eligibility text",
+      "text": "Only for SHG families in SVEP-selected blocks, with a block-vetted business idea",
+      "cond": true
+     }
+    ]
    },
-   "why": "For SHG members and their families (women-led enterprises are prioritised, not required).",
+   "why": "For SHG members and their families (women-led enterprises are prioritised, not required). Live persona test: Eligible shown; only in blocks selected under SVEP, with a vetted business idea",
    "source": "eligibility text: \"SHG members and their families; viable business idea vetted by Block Resource Centre\""
   },
   {
@@ -2692,6 +2874,1121 @@
    },
    "why": "For male and transgender acid-attack victims (the text says no gender bar); 'transgender only' hid it from men.",
    "source": "eligibility text: \"Target: male and transgender acid attack victim. No gender bar.\""
+  },
+  {
+   "id": "AGR-015",
+   "set": {
+    "gaps": [
+     {
+      "key": "no_pmfby_insurer",
+      "field": "from the eligibility text",
+      "text": "Only for crops and areas where no PMFBY insurer took cover (in Karnal: cotton)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Only applies to crops/areas with no PMFBY insurer (Karnal: cotton); most farmers are under PMFBY",
+   "source": "eligibility text: \"Target: Farmers in districts/clusters where no insurance company took up PMFBY cover for a notified crop.\""
+  },
+  {
+   "id": "AGR-023",
+   "set": {
+    "gaps": [
+     {
+      "key": "award_selection",
+      "field": "from the eligibility text",
+      "text": "Only for progressive farmers selected by a committee for the award",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Cash award given only to farmers a committee selects; every farmer shown as eligible",
+   "source": "eligibility text: \"selection on a points system by committee\""
+  },
+  {
+   "id": "AGR-026",
+   "set": {
+    "gaps": [
+     {
+      "key": "dpiit_agri_startup",
+      "field": "from the eligibility text",
+      "text": "Only for DPIIT-recognised start-ups in agriculture and allied sectors",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Generic entrepreneur shown eligible; needs DPIIT recognition and an agri-sector start-up",
+   "source": "eligibility text: \"DPIIT-recognised startups working in the agriculture and allied sectors are eligible to apply.\""
+  },
+  {
+   "id": "AGR-027",
+   "set": {
+    "gaps": [
+     {
+      "key": "agri_startup",
+      "field": "from the eligibility text",
+      "text": "Only for start-ups working in agriculture or rural development",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Fund backs agri/rural start-ups only; any entrepreneur shown eligible",
+   "source": "eligibility text: \"Startups working in agriculture and rural development sectors.\""
+  },
+  {
+   "id": "AH-001",
+   "set": {
+    "gaps": [
+     {
+      "key": "gender",
+      "field": "Gender (col Z)",
+      "text": "Target: SC/BPL/Widow and landless General/BC/Other Category families; total target 572 units in 2024-25 (286 goat + 286 sheep)",
+      "report_only": true,
+      "hint": "F"
+     },
+     {
+      "key": "sc_bpl_widow_or_landless",
+      "field": "from the eligibility text",
+      "text": "Only for SC, BPL or widow families, or landless General/BC families",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: BC farmer with no BPL card qualifies only if landless; the app cannot ask about land",
+   "source": "eligibility text: \"Target: SC/BPL/Widow and landless General/BC/Other Category families\""
+  },
+  {
+   "id": "AH-007",
+   "set": {
+    "gaps": [
+     {
+      "key": "high_yield_animal",
+      "field": "from the eligibility text",
+      "text": "Only for owners of a high-yield Murrah buffalo or Hariana/Sahiwal/Belahi cow",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Every livestock owner shown eligible; needs a recorded high-yield Murrah/indigenous animal",
+   "source": "eligibility text: \"Animal meets peak-yield benchmark in departmental milk recording – Murrah 18 kg/day; Hariana 8 kg; Sahiwal 10 kg; Belahi 5 kg.\""
+  },
+  {
+   "id": "BOCW-004",
+   "set": {
+    "gaps": [
+     {
+      "key": "children_studying",
+      "field": "from the eligibility text",
+      "text": "Only for registered workers whose children are studying (Class 1 to PG)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Benefit is for the worker's studying children; app cannot know he has any (he is just marrying)",
+   "source": "eligibility text: \"The children of registered workers studying in Class-I to Postgraduate are eligible to apply under the scheme.\""
+  },
+  {
+   "id": "BOCW-013",
+   "set": {
+    "gaps": [
+     {
+      "key": "chronic_disease",
+      "field": "from the eligibility text",
+      "text": "Only for workers needing indoor treatment for a chronic disease (cancer, TB, AIDS)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Shown eligible to a worker with no illness; needs indoor treatment for a chronic disease",
+   "source": "eligibility text: \"require indoor treatment for chronic diseases such as cancer, tuberculosis (TB), AIDS, etc.\""
+  },
+  {
+   "id": "BOCW-014",
+   "set": {
+    "gaps": [
+     {
+      "key": "hospital_stay",
+      "field": "from the eligibility text",
+      "text": "Only for workers admitted to hospital for 4 to 30 days (illness or accident)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Wage compensation only after a 4–30 day hospital stay; shown eligible without any admission event",
+   "source": "eligibility text: \"Certificate by Medical Officer along with discharge slip for admission ranging from 4 days to 30 days.\""
+  },
+  {
+   "id": "BOCW-022",
+   "set": {
+    "gaps": [
+     {
+      "key": "child_coaching",
+      "field": "from the eligibility text",
+      "text": "Only for workers whose child is in coaching for a professional/technical course",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Needs a child in coaching; app cannot know the worker has one",
+   "source": "eligibility text: \"The son/daughter of the worker should be receiving coaching for admission in professional/technical courses from an institute.\""
+  },
+  {
+   "id": "BOCW-029",
+   "set": {
+    "gaps": [
+     {
+      "key": "child_merit_10_12",
+      "field": "from the eligibility text",
+      "text": "Only for workers whose child scored highly in the Class 10 or 12 exam",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Needs a child who excelled in Class 10/12; app cannot know",
+   "source": "eligibility text: \"The scholarship (prize money) will be provided to meritorious children of construction workers who have achieved academic excellence in the Class X/XII examination.\""
+  },
+  {
+   "id": "CEN-002",
+   "set": {
+    "gaps": [
+     {
+      "key": "award_nominee",
+      "field": "from the eligibility text",
+      "text": "Only for people with an outstanding achievement nominated for a national award",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Shown as 'eligible' to all 34 people; awards need outstanding achievement and nomination",
+   "source": "eligibility text: \"Individuals and institutions with outstanding achievement in the field concerned\""
+  },
+  {
+   "id": "DC-007",
+   "set": {
+    "gaps": [
+     {
+      "key": "special",
+      "field": "Special group (no column yet – suggest adding one)",
+      "text": "Scheme name indicates it is limited to: freedom. The app asks about this as a \"situation\" and hides the scheme unless it is ticked.",
+      "report_only": true
+     },
+     {
+      "key": "emergency_detainee",
+      "field": "from the eligibility text",
+      "text": "Only for people jailed during the Emergency (1975–77), or their spouses",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: 'freedom' situation merges freedom-fighter dependants with Emergency detainees; a freedom-fighter dependant is not covered",
+   "source": "eligibility text: \"Target: Persons jailed during the Emergency (1975–77) in the satyagraha movement, and spouses as notified.\""
+  },
+  {
+   "id": "DC-008",
+   "set": {
+    "gaps": [
+     {
+      "key": "special",
+      "field": "Special group (no column yet – suggest adding one)",
+      "text": "Scheme name indicates it is limited to: freedom. The app asks about this as a \"situation\" and hides the scheme unless it is ticked.",
+      "report_only": true
+     },
+     {
+      "key": "hindi_satyagrahi",
+      "field": "from the eligibility text",
+      "text": "Only for jailed Hindi Aandolan-1957 satyagrahis, or their surviving spouses",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Same merged 'freedom' token; only jailed 1957 Hindi satyagrahis or their spouses qualify",
+   "source": "eligibility text: \"Target: Participants of the Hindi Aandolan of 1957 (Matribhasha Satyagrahis).\""
+  },
+  {
+   "id": "DIC-039",
+   "set": {
+    "gaps": [
+     {
+      "key": "dpiit_startup",
+      "field": "from the eligibility text",
+      "text": "Only for DPIIT-recognised start-ups (individuals cannot apply)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Any entrepreneur shown eligible; needs a DPIIT-recognised start-up entity",
+   "source": "eligibility text: \"Must be a DPIIT-recognised start-up (individuals cannot apply).\""
+  },
+  {
+   "id": "DIC-040",
+   "set": {
+    "gaps": [
+     {
+      "key": "exporter_iec",
+      "field": "from the eligibility text",
+      "text": "Only for exporters holding an Importer-Exporter Code (IEC)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Export schemes shown eligible to any entrepreneur; needs to be an exporter with IEC",
+   "source": "eligibility text: \"Must hold an active Importer-Exporter Code (IEC)\""
+  },
+  {
+   "id": "DIC-046",
+   "set": {
+    "gaps": [
+     {
+      "key": "mse_exporter",
+      "field": "from the eligibility text",
+      "text": "Only for micro/small exporters with an IEC, or export bodies applying for them",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Needs a micro/small exporter (new IEC) or an export body; any entrepreneur shown eligible",
+   "source": "eligibility text: \"micro and small enterprises with valid Udyam Registration whose IEC is not older than 3 years\""
+  },
+  {
+   "id": "DLSA-001",
+   "set": {
+    "gaps": [
+     {
+      "key": "gender",
+      "field": "Gender (col Z)",
+      "text": "Part-II covers women survivors of sexual assault, acid attack and other specified crimes",
+      "report_only": true,
+      "hint": "F"
+     },
+     {
+      "key": "special",
+      "field": "Special group (no column yet – suggest adding one)",
+      "text": "Scheme name indicates it is limited to: victim. The app asks about this as a \"situation\" and hides the scheme unless it is ticked.",
+      "report_only": true
+     },
+     {
+      "key": "crime_victim",
+      "field": "from the eligibility text",
+      "text": "Only for victims of a crime (or their dependants), not ordinary accidents",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Shown eligible for a plain 'accident' life event; compensation is only for victims of a crime",
+   "source": "eligibility text: \"Target: Victims of crime or their dependants who have suffered loss or injury\""
+  },
+  {
+   "id": "DWO-002",
+   "set": {
+    "gaps": [
+     {
+      "key": "inter_caste",
+      "field": "from the eligibility text",
+      "text": "Only for an inter-caste marriage: one spouse SC, the other non-SC",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Any SC person marrying shown eligible; needs an inter-caste (SC with non-SC) marriage",
+   "source": "eligibility text: \"One spouse must be Scheduled Caste; both Indian citizens\""
+  },
+  {
+   "id": "DWO-016",
+   "set": {
+    "gaps": [
+     {
+      "key": "selected_school",
+      "field": "from the eligibility text",
+      "text": "Only for SC students in schools selected under the scheme",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Only students of scheme-selected schools/districts qualify; every SC Class 9–12 student shown eligible",
+   "source": "eligibility text: \"The applicant must be enrolled in schools selected by the State Government under the scheme.\""
+  },
+  {
+   "id": "DWO-025",
+   "set": {
+    "gaps": [
+     {
+      "key": "visvas_deprived",
+      "field": "from the eligibility text",
+      "text": "Only for SC/OBC with an AAY card, SECC-2011 deprivations or PM-KISAN cover",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Every SC/BC adult shown eligible; individuals need AAY card, SECC deprivation or PM-KISAN cover",
+   "source": "eligibility text: \"All OBC Antyodaya Anna Yojana (AAY) cardholders, and OBC individuals facing three or more Deprivations in terms of SECC-2011\""
+  },
+  {
+   "id": "EDU-001",
+   "set": {
+    "gaps": [
+     {
+      "key": "govt_school",
+      "field": "from the eligibility text",
+      "text": "Only for students of Haryana Government schools",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Stipend is for Government-school students only; app cannot ask school type",
+   "source": "eligibility text: \"The applicant should be enrolled in a Haryana Government school.\""
+  },
+  {
+   "id": "EDU-003",
+   "set": {
+    "gaps": [
+     {
+      "key": "marks95_c10",
+      "field": "from the eligibility text",
+      "text": "Needs 95% or more marks in Class 10",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Merit condition every applicant must meet; app cannot ask marks.",
+   "source": "eligibility text: \"Students who obtained 95% above marks in 10th class\""
+  },
+  {
+   "id": "EDU-005",
+   "set": {
+    "gaps": [
+     {
+      "key": "marks90_c12",
+      "field": "from the eligibility text",
+      "text": "Needs 90% or more marks in Class 12",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Needs 90%+ in Class 12 board; app cannot ask marks.",
+   "source": "eligibility text: \"For SC Students who obtained 90% & above marks in 12th class\""
+  },
+  {
+   "id": "EDU-007",
+   "set": {
+    "gaps": [
+     {
+      "key": "indri_block",
+      "field": "from the eligibility text",
+      "text": "Only for govt-school students in Indri block, Karnal",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Pilot limited to Indri block; app shows eligible to every Class 1–12 student.",
+   "source": "eligibility text: \"For all students in block indri\""
+  },
+  {
+   "id": "EDU-008",
+   "set": {
+    "gaps": [
+     {
+      "key": "nmms_exam",
+      "field": "from the eligibility text",
+      "text": "Needs to have passed the NMMS selection test in Class 8",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Only NMMS test awardees (selected in Class 8) get it; app says eligible to any student under 3.5L.",
+   "source": "eligibility text: \"Each State/UT will conduct its own test at the 8th-grade level for the selection of students.\""
+  },
+  {
+   "id": "EDU-025",
+   "set": {
+    "gaps": [
+     {
+      "key": "punjabi_merit",
+      "field": "from the eligibility text",
+      "text": "Needs merit in Punjabi in the Class 8 or 10 board exam",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Subject-specific merit condition the app cannot ask.",
+   "source": "eligibility text: \"Students who studied Punjabi as second language and scored well in the Board Matric exam\""
+  },
+  {
+   "id": "EDU-028",
+   "set": {
+    "gaps": [
+     {
+      "key": "philately",
+      "field": "from the eligibility text",
+      "text": "Needs philately club membership or deposit account, and 60%+ marks",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Stamp-collecting scholarship; app says eligible to every Class 6–9 student.",
+   "source": "eligibility text: \"The school should have a Philately Club and the candidate should be a member of that Club.\""
+  },
+  {
+   "id": "EDU-029",
+   "set": {
+    "gaps": [
+     {
+      "key": "single_girl_cbse",
+      "field": "from the eligibility text",
+      "text": "Only for a single girl child with 60%+ in CBSE Class 10",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Single-girl-child + CBSE school conditions the app cannot ask.",
+   "source": "eligibility text: \"The applicant should be the single girl child of her family.\""
+  },
+  {
+   "id": "EMP-003",
+   "set": {
+    "gaps": [
+     {
+      "key": "special",
+      "field": "Special group (no column yet – suggest adding one)",
+      "text": "Scheme name indicates it is limited to: unemployed. The app asks about this as a \"situation\" and hides the scheme unless it is ticked.",
+      "report_only": true
+     },
+     {
+      "key": "exchange_3yr",
+      "field": "from the eligibility text",
+      "text": "Needs 10+2 pass and 3+ years on the Employment Exchange register",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: 3-year continuous registration + 10+2 required. (Also age 21–35 per same text, but age fields are blank.)",
+   "source": "eligibility text: \"The applicant should be registered with any Employment Exchange in the State continuously for a minimum period of 3 years\""
+  },
+  {
+   "id": "EMP-004",
+   "set": {
+    "gaps": [
+     {
+      "key": "no_family_job",
+      "field": "from the eligibility text",
+      "text": "Only for families where no member has a public or private sector job",
+      "cond": true
+     },
+     {
+      "key": "age_rule",
+      "field": "from the eligibility text",
+      "text": "Age 18 to 35; up to 40 only for SC or BC applicants",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: General-category applicant aged 40 exceeds 35; the 40 cap applies only to SC/BC.",
+   "source": "eligibility text: \"The applicant must be between 18 and 35 years old (with a relaxation of up to 5 years for SC or BC applicants).\""
+  },
+  {
+   "id": "FCS-002",
+   "set": {
+    "gaps": [
+     {
+      "key": "gender",
+      "field": "Gender (col Z)",
+      "text": "Target: ≈50 lakh Antyodaya/BPL households of Haryana (women consumers)",
+      "report_only": true,
+      "hint": "F"
+     },
+     {
+      "key": "lpg_conn",
+      "field": "from the eligibility text",
+      "text": "Needs an active LPG connection in a family member's name",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: LPG refill subsidy needs an existing connection; app cannot ask.",
+   "source": "eligibility text: \"must hold an active domestic LPG connection\""
+  },
+  {
+   "id": "FCS-005",
+   "set": {
+    "gaps": [
+     {
+      "key": "lpg_user",
+      "field": "from the eligibility text",
+      "text": "Needs a domestic LPG connection",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: DBTL subsidy only for LPG consumers; shown eligible to everyone.",
+   "source": "eligibility text: \"The applicant must be an LPG user.\""
+  },
+  {
+   "id": "FISH-003",
+   "set": {
+    "gaps": [
+     {
+      "key": "panchayat_pond",
+      "field": "from the eligibility text",
+      "text": "Needs a 5+ year lease of a panchayat pond or govt water body",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Subsidy only on leased panchayati ponds/govt watersheds.",
+   "source": "eligibility text: \"The pond lease period should not be less than 5 years.\""
+  },
+  {
+   "id": "HED-011",
+   "set": {
+    "gaps": [
+     {
+      "key": "btech_jee",
+      "field": "from the eligibility text",
+      "text": "Only for girls in 1st-year B.E./B.Tech/B.Arch/B.Plan with a JEE rank",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Specific degree + JEE rank + 80% Class 12; app says eligible to any UG girl.",
+   "source": "eligibility text: \"Meritorious girl students admitted to first year of B.E./B.Tech, B.Arch or B.Plan.\""
+  },
+  {
+   "id": "HED-012",
+   "set": {
+    "gaps": [
+     {
+      "key": "pct80_c12",
+      "field": "from the eligibility text",
+      "text": "Needs above 80th percentile in the Class 12 board exam",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Merit cut-off the app cannot ask.",
+   "source": "eligibility text: \"Above 80th percentile in Class 12 in own stream/board.\""
+  },
+  {
+   "id": "HED-015",
+   "set": {
+    "gaps": [
+     {
+      "key": "sub_scheme",
+      "field": "from the eligibility text",
+      "text": "Needs to fit a sub-scheme: mostly PG; UG only orphans, medallists, SC/ST",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: 5 of 8 sub-rows are PG-only; for a UG student only Swanath (orphan/martyr ward), sports medallist or SC/ST start-up fit.",
+   "source": "eligibility text: \"Meets the specific scheme's conditions (course, marks, income, gender, disability etc.).\""
+  },
+  {
+   "id": "HFA-002",
+   "set": {
+    "gaps": [
+     {
+      "key": "urban_no_house",
+      "field": "from the eligibility text",
+      "text": "Only for urban families with no pucca house or plot in Haryana",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Urban + no-house condition; app says eligible to all BPL/AAY households.",
+   "source": "eligibility text: \"no pucca house/plot anywhere in Haryana in the name of any family member\""
+  },
+  {
+   "id": "HLWB-002",
+   "set": {
+    "gaps": [
+     {
+      "key": "gender",
+      "field": "Gender (col Z)",
+      "text": "Target: Under the scheme, financial assistance is given to two boys and all girls of the workers working in the industrial and commercial institutions of Haryana state to purchase school uniforms, books and copies etc",
+      "report_only": true,
+      "hint": "F"
+     },
+     {
+      "key": "occ",
+      "field": "Occupation / worker type (col AD)",
+      "text": "Blank. The app assumes \"hlwb\" from the Department (Labour Dept. – Haryana Labour Welfare Board). Please confirm and fill.",
+      "report_only": true
+     },
+     {
+      "key": "child_school",
+      "field": "from the eligibility text",
+      "text": "Needs a child studying in Class 1–12",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Benefit is for the worker's school-going children.",
+   "source": "eligibility text: \"The worker's children studying in Class I to Class XII are eligible\""
+  },
+  {
+   "id": "HLWB-003",
+   "set": {
+    "gaps": [
+     {
+      "key": "occ",
+      "field": "Occupation / worker type (col AD)",
+      "text": "Blank. The app assumes \"hlwb\" from the Department (Labour Dept. – Haryana Labour Welfare Board). Please confirm and fill.",
+      "report_only": true
+     },
+     {
+      "key": "child_sports",
+      "field": "from the eligibility text",
+      "text": "Needs a child who took part in a sports competition",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Prize money for a worker's child's sports participation.",
+   "source": "eligibility text: \"Benefits are provided to children of registered workers for participating in group or individual sports competitions\""
+  },
+  {
+   "id": "HLWB-004",
+   "set": {
+    "gaps": [
+     {
+      "key": "occ",
+      "field": "Occupation / worker type (col AD)",
+      "text": "Blank. The app assumes \"hlwb\" from the Department (Labour Dept. – Haryana Labour Welfare Board). Please confirm and fill.",
+      "report_only": true
+     },
+     {
+      "key": "child_cultural",
+      "field": "from the eligibility text",
+      "text": "Needs a child who took part in a cultural competition",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Prize money for a worker's child's cultural participation.",
+   "source": "eligibility text: \"Benefits are provided to children of registered workers for participating in group or solo cultural competitions\""
+  },
+  {
+   "id": "HLWB-005",
+   "set": {
+    "gaps": [
+     {
+      "key": "gender",
+      "field": "Gender (col Z)",
+      "text": "20,000 is given for coaching of entrance examinations for professional courses for two boys and three dependent girls of the workers working in the industrial and commercial institutions of Haryana state and up to Rs",
+      "report_only": true,
+      "hint": "F"
+     },
+     {
+      "key": "child_coaching",
+      "field": "from the eligibility text",
+      "text": "Needs a child in entrance-exam coaching with 60%+ marks",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Coaching aid for the worker's child; app says eligible to every HLWB worker.",
+   "source": "eligibility text: \"The child/candidate should have scored at least 60% marks in the qualifying examination.\""
+  },
+  {
+   "id": "HLWB-013",
+   "set": {
+    "gaps": [
+     {
+      "key": "occ",
+      "field": "Occupation / worker type (col AD)",
+      "text": "Blank. The app assumes \"hlwb\" from the Department (Labour Dept. – Haryana Labour Welfare Board). Please confirm and fill.",
+      "report_only": true
+     },
+     {
+      "key": "accident_limb",
+      "field": "from the eligibility text",
+      "text": "Only for workers or dependents who lost a limb in an accident",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Prosthesis aid; shown eligible to a worker with no disability or accident.",
+   "source": "eligibility text: \"The assistance is available to workers and their dependents, who become disabled due to the loss of vital organs in an accident.\""
+  },
+  {
+   "id": "ITI-008",
+   "set": {
+    "gaps": [
+     {
+      "key": "tech_qual",
+      "field": "from the eligibility text",
+      "text": "Only for engineering graduates, diploma holders or 10+2 vocational pass-outs",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown, but every applicant must be an engineering graduate, diploma holder or 10+2 vocational pass-out",
+   "source": "eligibility text: \"Graduate Engineers\""
+  },
+  {
+   "id": "LDM-007",
+   "set": {
+    "gaps": [
+     {
+      "key": "qhei",
+      "field": "from the eligibility text",
+      "text": "Needs merit admission to one of ~860 listed top institutions (NIRF / central)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown, but needs merit admission to a listed QHEI (top NIRF / central institution)",
+   "source": "eligibility text: \"The applicant must get merit-based admission to one of the 860 designated Quality Higher Educational Institutions (QHEIs) in India.\""
+  },
+  {
+   "id": "MI-001",
+   "set": {
+    "gaps": [
+     {
+      "key": "land_owner",
+      "field": "from the eligibility text",
+      "text": "Only for farmers who own the land (alone or in a group of 2+)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown; only land-owning farmers qualify and the app does not ask about land",
+   "source": "eligibility text: \"Only land owners considered.\""
+  },
+  {
+   "id": "NRE-002",
+   "set": {
+    "gaps": [
+     {
+      "key": "no_pump",
+      "field": "from the eligibility text",
+      "text": "Only for farmers with no electric or solar farm-pump connection in their name",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown; needs no existing electric/solar farm-pump connection, which the app cannot know",
+   "source": "eligibility text: \"Farmers of Haryana with no electric agricultural connection in his/her name.\""
+  },
+  {
+   "id": "NRE-005",
+   "set": {
+    "gaps": [
+     {
+      "key": "category",
+      "field": "Category (col AA)",
+      "text": "Target: Residential consumers; priority Antyodaya households",
+      "hint": [
+       "AAY"
+      ]
+     },
+     {
+      "key": "own_roof",
+      "field": "from the eligibility text",
+      "text": "Needs your own house with a roof fit for solar panels and a power connection",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown; needs own house/roof and an electricity connection",
+   "source": "eligibility text: \"Any domestic electricity consumer with own roof\""
+  },
+  {
+   "id": "RD-020",
+   "set": {
+    "gaps": [
+     {
+      "key": "no_plot",
+      "field": "from the eligibility text",
+      "text": "Only for village families who own no house or plot",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown; only rural families owning no house or plot",
+   "source": "eligibility text: \"no house/plot in the family\""
+  },
+  {
+   "id": "RD-021",
+   "set": {
+    "gaps": [
+     {
+      "key": "drone_didi",
+      "field": "from the eligibility text",
+      "text": "Only for SHGs picked by their cluster federation; pilot must be Class 10 pass",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown; SHG must be selected by its cluster federation and the pilot must be Class 10 pass",
+   "source": "eligibility text: \"Women SHG under DAY-NRLM selected by the cluster/CLF\""
+  },
+  {
+   "id": "REV-001",
+   "set": {
+    "gaps": [
+     {
+      "key": "crop_loss",
+      "field": "from the eligibility text",
+      "text": "Only for farmers with 25%+ crop loss in a notified calamity (portal open)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown to any farmer; needs a notified calamity with 25%+ crop loss",
+   "source": "eligibility text: \"Loss of 25% or more, verified by revenue/agriculture survey.\""
+  },
+  {
+   "id": "REV-002",
+   "set": {
+    "gaps": [
+     {
+      "key": "abadi_owner",
+      "field": "from the eligibility text",
+      "text": "Only for owners of a house or plot in a village Lal Dora / abadi area",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown to all households; needs a house/property in a village abadi",
+   "source": "eligibility text: \"Owners of residential property in inhabited (Lal Dora / abadi) areas of villages.\""
+  },
+  {
+   "id": "SEWA-035",
+   "set": {
+    "gaps": [
+     {
+      "key": "ortho",
+      "field": "from the eligibility text",
+      "text": "Only for orthopedic (locomotor) disability of 40% or more",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown to a blind person; only orthopedic (locomotor) disability qualifies",
+   "source": "eligibility text: \"Any Orthopedic Physically handicapped person having a permanent disability of 40% & above\""
+  },
+  {
+   "id": "SPT-006",
+   "set": {
+    "gaps": [
+     {
+      "key": "intl_medal",
+      "field": "from the eligibility text",
+      "text": "Only for medal winners in recognised international events (and their coaches)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown to any sportsperson; needs an international medal",
+   "source": "eligibility text: \"Indian sportspersons who win medals in recognized international events are eligible.\""
+  },
+  {
+   "id": "SPT-008",
+   "set": {
+    "gaps": [
+     {
+      "key": "entity_only",
+      "field": "from the eligibility text",
+      "text": "Needs to come through a state sports body, school or university; not a personal grant",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown to an individual; applicants are state bodies, schools, universities, SAI etc.",
+   "source": "eligibility text: \"Eligible Entities:\""
+  },
+  {
+   "id": "ULB-005",
+   "set": {
+    "gaps": [
+     {
+      "key": "urban_dairy",
+      "field": "from the eligibility text",
+      "text": "Only for dairies inside Karnal city limits registered with the MC",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Eligible shown to any livestock keeper; only dairies inside Karnal municipal limits registered with MC",
+   "source": "eligibility text: \"beneficiaries are dairy owners/operators registered with ULB\""
+  },
+  {
+   "id": "EDU-018",
+   "set": {
+    "cls": [
+     "c6",
+     "c7",
+     "c8"
+    ],
+    "slabs": [
+     {
+      "id": "EDU-018a",
+      "label": "Class 6th",
+      "benefit": "",
+      "cls": [
+       "c6"
+      ],
+      "gender": "Any"
+     },
+     {
+      "id": "EDU-018b",
+      "label": "Top 500 students",
+      "benefit": "₹6000 per year",
+      "cls": [
+       "c6",
+       "c7",
+       "c8"
+      ],
+      "gender": "Any"
+     },
+     {
+      "id": "EDU-018c",
+      "label": "Next 500 students",
+      "benefit": "₹3000 per year",
+      "cls": [
+       "c6",
+       "c7",
+       "c8"
+      ],
+      "gender": "Any"
+     },
+     {
+      "id": "EDU-018d",
+      "label": "Next 500 students",
+      "benefit": "₹1500 per year",
+      "cls": [
+       "c6",
+       "c7",
+       "c8"
+      ],
+      "gender": "Any"
+     },
+     {
+      "id": "EDU-018e",
+      "label": "Class 7th",
+      "benefit": "",
+      "cls": [
+       "c7"
+      ],
+      "gender": "Any"
+     },
+     {
+      "id": "EDU-018f",
+      "label": "Top 500 students",
+      "benefit": "₹6000 per year",
+      "cls": [
+       "c6",
+       "c7",
+       "c8"
+      ],
+      "gender": "Any"
+     },
+     {
+      "id": "EDU-018g",
+      "label": "Next 500 students",
+      "benefit": "₹3000 per year",
+      "cls": [
+       "c6",
+       "c7",
+       "c8"
+      ],
+      "gender": "Any"
+     },
+     {
+      "id": "EDU-018h",
+      "label": "Next 500 students",
+      "benefit": "₹1500 per year",
+      "cls": [
+       "c6",
+       "c7",
+       "c8"
+      ],
+      "gender": "Any"
+     }
+    ]
+   },
+   "why": "Live persona test: Scheme is for Classes 6–8 only (name says so too); a Class 9 student is outside it. cls wrongly runs c1–c10.",
+   "source": "eligibility text: \"Student of a Haryana Government school (Classes 6–8).\""
+  },
+  {
+   "id": "EMP-002",
+   "set": {
+    "age_min": 18
+   },
+   "why": "Live persona test: Contract-job deployment portal for job-seekers; a 14-year-old cannot be deployed. No age floor, and btype Household shows it to every family member.",
+   "source": "eligibility text: \"Meets the qualification and age for the post in the advertisement.\""
+  },
+  {
+   "id": "ITI-004",
+   "set": {
+    "gender": "Any",
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": ""
+    },
+    "cls": [
+     "iti"
+    ],
+    "income_cap": 250000,
+    "gaps": [
+     {
+      "key": "cls",
+      "field": "Class / course (col AE)",
+      "text": "Blank for a Student scheme – the app shows it to students of every class.",
+      "report_only": true
+     },
+     {
+      "key": "trainee_group",
+      "field": "from the eligibility text",
+      "text": "Only for SC trainees, or girl trainees of any category",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Tool kit is only for Govt ITI trainees; she is in Class 9 (cls blank, so every class sees it)",
+   "source": "public/d/ITI-004.json: \"Family income less than ₹2.5 lakh per year\" and master: \"Target: All Sc Students and Girls of all category\""
+  },
+  {
+   "id": "SAI-001",
+   "set": {
+    "income_cap": 200000
+   },
+   "why": "Live persona test: Only ESM (Havildar and below) in penury with income < ₹2 lakh; his income band is ₹3-8 lakh",
+   "source": "eligibility text: \"have an annual income from all sources below ₹2,00,000/- are eligible under the scheme\""
+  },
+  {
+   "id": "WCD-001",
+   "set": {
+    "events": []
+   },
+   "why": "Live persona test: Matched only via his own 'marriage' event; the scheme is for children in need of care (incl. child-marriage victims), not adults getting married",
+   "source": "eligibility text: \"Child (<18) in need of care & protection (CNCP)\""
+  },
+  {
+   "id": "RD-001",
+   "set": {
+    "age_min": 18
+   },
+   "why": "Live persona test: Wage work is only for adults; she is 14",
+   "source": "eligibility text: \"Adult members of rural households willing to do unskilled manual work\""
+  },
+  {
+   "id": "TECH-003",
+   "set": {
+    "income_cap": 800000,
+    "gaps": [
+     {
+      "key": "pragati_saksham",
+      "field": "from the eligibility text",
+      "text": "Only for girls (Pragati) or students with 40% or more disability (Saksham)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Live persona test: Pragati = girls only, Saksham = 40%+ disability; a non-disabled boy fits neither sub-row (and MBBS is not an AICTE course) | Needs gender F OR dis_min 40 - an OR the flat fields cannot express; split into Pragati (gender F) and Saksham (dis_min 40) rows. Also add income_cap 800000 (all sub-rows).",
+   "source": "public/d/TECH-003.json: \"Family income from all sources not more than ₹8 lakh a year\""
   }
  ]
 }
