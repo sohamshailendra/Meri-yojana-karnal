@@ -84,8 +84,18 @@ def main():
             used[text] = strings[text]
 
     overrides = load(os.path.join(ROOT, 'data', 'needs-overrides.json'), {})
+    # Corrections are applied by import-master.py too; applying them again here means a correction added to
+    # scripts/master-extras.json reaches the site without the workbook at hand. Each one only sets fields, so twice is the same as once.
+    fixes = {}
+    for x in load(os.path.join(ROOT, 'scripts', 'master-extras.json'), {}).get('corrections', []):
+        fixes.setdefault(x['id'], {}).update(x['set'])
+    unknown = sorted(set(fixes) - {s['id'] for s in master['schemes']})
+    if unknown:
+        print('corrections for schemes not on the site: ' + ', '.join(unknown))
     core, text_en, text_hi = [], {}, {}
     for s in master['schemes']:
+        if s['id'] in fixes:
+            s = dict(s, **fixes[s['id']])
         c = {k: v for k, v in s.items() if k not in DROP}
         c['need'] = need_of(s, overrides)
         if not c.get('benefit_short'):

@@ -131,6 +131,8 @@
       var happened = (ans.events || []).concat(ans.situ || []);
       if (inter(happened, he)) {
         if (s.window_days && happened.some(function (x) { return (s.events || []).indexOf(x) >= 0; })) windowNote = s.window_raw;
+      } else if (specials(s).length && !lifeEvents(s).length && ans.situ && !skipped.situation) {
+        no = true;   // a standing situation (freedom fighter, widow, Padma awardee…) does not "come up later": answered without it, the scheme is for someone else
       } else eventPending = true;
     }
     // exclusions the app cannot test
