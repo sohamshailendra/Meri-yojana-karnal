@@ -2112,9 +2112,17 @@
   {
    "id": "ULB-008",
    "set": {
-    "occ": []
+    "occ": [],
+    "gaps": [
+     {
+      "key": "urban_poor",
+      "field": "from the eligibility text",
+      "text": "Only for poor families living in a town or city",
+      "cond": true
+     }
+    ]
    },
-   "why": "DAY-NULM serves urban poor individuals as well as SHGs (skills, self-employment, shelter); SHG-only hid it from individuals.",
+   "why": "DAY-NULM serves urban poor individuals as well as SHGs (skills, self-employment, shelter); SHG-only hid it from individuals. For the urban poor only.",
    "source": "eligibility text: \"Eligibility: Urban poor individuals/SHGs\""
   },
   {
@@ -2154,9 +2162,24 @@
      "tokens": [],
      "other": [],
      "note": ""
-    }
+    },
+    "gaps": [
+     {
+      "key": "gender",
+      "field": "Gender (col Z)",
+      "text": "Preference to Widows, single women, PwD, Senior Citizens, Transgenders,SCs, Minorities and other weaker sections",
+      "report_only": true,
+      "hint": "F"
+     },
+     {
+      "key": "house",
+      "field": "from the eligibility text",
+      "text": "Only for families in a town or city who own no pucca house anywhere in India",
+      "cond": true
+     }
+    ]
    },
-   "why": "PMAY-U 2.0 covers EWS, LIG and MIG families of any category up to ₹9 lakh; EWS/minority-only hid it from LIG/MIG families.",
+   "why": "PMAY-U 2.0 covers EWS, LIG and MIG families of any category up to ₹9 lakh; EWS/minority-only hid it from LIG/MIG families. The app cannot ask about house ownership, so the scheme now shows as a check with this condition.",
    "source": "eligibility text: \"Income limits: EWS ≤ ₹3,00,000; LIG ≤ ₹6,00,000; MIG ≤ ₹9,00,000 per year.\""
   },
   {
@@ -2601,6 +2624,74 @@
    },
    "why": "For college and university students only, not Class 11–12 or ITI.",
    "source": "eligibility text: \"Pursuing higher education in Govt./Non-Govt. Aided Colleges and non-professional university courses\""
+  },
+  {
+   "id": "WCD-019",
+   "set": {
+    "gaps": [
+     {
+      "key": "award",
+      "field": "from the eligibility text",
+      "text": "Only by nomination, for women with outstanding work or girls topping board exams",
+      "cond": true
+     }
+    ]
+   },
+   "why": "An award by nomination, not a benefit every woman can claim.",
+   "source": "eligibility text: \"Women who have done outstanding work; adolescent girls topping board exams.\""
+  },
+  {
+   "id": "AGR-025",
+   "set": {
+    "gaps": [
+     {
+      "key": "education",
+      "field": "from the eligibility text",
+      "text": "Needs a degree, diploma or Class 12 in agriculture or a related science",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Needs an agriculture or allied-science qualification.",
+   "source": "eligibility text: \"Graduation and above level in Agriculture and allied subjects\""
+  },
+  {
+   "id": "HLTH-014",
+   "set": {
+    "gaps": [
+     {
+      "key": "education",
+      "field": "from the eligibility text",
+      "text": "Needs a D.Pharma or B.Pharma degree, or a qualified pharmacist on staff",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Opening a Jan Aushadhi Kendra needs a pharmacist.",
+   "source": "eligibility text: \"The applicant must hold D. Pharma/B. Pharma degree or employ qualified pharmacists.\""
+  },
+  {
+   "id": "TOUR-004",
+   "set": {
+    "gaps": [
+     {
+      "key": "property",
+      "field": "from the eligibility text",
+      "text": "Needs a house with 1 to 6 rooms to let to guests",
+      "cond": true
+     }
+    ]
+   },
+   "why": "For owners of a house with 1–6 lettable rooms.",
+   "source": "eligibility text: \"The establishment must have a minimum of 1 lettable room.\""
+  },
+  {
+   "id": "SEWA-009",
+   "set": {
+    "gender": "Any"
+   },
+   "why": "For male and transgender acid-attack victims (the text says no gender bar); 'transgender only' hid it from men.",
+   "source": "eligibility text: \"Target: male and transgender acid attack victim. No gender bar.\""
   }
  ]
 }
