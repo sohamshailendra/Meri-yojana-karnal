@@ -141,6 +141,10 @@ W.fullRules = {en:'Full rules (district record)',hi:'पूरे नियम (
 W.moreFaq = {en:'{n} more questions',hi:'{n} और सवाल'};
 W.shareShort = {en:'Share',hi:'साझा करें'};
 W.recConds = {en:'Conditions in the district record:',hi:'ज़िला रिकॉर्ड में शर्तें:'};
+W.outHidden = {en:'{n} more do not fit your answers and are hidden.',hi:'{n} और योजनाएँ आपके जवाबों से मेल नहीं खातीं, इसलिए छिपाई गई हैं।'};
+W.outShown = {en:'Including {n} that do not fit your answers.',hi:'इनमें {n} ऐसी योजनाएँ भी हैं जो आपके जवाबों से मेल नहीं खातीं।'};
+W.outShow = {en:'Show them',hi:'दिखाएँ'};
+W.outHide = {en:'Hide them',hi:'छिपाएँ'};
 W.noConds = {en:'The district record sets no age, income or category condition.',hi:'ज़िला रिकॉर्ड में उम्र, आय या वर्ग की कोई शर्त नहीं है।'};
 W.notFor = {en:'Not for:',hi:'इन्हें नहीं मिलेगी:'};
 W.checkMe = {en:'Check with a few questions',hi:'कुछ सवालों से जाँचें'};
@@ -778,9 +782,18 @@ function filters(f){
 function allResults(){
   var f = st.filter;
   if (!f.q.trim() && !f.need && !f.sector) return browseHome();
-  var hits = searchSchemes(f.q, f), h = filters(f);
-  if (!hits.length) return h + '<p class="secnote" aria-live="polite">'+esc(fill(T(W.nMatch), {n: 0}))+'</p><p class="empty">'+esc(T(W.noMatch))+'</p>';
-  h += '<p class="secnote" aria-live="polite">'+esc(fill(T(W.nMatch), {n: hits.length}))+'</p><ul class="list">'+hits.slice(0, f.shown).map(function(s){ return allRow(s, !f.sector); }).join('')+'</ul>';
+  var hits = searchSchemes(f.q, f), h = filters(f), out = 0;
+  // after the questions, schemes the person's own answers rule out are held back (a PhD student without a
+  // disability browsing "Study" should not be offered disability scholarships); one tap shows them again
+  if (answered()){
+    var fit = hits.filter(function(s){ return evalHere(s).status !== 'no'; });
+    out = hits.length - fit.length;
+    if (!f.showOut) hits = fit;
+  }
+  var outNote = out ? '<p class="secnote outnote">'+esc(fill(T(f.showOut ? W.outShown : W.outHidden), {n: out}))+
+    ' <button type="button" class="linkbtn" id="b-out">'+esc(T(f.showOut ? W.outHide : W.outShow))+'</button></p>' : '';
+  if (!hits.length) return h + '<p class="secnote" aria-live="polite">'+esc(fill(T(W.nMatch), {n: 0}))+'</p>'+outNote+'<p class="empty">'+esc(T(W.noMatch))+'</p>';
+  h += '<p class="secnote" aria-live="polite">'+esc(fill(T(W.nMatch), {n: hits.length}))+'</p>'+outNote+'<ul class="list">'+hits.slice(0, f.shown).map(function(s){ return allRow(s, !f.sector); }).join('')+'</ul>';
   if (hits.length > f.shown) h += '<button type="button" class="btn quiet more-all" id="b-more">'+esc(fill(T(W.showMore), {n: Math.min(40, hits.length - f.shown)}))+'</button>';
   return h;
 }
@@ -1102,6 +1115,7 @@ function wire(){
     var wireAll = function(){
       wirePicks(res);
       var more = document.getElementById('b-more'); if (more) more.onclick = function(){ st.filter.shown += 40; redraw(true); };
+      var bo = document.getElementById('b-out'); if (bo) bo.onclick = function(){ st.filter.showOut = !st.filter.showOut; st.filter.shown = 40; redraw(true); };
       res.querySelectorAll('[data-for]').forEach(function(c){ c.onclick = function(){ st.filter.btype = c.getAttribute('data-for'); st.filter.shown = 40; redraw(true); }; });
       res.querySelectorAll('[data-how]').forEach(function(c){ c.onclick = function(){ var v = c.getAttribute('data-how'); st.filter.how = st.filter.how === v ? '' : v; st.filter.shown = 40; redraw(true); }; });
       res.querySelectorAll('[data-clear]').forEach(function(c){ c.onclick = function(){ st.filter[c.getAttribute('data-clear')] = ''; st.filter.shown = 40; redraw(); }; });
