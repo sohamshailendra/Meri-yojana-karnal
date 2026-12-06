@@ -1280,9 +1280,10 @@
   {
    "id": "DIC-003",
    "set": {
-    "level": "Central"
+    "level": "Central",
+    "occ": []
    },
-   "why": "PMEGP is a Central Sector scheme run through KVIC; the sheet's own remark on DIC-003a says the parent row is to be corrected.",
+   "why": "PMEGP is a Central Sector scheme run through KVIC; the sheet's own remark on DIC-003a says the parent row is to be corrected. PMEGP is open to any individual aged 18+, not only SHG members; the SHG-only work field hid it from individuals.",
    "source": "Schemes Master v5.11, DIC-003a Remarks"
   },
   {
@@ -1311,9 +1312,15 @@
      "c10",
      "c11",
      "c12"
-    ]
+    ],
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": ""
+    }
    },
-   "why": "The department's notification is titled 'Monthly Stipend to Grandson and Granddaughter of Freedom Fighters studying in classes Ist to XIIth' (boys and girls); the sheet's Gender = F hid it from boys. The SC/BC-A condition is also not in the notification but is left for the DEO to confirm. Only school students (Classes 1-12) qualify. DATA NOTE: existing cat ['BC','SC'] contradicts its own text ('neither limit is in the notification; DEO to confirm') - not loosened, flag for review. School stipend, Classes 1-12 only; cls was blank.",
+   "why": "The department's notification is titled 'Monthly Stipend to Grandson and Granddaughter of Freedom Fighters studying in classes Ist to XIIth' (boys and girls); the sheet's Gender = F hid it from boys. The SC/BC-A condition is also not in the notification but is left for the DEO to confirm. Only school students (Classes 1-12) qualify. DATA NOTE: existing cat ['BC','SC'] contradicts its own text ('neither limit is in the notification; DEO to confirm') - not loosened, flag for review. School stipend, Classes 1-12 only; cls was blank. The scheme's own text says the SC/BC limit is not in the notification.",
    "source": "Directorate of School Education memo dated 24-08-2021, cdnbbsr.s3waas.gov.in/s3cf2226ddd41b1a2d0ae51dab54d32c36/uploads/2021/08/2021082523.pdf (opened 02-12-2026)"
   },
   {
@@ -1737,9 +1744,19 @@
    "set": {
     "occ": [
      "hlwb"
+    ],
+    "cls": [
+     "c9",
+     "c10",
+     "c11",
+     "c12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg"
     ]
    },
-   "why": "children of HLWB contributory workers only (same as HLWB-002..005 which carry occ hlwb)",
+   "why": "children of HLWB contributory workers only (same as HLWB-002..005 which carry occ hlwb) The scholarship starts at Class 9 (₹10,000) and covers PG; it was listed from Class 11 and also for PhD.",
    "source": "eligibility text: \"The worker should be registered with the Haryana Labour Welfare Board.\""
   },
   {
@@ -2070,6 +2087,211 @@
    },
    "why": "The sheet's disability minimum was 0, so any disability counted; the rule asks for 70–100%.",
    "source": "eligibility text: \"Certificate in regard to percentage of disability issued by the Government Medical Board ( 70-100% disability)\""
+  },
+  {
+   "id": "ULB-008",
+   "set": {
+    "occ": []
+   },
+   "why": "DAY-NULM serves urban poor individuals as well as SHGs (skills, self-employment, shelter); SHG-only hid it from individuals.",
+   "source": "eligibility text: \"Eligibility: Urban poor individuals/SHGs\""
+  },
+  {
+   "id": "LDM-001",
+   "set": {
+    "income_cap": null,
+    "occ": [],
+    "btype": "Individual",
+    "events": []
+   },
+   "why": "₹15,000 was PM-SYM's monthly income limit read as yearly family income, hiding PMJJBY, PMSBY and APY from nearly everyone; the bundle is for all bank account-holders, not only farmers, and is joined before an accident, not after one.",
+   "source": "eligibility text: \"Target: All account-holders; unorganised workers; small farmers.\""
+  },
+  {
+   "id": "RD-004",
+   "set": {
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": ""
+    },
+    "occ": [
+     "jobseeker"
+    ],
+    "btype": "Individual",
+    "age_min": 15
+   },
+   "why": "DDU-GKY is for rural unemployed youth from poor households of any category (SC/ST/minorities are prioritised, not required).",
+   "source": "eligibility text: \"Target: Rural unemployed youth from poor/vulnerable households including SC/ST/minorities/Women/PwD\""
+  },
+  {
+   "id": "HFA-001",
+   "set": {
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": ""
+    }
+   },
+   "why": "PMAY-U 2.0 covers EWS, LIG and MIG families of any category up to ₹9 lakh; EWS/minority-only hid it from LIG/MIG families.",
+   "source": "eligibility text: \"Income limits: EWS ≤ ₹3,00,000; LIG ≤ ₹6,00,000; MIG ≤ ₹9,00,000 per year.\""
+  },
+  {
+   "id": "HED-008",
+   "set": {
+    "cls": [
+     "c10",
+     "c11",
+     "c12",
+     "ug"
+    ]
+   },
+   "why": "For toppers of both the 10th and the 12th board who continue studying in Haryana; Class 10 only left out 12th-class toppers.",
+   "source": "eligibility text: \"stood first in CBSE 10th/12th annual exams @state level\""
+  },
+  {
+   "id": "DWO-001",
+   "set": {
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": ""
+    },
+    "occ": []
+   },
+   "why": "Vivah Shagun covers every category (SC, DT, BC, General, widow, destitute, orphan, sportsperson, divyang) with category-wise amounts; sportsperson-only and SC/BC-only hid it from most families.",
+   "source": "eligibility text: \"Income criterion for category-wise benefits (SC/ DT/ Tapriwas/ BC/ Gen/ Widow/ Destitute/ Orphan/ Sportsperson/ Divyang)\""
+  },
+  {
+   "id": "HED-002",
+   "set": {
+    "occ": []
+   },
+   "why": "'Unemployed' describes the student's own status for the income rule; it is not a work requirement.",
+   "source": "eligibility text: \"Unemployed students’ parental/guardian income ≤ ₹2,50,000 p.a.; Employed students’ self+parental income\""
+  },
+  {
+   "id": "HED-007",
+   "set": {
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": ""
+    }
+   },
+   "why": "Separate merit lists for General boys, General girls and SC: not SC-only.",
+   "source": "eligibility text: \"Separate lists for Boys (General), Girls (General), and SC (combined).\""
+  },
+  {
+   "id": "HED-009",
+   "set": {
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": ""
+    },
+    "age_min": null
+   },
+   "why": "Open merit and rural merit for boys and girls of any category; nothing in the text limits it to SC, and no minimum age is given.",
+   "source": "eligibility text: \"scheme classes include Open Merit (PG & Degree) and Rural Area Merit\""
+  },
+  {
+   "id": "RD-002",
+   "set": {
+    "occ": [],
+    "btype": "Household",
+    "cat": {
+     "any": false,
+     "tokens": [
+      "BPL",
+      "AAY",
+      "SC",
+      "ST"
+     ],
+     "other": [
+      "persons with disabilities, landless with homestead, small/marginal farmers or women-headed households"
+     ],
+     "note": ""
+    }
+   },
+   "why": "Toilet incentive for BPL households and listed APL groups (SC/ST, PwD, landless, small farmers, women-headed); farmer-only work and SC/BPL/AAY-only hid it from most of them. Others now get 'check'.",
+   "source": "eligibility text: \"BPL and specified APL categories (SC/ST, Persons with Disabilities, landless with homestead, small/marginal farmers\""
+  },
+  {
+   "id": "RD-019",
+   "set": {
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": ""
+    }
+   },
+   "why": "PMAY-G is for houseless or kutcha-house rural households of any category; 60% of targets are earmarked for SC/ST, not reserved entirely.",
+   "source": "eligibility text: \"At least 60% of total targets at State level earmarked for SC/ST\""
+  },
+  {
+   "id": "DC-005",
+   "set": {
+    "occ": [],
+    "dis_min": null,
+    "gaps": [
+     {
+      "key": "disability",
+      "field": "Disability % min",
+      "text": "Permanent disability of 70% or more certified by a Medical Board, or death"
+     }
+    ]
+   },
+   "why": "Any PPP family can claim after a stray-animal or dog-bite accident; livestock-keepers-only was wrong, and a 70% disability minimum hid it from families claiming after a death. The 70% rule is now shown as a condition to check.",
+   "source": "eligibility text: \"Target: Any Haryana resident with a PPP family ID (no income bar).\""
+  },
+  {
+   "id": "SAI-008",
+   "set": {
+    "gender": "Any",
+    "age_min": null,
+    "income_cap": 200000
+   },
+   "why": "For WW II veterans themselves and their widows; women-only hid it from the veterans. Income must be under ₹2 lakh.",
+   "source": "eligibility text: \"ex-servicemen enrolled before 31st August 1945 & their widows\""
+  },
+  {
+   "id": "SAI-011",
+   "set": {
+    "cls": [
+     "diploma",
+     "ug",
+     "pg"
+    ]
+   },
+   "why": "Master's courses are excluded except MBA and MCA, so post-graduates can apply for those.",
+   "source": "eligibility text: \"Master Degree Courses are not eligible for PMSS except MBA / MCA Courses.\""
+  },
+  {
+   "id": "DWO-008",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC",
+      "BC",
+      "DNT"
+     ],
+     "other": [
+      "EBC",
+      "safai karamchari"
+     ],
+     "note": ""
+    }
+   },
+   "why": "'EBS' was a typo for EBC.",
+   "source": "eligibility text: \"Target: SC, OBC, EBC, DNT youth, safai karamcharis and waste-pickers.\""
   }
  ]
 }
