@@ -1402,9 +1402,10 @@
   {
    "id": "SEWA-014",
    "set": {
-    "link": "https://haryanarural.gov.in/pradhan-mantri-adarsh-gram-yojana-pmagy/"
+    "link": "https://haryanarural.gov.in/pradhan-mantri-adarsh-gram-yojana-pmagy/",
+    "community": true
    },
-   "why": "A page specific to the scheme, in place of no link or the department home page.",
+   "why": "A page specific to the scheme, in place of no link or the department home page. Village-level development of SC-majority villages; no personal application.",
    "source": "haryanarural.gov.in/pradhan-mantri-adarsh-gram-yojana-pmagy/ – department scheme page (opened 02-12-2026)"
   },
   {
@@ -1584,16 +1585,13 @@
    "set": {
     "gender": "Any",
     "cls": [
-     "c6",
-     "c7",
-     "c8",
      "c9",
      "c10",
      "c11",
      "c12"
     ]
    },
-   "why": "CORRECTION: gender was 'F' but award goes to one boy and one girl. Class: master says 9-12, d-file 'Class VI to Class XII' - used the wider 6-12.",
+   "why": "CORRECTION: gender was 'F' but award goes to one boy and one girl. Class: master says 9-12, d-file 'Class VI to Class XII' - used the wider 6-12. For Class 9–12 toppers; Class 6–8 toppers have their own scheme (EDU-016).",
    "source": "eligibility text: \"9th to 12th class topper one boy & one Girl\""
   },
   {
@@ -1790,14 +1788,16 @@
     "cat": {
      "any": false,
      "tokens": [
-      "SC"
+      "SC",
+      "BPL"
      ],
      "other": [],
-     "note": ""
+     "note": "",
+     "all": true
     },
     "income_cap": 180000
    },
-   "why": "SC BPL only; family income <= 1.8 lakh",
+   "why": "SC BPL only; family income <= 1.8 lakh Needs both SC status and a BPL card; the category field can now say 'and'.",
    "source": "eligibility text: \"The applicant should belong to the Scheduled Caste Category.\""
   },
   {
@@ -1806,14 +1806,16 @@
     "cat": {
      "any": false,
      "tokens": [
-      "SC"
+      "SC",
+      "BPL"
      ],
      "other": [],
-     "note": ""
+     "note": "",
+     "all": true
     },
     "income_cap": 180000
    },
-   "why": "SC BPL only; family income <= 1.8 lakh",
+   "why": "SC BPL only; family income <= 1.8 lakh Needs both SC status and a BPL card; the category field can now say 'and'.",
    "source": "eligibility text: \"The applicant should belong to the Scheduled Caste Category.\""
   },
   {
@@ -1822,14 +1824,16 @@
     "cat": {
      "any": false,
      "tokens": [
-      "SC"
+      "SC",
+      "BPL"
      ],
      "other": [],
-     "note": ""
+     "note": "",
+     "all": true
     },
     "income_cap": 180000
    },
-   "why": "SC BPL only; family income <= 1.8 lakh",
+   "why": "SC BPL only; family income <= 1.8 lakh Needs both SC status and a BPL card; the category field can now say 'and'.",
    "source": "eligibility text: \"The applicant should belong to the Scheduled Caste Category.\""
   },
   {
@@ -1838,14 +1842,16 @@
     "cat": {
      "any": false,
      "tokens": [
-      "SC"
+      "SC",
+      "BPL"
      ],
      "other": [],
-     "note": ""
+     "note": "",
+     "all": true
     },
     "income_cap": 180000
    },
-   "why": "SC BPL only; family income <= 1.8 lakh",
+   "why": "SC BPL only; family income <= 1.8 lakh Needs both SC status and a BPL card; the category field can now say 'and'.",
    "source": "eligibility text: \"The applicant should belong to the Scheduled Caste Category.\""
   },
   {
@@ -1854,14 +1860,16 @@
     "cat": {
      "any": false,
      "tokens": [
-      "SC"
+      "SC",
+      "BPL"
      ],
      "other": [],
-     "note": ""
+     "note": "",
+     "all": true
     },
     "income_cap": 180000
    },
-   "why": "SC BPL only; family income <= 1.8 lakh",
+   "why": "SC BPL only; family income <= 1.8 lakh Needs both SC status and a BPL card; the category field can now say 'and'.",
    "source": "eligibility text: \"The applicant should belong to the Scheduled Caste Category.\""
   },
   {
@@ -1886,14 +1894,16 @@
     "cat": {
      "any": false,
      "tokens": [
-      "SC"
+      "SC",
+      "BPL"
      ],
      "other": [],
-     "note": ""
+     "note": "",
+     "all": true
     },
     "income_cap": 300000
    },
-   "why": "SC BPL women; income ceiling at most 3 lakh",
+   "why": "SC BPL women; income ceiling at most 3 lakh Needs both SC status and a BPL card; the category field can now say 'and'.",
    "source": "eligibility text: \"The applicant should be from a 'Scheduled Caste'.\""
   },
   {
@@ -1976,9 +1986,12 @@
       "destitute"
      ],
      "note": ""
-    }
+    },
+    "events": [
+     "death"
+    ]
    },
-   "why": "BPL list or destitute (destitute has no token -> other, gives check) NFBS is for BPL/destitute families only; destitute put in other (gives check).",
+   "why": "BPL list or destitute (destitute has no token -> other, gives check) NFBS is for BPL/destitute families only; destitute put in other (gives check). Only after the death of the family's breadwinner, applied for within a year.",
    "source": "eligibility text: \"The applicant's name should be registered in the BPL list or classified as destitute.\""
   },
   {
@@ -1993,9 +2006,17 @@
   {
    "id": "SEWA-026",
    "set": {
-    "dis_min": 1
+    "dis_min": 1,
+    "gaps": [
+     {
+      "key": "dis_type",
+      "field": "from the eligibility text",
+      "text": "Only for autism, cerebral palsy, intellectual disability or multiple disabilities",
+      "cond": true
+     }
+    ]
    },
-   "why": "All National Trust schemes are only for persons with these certified disabilities (no % threshold stated).",
+   "why": "All National Trust schemes are only for persons with these certified disabilities (no % threshold stated). National Trust schemes are only for these four conditions; a locomotor disability does not qualify. Now shown as a condition to check.",
    "source": "eligibility text: \"Person with Autism, Cerebral Palsy, Mental Retardation or Multiple Disabilities (National Trust Act, 1999) with valid disability certificate.\""
   },
   {
@@ -2181,9 +2202,13 @@
      "tokens": [],
      "other": [],
      "note": ""
-    }
+    },
+    "cls": [
+     "ug",
+     "pg"
+    ]
    },
-   "why": "Separate merit lists for General boys, General girls and SC: not SC-only.",
+   "why": "Separate merit lists for General boys, General girls and SC: not SC-only. Toppers of annual university exams (UG and PG) in Government colleges.",
    "source": "eligibility text: \"Separate lists for Boys (General), Girls (General), and SC (combined).\""
   },
   {
@@ -2195,9 +2220,16 @@
      "other": [],
      "note": ""
     },
-    "age_min": null
+    "age_min": null,
+    "cls": [
+     "c11",
+     "c12",
+     "ug",
+     "pg",
+     "phd"
+    ]
    },
-   "why": "Open merit and rural merit for boys and girls of any category; nothing in the text limits it to SC, and no minimum age is given.",
+   "why": "Open merit and rural merit for boys and girls of any category; nothing in the text limits it to SC, and no minimum age is given. Degree, PG and doctorate, plus 10+2 under rural merit; not ITI or diploma.",
    "source": "eligibility text: \"scheme classes include Open Merit (PG & Degree) and Rural Area Merit\""
   },
   {
@@ -2292,6 +2324,283 @@
    },
    "why": "'EBS' was a typo for EBC.",
    "source": "eligibility text: \"Target: SC, OBC, EBC, DNT youth, safai karamcharis and waste-pickers.\""
+  },
+  {
+   "id": "DWO-009",
+   "set": {
+    "cls": [
+     "ug",
+     "pg",
+     "phd"
+    ]
+   },
+   "why": "Top Class needs admission after Class 12 to a notified premier institute; the overseas part is for a Master's or PhD abroad.",
+   "source": "eligibility text: \"The applicant must be pursuing studies beyond class 12th admitted in a full-time course\""
+  },
+  {
+   "id": "DWO-010",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC",
+      "DNT",
+      "BPL"
+     ],
+     "other": [],
+     "note": "",
+     "all": true
+    }
+   },
+   "why": "For SC, Denotified-Tribe and Tapriwas families who are also on the BPL list (both needed). Before, any BPL family matched.",
+   "source": "eligibility text: \"Target: SC, De-notified Tribe and Tapriwas families (BPL) whose house needs repair.\""
+  },
+  {
+   "id": "DIC-030",
+   "set": {
+    "occ": [
+     "artisan"
+    ]
+   },
+   "why": "PM Vishwakarma is for artisans in 18 hand-and-tool trades; 'unorganised worker' let every unorganised worker in.",
+   "source": "eligibility text: \"Artisan/craftsperson working with hands & tools in one of 18 notified family-based trades\""
+  },
+  {
+   "id": "DWO-011",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC",
+      "BC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "gaps": [
+     {
+      "key": "special",
+      "field": "from the eligibility text",
+      "text": "Only for a widow, a destitute woman or a girl",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Tailoring training for SC or Backward-Class widows, destitute women and girls: BC was missing, and the widow/destitute/girl condition is now shown to check.",
+   "source": "eligibility text: \"The applicant should be a widow, destitute woman, or girl.\""
+  },
+  {
+   "id": "DWO-013",
+   "set": {
+    "cat": {
+     "any": false,
+     "tokens": [
+      "SC",
+      "BC"
+     ],
+     "other": [],
+     "note": ""
+    },
+    "income_cap": 250000,
+    "cls": [
+     "c11",
+     "c12",
+     "iti",
+     "diploma",
+     "ug",
+     "pg",
+     "phd"
+    ]
+   },
+   "why": "For SC or Backward-Class students with parents' income up to ₹2.5 lakh: BC and the income limit were missing. Coaching is for competitive and PMT/PET entrance exams, so Class 11 upward.",
+   "source": "eligibility text: \"must belong to a Scheduled caste/Backward Class. • The annual Income of the parents/guardians Should not exceed ₹2.50 lacs.\""
+  },
+  {
+   "id": "BOCW-023",
+   "set": {
+    "age_max": 52
+   },
+   "why": "The worker can be at most 52 so the loan is repaid in 8 years.",
+   "source": "eligibility text: \"he should be of max. 52 years so that he can repay loan in next 8 years\""
+  },
+  {
+   "id": "HED-003",
+   "set": {
+    "cls": [
+     "ug",
+     "pg",
+     "phd"
+    ]
+   },
+   "why": "Only for students enrolled in Government colleges, not Class 11–12 or ITI.",
+   "source": "eligibility text: \"Target: SC students enrolled in Govt. Colleges in Haryana\""
+  },
+  {
+   "id": "HED-005",
+   "set": {
+    "cls": [
+     "ug",
+     "pg",
+     "phd"
+    ]
+   },
+   "why": "Only for students in Government colleges, not Class 11–12 or ITI.",
+   "source": "eligibility text: \"SC students in Govt. Colleges of Haryana; taken admission in eligible courses\""
+  },
+  {
+   "id": "HLWB-011",
+   "set": {
+    "dis_min": 1
+   },
+   "why": "Paid to a contributing worker who becomes disabled, by disability percentage.",
+   "source": "eligibility text: \"who becomes disabled both inside and outside the workplace\""
+  },
+  {
+   "id": "ITI-002",
+   "set": {
+    "cls": [
+     "iti"
+    ],
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": ""
+    }
+   },
+   "why": "For trainees of Government ITIs (all eligible trainees, not only SC).",
+   "source": "eligibility text: \"Target: All eligible trainees of Govt. ITIs\""
+  },
+  {
+   "id": "ITI-006",
+   "set": {
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": "",
+     "not": [
+      "SC",
+      "ST"
+     ]
+    }
+   },
+   "why": "For General and Backward-Class trainees; SC trainees have their own scheme (ITI-007).",
+   "source": "eligibility text: \"Target: General and backward-class trainees in Govt ITIs and Govt Women ITIs.\""
+  },
+  {
+   "id": "SPT-002",
+   "set": {
+    "cat": {
+     "any": true,
+     "tokens": [],
+     "other": [],
+     "note": "",
+     "not": [
+      "SC"
+     ]
+    }
+   },
+   "why": "For sportspersons of categories other than SC, who have their own award.",
+   "source": "eligibility text: \"Family ID income ≤ ₹1.80 lakh (other categories).\""
+  },
+  {
+   "id": "LAB-004",
+   "set": {
+    "occ": [],
+    "special": [
+     "unemployed"
+    ],
+    "gaps": [
+     {
+      "key": "occupation",
+      "field": "from the eligibility text",
+      "text": "Only for workers insured under ESI (Employees' State Insurance)",
+      "cond": true
+     }
+    ]
+   },
+   "why": "Unemployment relief for ESI-insured persons who lost their job; 'Labour Welfare Board contributor' was the wrong group and employed people were shown it.",
+   "source": "eligibility text: \"The Insured Person (IP) should have been rendered unemployed during the period the relief is claimed.\""
+  },
+  {
+   "id": "RD-018",
+   "set": {
+    "occ": [
+     "shg"
+    ],
+    "gender": "Any"
+   },
+   "why": "For SHG members and their families (women-led enterprises are prioritised, not required).",
+   "source": "eligibility text: \"SHG members and their families; viable business idea vetted by Block Resource Centre\""
+  },
+  {
+   "id": "SEWA-002",
+   "set": {
+    "age_max": 59
+   },
+   "why": "The widow pension shifts to old-age pension (OASA) at 60.",
+   "source": "eligibility text: \"Shifts to OASA on reaching 60 if otherwise eligible.\""
+  },
+  {
+   "id": "SEWA-005",
+   "set": {
+    "age_max": 59
+   },
+   "why": "The Ladli allowance ends when a parent turns 60 (moves to OASA).",
+   "source": "eligibility text: \"ends when either parent turns 60 (moves to OASA)\""
+  },
+  {
+   "id": "NRE-006",
+   "set": {
+    "age_max": null
+   },
+   "why": "Any resident family can apply; there is no upper age.",
+   "source": "eligibility text: \"Any resident family of Haryana with Pariwar Pahichan Patra (PPP) to apply.\""
+  },
+  {
+   "id": "NRE-007",
+   "set": {
+    "age_max": null
+   },
+   "why": "Any resident with a PPP can apply; there is no upper age.",
+   "source": "eligibility text: \"The applicant should possess a valid Pariwar Pahichan Patra\""
+  },
+  {
+   "id": "NRE-008",
+   "set": {
+    "age_max": null
+   },
+   "why": "Any resident family can apply; there is no upper age.",
+   "source": "eligibility text: \"Any resident family of Haryana.\""
+  },
+  {
+   "id": "RD-007",
+   "set": {
+    "community": true
+   },
+   "why": "MLA-chosen works in villages and urban areas; no personal application.",
+   "source": "eligibility text: \"Works identified by elected Member of Legislative Assembly within constituency jurisdiction\""
+  },
+  {
+   "id": "RD-012",
+   "set": {
+    "community": true
+   },
+   "why": "Funds HRDA for regulated development; no direct personal benefit.",
+   "source": "eligibility text: \"Projects within notified rural development zones around villages\""
+  },
+  {
+   "id": "HED-004",
+   "set": {
+    "cls": [
+     "ug",
+     "pg",
+     "phd"
+    ]
+   },
+   "why": "For college and university students only, not Class 11–12 or ITI.",
+   "source": "eligibility text: \"Pursuing higher education in Govt./Non-Govt. Aided Colleges and non-professional university courses\""
   }
  ]
 }

@@ -67,6 +67,10 @@ function specialsOnly(s) { return (s.special || []).length && !(s.events || []).
       if (t === 'BC') return;
       if (!has(CATS, t) && !has(ECONS, t)) fail('A', id + ' category ' + t + ' cannot be answered (no option on the category or card screen)');
     });
+    if (c.all && !((c.tokens || []).some(function (t) { return !E.ECON[t]; }) && (c.tokens || []).some(function (t) { return E.ECON[t]; })))
+      fail('A', id + ' category "all" needs both a social group and a card among its tokens');
+    (c.not || []).forEach(function (t) { if (!has(CAT_TOKENS, t)) fail('A', id + ' unknown excluded category ' + t); });
+    if (s.community != null && typeof s.community !== 'boolean') fail('A', id + ' community must be true or false');
     (s.occ || []).forEach(function (o) { if (!has(OCC, o)) fail('A', id + ' work "' + o + '" has no option on the work screens'); });
     (s.special || []).forEach(function (o) { if (!has(SPECIAL, o)) fail('A', id + ' situation "' + o + '" has no option'); });
     (s.events || []).forEach(function (o) { if (!has(LIFE, o) && !has(SOFT, o)) fail('A', id + ' life event "' + o + '" has no option'); });
@@ -122,8 +126,13 @@ function walk(p) {
     function v(over, label) { var p = JSON.parse(JSON.stringify(base)); Object.keys(over).forEach(function (k) { p[k] = over[k]; }); p.label = label; out.push(p); }
     var toks = c.any ? [] : c.tokens, occ = s.occ || [], cls = s.cls && s.cls.length ? [s.cls[0], s.cls[s.cls.length - 1]] : [];
     if (!toks.length) v({}, 'target');
-    toks.forEach(function (t) {
-      var cat = t === 'BC' ? 'BC-A' : t;
+    var nm = function (t) { return t === 'BC' ? 'BC-A' : t; };
+    if (c.all) {                                                 // every social group paired with every card
+      toks.filter(function (t) { return !E.ECON[t]; }).forEach(function (sc) {
+        toks.filter(function (t) { return E.ECON[t]; }).forEach(function (ec) { v({ cats: [nm(sc)], econ: [ec] }, 'category ' + nm(sc) + ' + card ' + ec); });
+      });
+    } else toks.forEach(function (t) {
+      var cat = nm(t);
       if (E.ECON[cat]) v({ econ: [cat] }, 'card ' + cat); else v({ cats: [cat] }, 'category ' + cat);
     });
     out.slice().forEach(function (p) {
@@ -159,7 +168,19 @@ function oracle(s, a, skipped) {
     var soc = c.tokens.filter(function (t) { return !E.ECON[t]; }), eco = c.tokens.filter(function (t) { return E.ECON[t]; });
     var open = ((soc.length || c.other.length) && !a.cats) || (eco.length && !a.econ);
     r.cat = fits ? 'yes' : (open || has(mine, 'UNK') || c.other.length ? '?' : 'no');
+    if (c.all && soc.length && eco.length) {        // a social group AND a card
+      var mS = soc.some(function (t) { return has(a.cats, t) || (t === 'BC' && (has(a.cats, 'BC-A') || has(a.cats, 'BC-B'))); }) || (!a.econ && soc.some(function (t) { return has(a.cats, t); }));
+      var mE = eco.some(function (t) { return has(a.econ, t) || (!a.econ && has(a.cats, t)); });
+      var sS = mS ? 'yes' : !a.cats ? '?' : (has(a.cats, 'UNK') || c.other.length ? '?' : 'no');
+      var sE = mE ? 'yes' : !a.econ && !inter(a.cats, ['BPL', 'AAY', 'EWS']) ? '?' : (has(a.econ, 'UNK') ? '?' : 'no');
+      r.cat = sS === 'no' || sE === 'no' ? 'no' : (sS === 'yes' && sE === 'yes' ? 'yes' : '?');
+    }
   }
+  if (c.not && c.not.length) {
+    var mineN = (a.cats || []).concat(a.econ || []);
+    r.catnot = c.not.some(function (t) { return has(mineN, t) || (t === 'BC' && (has(mineN, 'BC-A') || has(mineN, 'BC-B'))); }) ? 'no' : (!a.cats || has(mineN, 'UNK') ? '?' : 'yes');
+  }
+  if (s.community) r.community = '?';
   if (s.income_cap != null) {
     if (!a.income || a.income === 'UNK') r.income = '?';
     else { var b = BANDS[a.income]; r.income = b[0] >= s.income_cap ? 'no' : (b[1] > s.income_cap ? '?' : 'yes'); }
@@ -233,7 +254,10 @@ function rng(seed) { return function () { seed = (seed * 1103515245 + 12345) & 0
     var s = { id: 'SYN-' + i, btype: pick(['Individual', 'Household', 'Student', 'Worker']), gender: pick(['Any', 'Any', 'F', 'M', 'T']),
       age_min: amin, age_max: amax, income_cap: maybe(0.3, pick([90000, 100000, 150000, 180000, 200000, 250000, 300000, 450000, 800000, 1000000])),
       dis_min: maybe(0.2, pick([1, 21, 40, 50, 60, 70, 80])), res_years: maybe(0.2, pick([1, 2, 3, 5, 10, 15, 20])),
-      cat: { any: !tok.length, tokens: tok, other: tok.length && R() < 0.2 ? ['EBC'] : [], note: '' },
+      cat: { any: !tok.length, tokens: tok, other: tok.length && R() < 0.2 ? ['EBC'] : [], note: '',
+        all: tok.some(function (x) { return E.ECON[x]; }) && tok.some(function (x) { return !E.ECON[x]; }) && R() < 0.5,
+        not: R() < 0.1 ? [pick(['SC', 'ST', 'BC', 'MINORITY'])] : [] },
+      community: R() < 0.03,
       occ: R() < 0.25 ? OCC.filter(function () { return R() < 0.1; }) : [], cls: [], events: [], special: [] };
     if (s.btype === 'Student' && R() < 0.6) s.cls = LEVELS.filter(function () { return R() < 0.4; });
     if (R() < 0.15) s.special = [pick(SPECIAL)]; else if (R() < 0.15) s.events = [pick(LIFE)];
@@ -301,6 +325,7 @@ function rng(seed) { return function () { seed = (seed * 1103515245 + 12345) & 0
     ['eligible', 'check', 'event'].forEach(function (k) { R[k].forEach(function (x) { shown[x.scheme.id] = k; }); });
     S.forEach(function (s) { if (shown[s.id] && shown[s.id] !== 'event' && c.never(s)) fail('D', c.who + ': must not be shown ' + s.id + ' (' + s.name.slice(0, 60) + ')'); });
     c.must.forEach(function (id) { if (!shown[id] || shown[id] === 'event') fail('D', c.who + ': should be shown ' + id); });
+    S.forEach(function (s) { if (s.community && shown[s.id]) fail('D', c.who + ': village-level scheme ' + s.id + ' listed as a personal result'); });
   });
 })();
 

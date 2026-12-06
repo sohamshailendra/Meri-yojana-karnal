@@ -73,14 +73,33 @@
       var person = (ans.cats || []).concat(ans.econ || []);
       var legacy = ans.cats && !ans.econ && inter(ans.cats, ['BPL', 'AAY', 'EWS']);   // answers saved before the screens were split
       var socOpen = (soc.length || c.other.length) && !ans.cats, ecoOpen = eco.length && !ans.econ && !legacy;
-      if (catMatch(person, c.tokens)) { /* fits */ }
+      if (c.all && soc.length && eco.length) {
+        // both a social group AND a card are required ("SC families on the BPL list")
+        var sideS = catMatch(person, soc) ? 'yes' : socOpen ? 'open' : ((ans.cats || []).indexOf('UNK') >= 0 || c.other.length) ? '?' : 'no';
+        var sideE = catMatch(person, eco) ? 'yes' : ecoOpen ? 'open' : (ans.econ || []).indexOf('UNK') >= 0 ? '?' : 'no';
+        if (sideS === 'no' || sideE === 'no') no = true;
+        else if (sideS === 'yes' && sideE === 'yes') { /* fits */ }
+        else if ((sideS === 'open' && !skipped.category) || (sideE === 'open' && !skipped.economic)) { /* still to be asked */ }
+        else if (sideS === 'open' || sideE === 'open') chk('notasked_cat', s.cat_raw);
+        else if (person.indexOf('UNK') >= 0) chk('cat_unknown', s.cat_raw);
+        else chk('cat_other', s.cat_raw);
+      }
+      else if (catMatch(person, c.tokens)) { /* fits */ }
       else if ((socOpen && !skipped.category) || (ecoOpen && !skipped.economic)) { /* still to be asked */ }
       else if (socOpen || ecoOpen) chk('notasked_cat', s.cat_raw);
       else if (person.indexOf('UNK') >= 0) chk('cat_unknown', s.cat_raw);
       else if (c.other.length) chk('cat_other', s.cat_raw);
       else no = true;
     }
+    if (c.not && c.not.length) {   // groups the scheme leaves out ("General and backward-class trainees": not SC)
+      var mineC = (ans.cats || []).concat(ans.econ || []);
+      if (catMatch(mineC, c.not)) no = true;
+      else if (!ans.cats && skipped.category) chk('notasked_cat', s.cat_raw);
+      else if (mineC.indexOf('UNK') >= 0) chk('cat_unknown', s.cat_raw);
+    }
     if (c.note) chk('cat_note', c.note);
+    // works for a whole village or area: nobody applies for it personally
+    if (s.community) chk('community', '');
     // income
     if (s.income_cap != null) {
       if (ans.income === 'UNK') chk('income_unknown', s.income_cap);
@@ -187,13 +206,14 @@
 
   // ---------------------------------------------------------------- adaptive questions
   function candidates(schemes, ans) {
-    return schemes.filter(function (s) { return evaluate(s, ans, {}).status !== 'no'; });
+    return schemes.filter(function (s) { return !s.community && evaluate(s, ans, {}).status !== 'no'; });
   }
   var RELEVANT = {
     about: function (C) { return C.some(function (s) { return s.gender !== 'Any' || s.age_min != null || s.age_max != null ||
         (s.slabs || []).some(function (x) { return x.gender && x.gender !== 'Any'; }) ||
         (s.gaps || []).some(function (g) { return g.key === 'gender'; }); }); },
     category: function (C) { return C.some(function (s) { return (s.cat && !s.cat.any && (part(s.cat.tokens, ECON, false).length || s.cat.other.length)) ||
+        (s.cat && s.cat.not && s.cat.not.length) ||
         (s.gaps || []).some(function (g) { return g.key === 'category'; }); }); },
     economic: function (C) { return C.some(function (s) { return s.cat && !s.cat.any && part(s.cat.tokens, ECON, true).length > 0; }); },
     service: function (C) { return serviceOptions(C).length > 0; },
@@ -259,6 +279,7 @@
   function results(schemes, ans, skipped) {
     var out = { eligible: [], check: [], event: [] };
     schemes.forEach(function (s) {
+      if (s.community) return;            // listed under All schemes, never as a personal result
       var e = evaluate(s, ans, skipped);
       if (e.status !== 'no') out[e.status].push({ scheme: s, ev: e });
     });

@@ -187,7 +187,8 @@ var REASON = {
   res_border:{en:'Needs {t} years of residence in Haryana',hi:'हरियाणा में {t} वर्ष का निवास आवश्यक'},
   res_unknown:{en:'Needs {t} years of residence in Haryana',hi:'हरियाणा में {t} वर्ष का निवास आवश्यक'},
   notasked_occ:{en:'Only for: {t}',hi:'केवल इनके लिए: {t}'}, notasked_class:{en:'Only for: {t}',hi:'केवल इनके लिए: {t}'},
-  notasked_gender:{en:'Only for a particular gender – see the rules',hi:'केवल एक लिंग के लिए – नियम देखें'}
+  notasked_gender:{en:'Only for a particular gender – see the rules',hi:'केवल एक लिंग के लिए – नियम देखें'},
+  community:{en:'Works for a whole village or area: there is no personal application. Ask your Gram Panchayat or ward office.',hi:'यह पूरे गाँव या क्षेत्र के कामों की योजना है: इसमें व्यक्तिगत आवेदन नहीं होता। ग्राम पंचायत या वार्ड कार्यालय से पूछें।'}
 };
 function reasonText(r, s){ var t = /income/.test(r.key) ? inr(r.text) : r.key === 'exclusion' && s && lang === 'hi' && s.exclusions_hi ? s.exclusions_hi : H(r.text); return fill(T(REASON[r.key] || REASON.gap), {t: esc(t)}); }
 var DOCS = {
@@ -823,13 +824,21 @@ function eligHTML(s){
   if (FOR_WHOM[s.btype]) L.push(T({en:'For: ',hi:'किसके लिए: '}) + T(FOR_WHOM[s.btype]));
   if (ONLY[s.gender]) L.push(T(ONLY[s.gender]));
   if (s.age_min != null || s.age_max != null) L.push(ageLine(s));
-  if (s.cat && !s.cat.any && s.cat_raw) L.push(T({en:'Category: ',hi:'वर्ग: '}) + H(s.cat_raw));
+  var catLab = function(v){ var o = CATS.concat(ECONS).filter(function(x){ return x.v === (v === 'BC' ? 'BC-A' : v); })[0]; return o ? (v === 'BC' ? T({en:'Backward Class (BC)',hi:'पिछड़ा वर्ग (BC)'}) : T(o)) : v; };
+  if (s.cat && s.cat.all){
+    var soc = s.cat.tokens.filter(function(v){ return !E.ECON[v]; }), eco = s.cat.tokens.filter(function(v){ return E.ECON[v]; });
+    L.push(T({en:'Category: ',hi:'वर्ग: '}) + soc.map(catLab).join(T({en:' or ',hi:' या '})) + T({en:', and also: ',hi:', और साथ में: '}) + eco.map(catLab).join(T({en:' or ',hi:' या '})));
+  }
+  else if (s.cat && !s.cat.any && s.cat_raw) L.push(T({en:'Category: ',hi:'वर्ग: '}) + H(s.cat_raw));
+  if (s.cat && s.cat.not && s.cat.not.length) L.push(T({en:'Not for: ',hi:'इनके लिए नहीं: '}) + s.cat.not.map(catLab).join(', '));
   if (s.income_cap != null) L.push(fill(T({en:'Family income up to {n} a year',hi:'परिवार की वार्षिक आय {n} तक'}), {n: inr(s.income_cap)}));
   if (s.occ && s.occ.length && s.occ_raw) L.push(T({en:'Work: ',hi:'काम: '}) + H(s.occ_raw));
   if (s.btype === 'Student' && s.cls && s.cls.length && s.cls_raw) L.push(T({en:'Class or course: ',hi:'कक्षा या कोर्स: '}) + H(s.cls_raw));
   if (s.dis_min != null) L.push(fill(T({en:'Disability certificate of {n}% or more',hi:'{n}% या अधिक का दिव्यांगता प्रमाणपत्र'}), {n: s.dis_min}));
   if (s.res_years != null) L.push(fill(T({en:'Living in Haryana for {n} years or more',hi:'हरियाणा में {n} वर्ष या अधिक से निवास'}), {n: s.res_years}));
   E.hardEvents(s).forEach(function(e){ var o = SIT_EVENTS[e] || SIT_SPECIAL[e]; if (o) L.push(T({en:'When: ',hi:'कब: '}) + T(o)); });
+  (s.gaps || []).forEach(function(g){ if (g.cond) L.push(H(g.text)); });
+  if (s.community) return '<p class="verdict mid">'+esc(T(REASON.community))+'</p>';
   var h = '';
   if (answered()){
     var ev = evalHere(s);

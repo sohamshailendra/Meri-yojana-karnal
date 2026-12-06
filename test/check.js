@@ -46,7 +46,7 @@ check('every scheme can be reached by some set of answers', function () {
   var T = ['Student', 'Individual', 'Household', 'Worker', 'Farmer', 'Enterprise'];
   var never = DATA.schemes.filter(function (s) {
     var a = { types: T, gender: s.gender === 'Any' ? 'F' : s.gender, age: s.age_min != null ? s.age_min : (s.age_max != null ? s.age_max : 30), about_done: true,
-      cats: ['SC', 'BC-A', 'BC-B', 'DNT', 'ST', 'MINORITY', 'EWS', 'BPL', 'AAY'], income: 'i1', occ: s.occ && s.occ.length ? s.occ : ['none'],
+      cats: ['SC', 'BC-A', 'BC-B', 'DNT', 'ST', 'MINORITY', 'EWS', 'BPL', 'AAY'].filter(function (c) { return !(s.cat && s.cat.not && s.cat.not.indexOf(c) >= 0); }), income: 'i1', occ: s.occ && s.occ.length ? s.occ : ['none'],
       cls: s.cls && s.cls.length ? s.cls[0] : 'c10', dis: 'd4', events: E.hardEvents(s), res: 'r4' };
     return E.evaluate(s, a, {}).status === 'no';
   });
