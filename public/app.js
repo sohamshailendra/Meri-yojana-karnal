@@ -106,7 +106,7 @@ var W = {
   slipDate:{en:'Printed {d}. Take this slip and the documents to the office or CSC.',hi:'{d} को प्रिंट। यह पर्ची और दस्तावेज़ कार्यालय या CSC पर ले जाएँ।'},
   office:{en:'Office',hi:'कार्यालय'}, site:{en:'Check again at',hi:'दोबारा देखें'},
   schemeH:{en:'Scheme',hi:'योजना'}, schemeNote:{en:'Conditions are shown as recorded. Answer the questions to see whether they apply to you.',hi:'शर्तें रिकॉर्ड अनुसार दिखाई गई हैं। जानने के लिए कि ये आप पर लागू हैं या नहीं, सवालों के जवाब दें।'},
-  findMine:{en:'Find my schemes',hi:'मेरी योजनाएँ खोजें'}, linkThis:{en:'Link to this scheme',hi:'इस योजना का लिंक'},
+  findMine:{en:'Find my schemes',hi:'मेरी योजनाएँ खोजें'}, toList:{en:'Back to my schemes',hi:'मेरी योजनाओं पर लौटें'}, linkThis:{en:'Link to this scheme',hi:'इस योजना का लिंक'},
   fullLink:{en:'Full details, FAQs and share',hi:'पूरी जानकारी, सवाल-जवाब और साझा करें'}, share:{en:'Share this scheme',hi:'यह योजना साझा करें'},
   fullH:{en:'Full details',hi:'पूरी जानकारी'}, fApply:{en:'How to apply, step by step',hi:'आवेदन कैसे करें, चरण-दर-चरण'},
   fDocs:{en:'Documents required',hi:'ज़रूरी दस्तावेज़'}, fBen:{en:'Benefits in detail',hi:'लाभ विस्तार से'}, fElig:{en:'Who can apply',hi:'कौन आवेदन कर सकता है'},
@@ -356,7 +356,7 @@ function fromHash(){
   var h = location.hash, m;
   if ((m = /^#\/results\/([\w-]+)$/.exec(h)) && (m = unb64(m[1])) && m.a && m.h) restore({ screen: 'results', ans: m.a, history: m.h, skipped: m.k });
   else if ((m = /^#\/scheme\/([\w-]+)$/.exec(h))) restore({ screen: 'scheme', scheme: decodeURIComponent(m[1]), ans: st && st.ans, history: st && st.history, skipped: st && st.skipped });
-  else if (h === '#/all') restore({ screen: 'all' });
+  else if (h === '#/all') restore({ screen: 'all', ans: st && st.ans, history: st && st.history, skipped: st && st.skipped });
   else reset();
 }
 window.addEventListener('popstate', function(e){
@@ -411,7 +411,7 @@ function optBtn(o, pressed, single, sub){
 function progress(){
   var cur = st.history.indexOf(st.screen) + 1;
   var others = asked().filter(function(q){ return q !== st.screen; });
-  var total = Math.max(cur, Math.min(E.MAX_SCREENS, 1 + others.length + E.remainingEstimate(S, st.ans, others)));
+  var total = Math.max(cur, Math.min(E.MAX_SCREENS, 1 + others.length + E.remainingEstimate(S, st.draft != null ? previewAns() : st.ans, others)));
   var t = '';
   for (var i = 1; i <= total; i++) t += '<span class="'+(i < cur ? 'done' : i === cur ? 'now' : '')+'"></span>';
   return '<p class="qcount">'+fill(T(W.qof), {a:cur, b:total})+'</p><div class="ticks" aria-hidden="true">'+t+'</div>';
@@ -482,11 +482,12 @@ function blocks(){
   return '<div data-reveal data-i="0"><h3>'+esc(T(W.a1h))+'</h3><p>'+esc(T(W.a1p))+'</p></div><div data-reveal data-i="1"><h3>'+esc(T(W.a2h))+'</h3><p>'+esc(T(W.a2p))+'</p></div><div data-reveal data-i="2"><button type="button" class="btn accent" id="b-start2">'+esc(T(W.start))+'</button></div>';
 }
 function renderFooter(){
-  document.getElementById('ftr').className = 'site' + (st.screen === 'start' ? '' : ' compact');
+  var q = ['start','results','scheme','all'].indexOf(st.screen) < 0;
+  document.getElementById('ftr').className = 'site' + (st.screen === 'start' ? '' : ' compact') + (q ? ' away' : '');
   document.getElementById('ftr').innerHTML = '<div class="tile t-say"><p>'+esc(T(W.ftSay))+'</p><small>'+esc(T(W.ftLegal))+'</small></div>'+
     '<div class="tile t-nav"><ul><li><a class="link" href="#/">'+esc(T(W.start))+'</a></li><li><a class="link" href="#/all">'+esc(T(W.browse))+'</a></li><li><a class="link" href="https://haryana.gov.in" target="_blank" rel="noopener">haryana.gov.in</a></li><li><a class="link" href="https://india.gov.in" target="_blank" rel="noopener">india.gov.in</a></li></ul></div>'+
     '<div class="tile t-time"><span>'+esc(T(W.ftCity))+'</span><span><b id="clock"></b>'+esc(T(W.ftTime))+'</span></div>'+
-    '<div class="tile t-mail"><span>'+esc(T(W.ftPortal))+'</span><a class="link" href="https://saralharyana.gov.in" target="_blank" rel="noopener">saralharyana.gov.in</a></div>'+
+    '<div class="tile t-mail"><span>'+esc(T(W.ftPortal))+'</span><a class="link" href="https://saralharyana.gov.in" target="_blank" rel="noopener">saralharyana.<wbr>gov.in</a></div>'+
     '<div class="tile t-mark" aria-hidden="true">'+esc(T(W.brand).split(' – ')[0])+'</div>'+
     '<a class="tile t-go" href="#/" id="b-go"><span>'+esc(T(W.ftGo))+'</span><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 28h38M30 12l16 16-16 16" fill="none" stroke="currentColor" stroke-width="4"/></svg></a>';
   clock();
@@ -606,12 +607,13 @@ function benefitLine(s){
 }
 /* One plain next step from the recorded mode, link and nodal officer. Nothing here is invented:
    the mode decides the wording, the link and the office come from the record. */
+function host(u){ var m = /^https?:\/\/(?:www\.)?([^\/?#]+)/i.exec(u || ''); return m ? m[1] : u; }
 function nextStep(s){
   var m = s.mode || '', h = '<div class="next"><b>'+esc(T(W.stepH))+'</b>';
   if (/pro-active/i.test(m)) h += esc(T(W.stepAuto)) + ' ' + esc(H(s.nodal));
-  else if (/bank|post office/i.test(m) && !/online/i.test(m)) h += esc(T(W.stepBank)) + (s.link ? '<br><a class="go" href="'+esc(s.link)+'" target="_blank" rel="noopener">'+esc(s.link.replace(/^https?:\/\//,''))+'</a>' : '');
+  else if (/bank|post office/i.test(m) && !/online/i.test(m)) h += esc(T(W.stepBank)) + (s.link ? '<br><a class="go" href="'+esc(s.link)+'" target="_blank" rel="noopener"><span class="host">'+esc(host(s.link))+'</span></a>' : '');
   else if (/online|portal|app|saral|udid|mfmb|tracking/i.test(m)){
-    h += s.link ? '<a class="go" href="'+esc(s.link)+'" target="_blank" rel="noopener">'+esc(T(W.stepOnline))+': '+esc(s.link.replace(/^https?:\/\//,''))+'</a>' : esc(T(W.stepOnlineNoLink));
+    h += s.link ? '<a class="go" href="'+esc(s.link)+'" target="_blank" rel="noopener">'+esc(T(W.stepOnline))+': <span class="host">'+esc(host(s.link))+'</span></a>' : esc(T(W.stepOnlineNoLink));
     if (/csc|saral/i.test(m) || !s.link) h += '<br>'+esc(T(W.stepCsc));
     else h += '<br>'+esc(T(W.stepCsc));
   }
@@ -633,8 +635,9 @@ function nameOf(s){ return lang === 'hi' && s.name_hi ? s.name_hi : s.name; }
 function card(x, kind){
   var s = x.scheme, ev = x.ev, en = splitName(s.name);
   var title = lang === 'hi' ? s.name_hi : en.head, alt = lang === 'hi' ? en.head + (en.tail ? ' – ' + en.tail : '') : (en.tail ? en.tail : s.name_hi);
-  var h = '<article class="card '+kind+'" id="s-'+esc(s.id)+'"><span class="stamp'+(s.verified?'':' pending')+'">'+esc(s.verified ? verifiedText(s) : T(W.pending))+'</span>';
-  h += '<h4 class="ttl">'+esc(title)+'</h4>'+(alt?'<p class="alt">'+esc(alt)+'</p>':'');
+  var h = '<article class="card '+kind+'" id="s-'+esc(s.id)+'">';
+  h += '<h4 class="ttl">'+esc(title)+'</h4>'+(alt?'<p class="alt" lang="'+(lang === 'hi' ? 'en' : 'hi')+'">'+esc(alt)+'</p>':'');
+  h += '<span class="stamp'+(s.verified?'':' pending')+'">'+esc(s.verified ? verifiedText(s) : T(W.pending))+'</span>';
   if (s.benefit_short) h += '<p class="ben">'+esc(benefitLine(s))+'</p>';
   if (s.note) h += '<p class="note">'+esc(lang === 'hi' && s.note_hi ? s.note_hi : H(s.note))+'</p>';
   else if (/window closed|dormant/i.test(s.verif_raw || '')) h += '<p class="note">'+esc(T(W.closedNow))+'</p>';
@@ -821,6 +824,8 @@ function renderScheme(){
   return h + '<div id="sp-b">'+spBody(s)+'</div></article><p class="foot">'+esc(T(W.foot))+'</p>';
 }
 function answered(){ return st.ans && Object.keys(st.ans).length > 0; }
+/* The person has finished the questions, so a list of their schemes exists to go back to. */
+function hasList(){ return answered() && S.length > 0 && (st.history || []).length > 0 && !E.nextQuestion(S, st.ans, asked()).next; }
 function evalHere(s){ return answered() ? E.verdict(s, st.ans, st.skipped) : E.evaluate(s, {}, {}); }   // see verdict() in engine.js
 function ageLine(s){
   var a = s.age_min, b = s.age_max;
@@ -1022,6 +1027,7 @@ function waText(){
 function renderBar(){
   var s = st.screen, h;
   if (s === 'start') h = '<button type="button" class="btn accent" id="b-next-bar"'+(S.length ? '' : ' disabled')+'>'+esc(T(S.length ? W.start : W.loading))+'</button>';
+  else if ((s === 'all' || s === 'scheme') && hasList()) h = '<button type="button" class="btn primary" id="b-list">'+esc(T(W.toList))+'</button>';
   else if (s === 'all') h = '<button type="button" class="btn primary" id="b-again">'+esc(T(W.findMine))+'</button>';
   else if (s === 'results') h = '<button type="button" class="btn" id="b-back">'+esc(T(W.back))+'</button><button type="button" class="btn primary" id="b-again">'+esc(T(W.again))+'</button>';
   else if (s === 'scheme') h = '<button type="button" class="btn primary" id="b-again">'+esc(T(W.findMine))+'</button>';
@@ -1083,6 +1089,8 @@ function wire(){
     app.querySelectorAll('.acc .stage').forEach(function(x){ x.classList.toggle('open', x === b); x.setAttribute('aria-expanded', x === b); }); }); });
   reveals(); roll();
   var b = document.getElementById('b-back'); if (b) b.onclick = function(){ if (history.state && history.state.depth > 0) history.back(); else back(); };
+  var bl = document.getElementById('b-list'); if (bl) bl.onclick = function(){ var from = st.screen === 'scheme' ? st.scheme : null; st.screen = 'results'; render(); remember();
+    var c = from && document.getElementById('s-' + from); if (c) c.scrollIntoView({ block: 'start' }); else window.scrollTo(0,0); };
   var g = document.getElementById('b-again'); if (g) g.onclick = function(){ reset(); render(); remember(); window.scrollTo(0,0); };
   ['b-all', 'b-all2'].forEach(function(id){ var al = document.getElementById(id); if (al) al.onclick = function(e){ e.preventDefault(); st.screen = 'all'; st.filter = null; render(); remember(); window.scrollTo(0,0); }; });
   app.querySelectorAll('[data-start]:not([data-wired])').forEach(function(b){ b.setAttribute('data-wired', '1'); b.addEventListener('click', function(){
