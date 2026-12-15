@@ -165,6 +165,24 @@ var NEED = [
   ['legal', {en:'Legal help and protection',hi:'कानूनी मदद और सुरक्षा'}, 'n-legal'],
   ['other', {en:'Travel, sport, awards and more',hi:'यात्रा, खेल, सम्मान और अन्य'}, 'n-other']
 ];
+/* Page pictures: flat illustrations made in Canva (public/img), one per topic, in the site's own colours.
+   A topic whose picture has not been made yet falls back to the line-art symbol already in the page. */
+var PIC_HAVE = {study:1, pension:1, health:1, house:1, farm:1, loan:1, jobs:1};
+var PIC_NEED = {pension:'n-pension', study:'n-study', health:'n-health', house:'art-house', farm:'art-wheat', loan:'art-rupee', jobs:'n-jobs', event:'n-event', tools:'n-tools', legal:'n-legal', other:'n-other'};
+var PIC_Q = {types:['family','art-family'], about:['about','q-about'], category:['certificate','q-cert'], economic:['cards','art-ppp'], income:['income','art-rupee'], occupation:['jobs','art-worker'],
+  service:['service','q-service'], disability:['disability','q-dis'], 'class':['study','n-study'], event:['event','n-event'], situation:['care','q-care'], residence:['house','art-house']};
+function pic(name, sym){
+  if (PIC_HAVE[name]) return '<img class="pic" src="img/'+name+'.webp" alt="" width="480" height="480" decoding="async">';
+  return sym ? '<span class="pic" aria-hidden="true"><svg><use href="#'+sym+'"/></svg></span>' : '';
+}
+function needPic(k){ return pic(k, PIC_NEED[k]); }
+/* The pension picture shows an elderly couple, so a scheme page uses it only for old-age schemes; other monthly-money
+   schemes (children, widows, youth) get the plain symbol instead of a picture that is about someone else. */
+function schemePic(s){
+  var k = primaryNeed(s);
+  if (k === 'pension' && !(s.age_min >= 50)) return pic('', PIC_NEED[k]);
+  return needPic(k);
+}
 function needName(k){ var o = NEED.filter(function(n){ return n[0] === k; })[0]; return o ? T(o[1]) : T(W.otherSchemes); }
 function hasNeed(s, k){ return (s.need || []).indexOf(k) >= 0; }
 function primaryNeed(x){ return ((x.scheme || x).need || ['other'])[0]; }
@@ -467,8 +485,8 @@ function noticeLine(){
 function renderStart(){
   var m = DATA.meta, ready = S.length > 0, built = m.built ? m.built.split(' ')[0] : '03-12-2026', nd = ready ? sectorList().length : 23;
   var h = '<section class="masthead-wrap"><div class="band" aria-hidden="true">'+
-    '<div class="cell c1 tall"></div><div class="cell art span2"><svg><use href="#art-ppp"/></svg></div><div class="cell c2"></div><div class="cell art"><svg><use href="#art-wheat"/></svg></div><div class="cell c3 hide-sm"></div>'+
-    '<div class="cell art"><svg><use href="#art-rupee"/></svg></div><div class="cell c4"></div><div class="cell art"><svg><use href="#art-house"/></svg></div><div class="cell c2 hide-sm"></div><div class="cell c3 hide-sm"></div></div>'+
+    '<div class="cell c1 tall"></div><div class="cell art span2"><img src="img/pension.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c2"></div><div class="cell art"><img src="img/farm.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c3 hide-sm"></div>'+
+    '<div class="cell art"><img src="img/study.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c4"></div><div class="cell art"><img src="img/house.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c2 hide-sm"></div><div class="cell c3 hide-sm"></div></div>'+
     '<div class="masthead"><div class="tt"><h1 class="lines" id="title"><span class="line"><span data-line>'+esc(T(W.title1))+'</span></span><span class="line"><span data-line>'+esc(T(W.title2))+'</span></span></h1>'+
     '</div><p class="standfirst" data-load>'+esc(T(W.standfirst))+'</p><div class="cta"><button type="button" class="btn accent" id="b-next" data-load'+(ready ? '' : ' disabled')+'>'+esc(T(ready ? W.start : W.loading))+'</button><a class="link" href="#/all" id="b-all">'+esc(T(W.browseSee))+'</a></div></div></section>';
   h += '<section class="chapter who"><div class="menu-h" data-reveal><h2>'+esc(T(W.whoH))+'</h2><span class="count" id="who-n">'+(ready ? esc(fill(T(W.nSchemes), {n: S.length})) : '')+'</span></div><ul class="menu" id="menu-who">'+menuWho()+'</ul>'+
@@ -510,7 +528,8 @@ function folded(q, opts, isOn){
     '<button type="button" class="morebtn" data-more="'+q+'">'+esc(fill(T(W.moreOpts), {n: rest.length, e: eg}))+'</button>' + none;
 }
 function renderQ(q){
-  var d = st.draft, h = progress() + '<h1 class="q" id="qh" tabindex="-1">'+esc(T(Q[q].title))+'</h1><p class="hint">'+esc(T(Q[q].hint))+'</p>' + sayBtn();
+  var d = st.draft, qp = PIC_Q[q] || ['', ''];
+  var h = progress() + '<div class="qtop">'+pic(qp[0], qp[1])+'<h1 class="q" id="qh" tabindex="-1">'+esc(T(Q[q].title))+'</h1><p class="hint">'+esc(T(Q[q].hint))+'</p>' + sayBtn() + '</div>';
   function list(arr, isOn, single){ return arr.map(function(o){ return optBtn(o, isOn(o.v), single); }).join(''); }
   function inArr(v){ return d && d.indexOf && d.indexOf(v) >= 0; }
   function eq(v){ return d === v; }
@@ -785,7 +804,8 @@ function filters(f){
 function allResults(){
   var f = st.filter;
   if (!f.q.trim() && !f.need && !f.sector) return browseHome();
-  var hits = searchSchemes(f.q, f), h = filters(f), out = 0;
+  var hits = searchSchemes(f.q, f), out = 0;
+  var h = (f.need && f.need !== 'all' ? '<div class="needhead">'+needPic(f.need)+'<h2 class="sec first">'+esc(needName(f.need))+'</h2></div>' : '') + filters(f);
   // after the questions, schemes the person's own answers rule out are held back (a PhD student without a
   // disability browsing "Study" should not be offered disability scholarships); one tap shows them again
   if (answered()){
@@ -815,7 +835,7 @@ function renderScheme(){
   var s = S.filter(function(x){ return x.id === st.scheme; })[0];
   if (!s) return '<h1 class="q" id="qh" tabindex="-1">'+esc(T(W.schemeH))+'</h1><p class="empty">'+esc(T(W.notFound))+'</p>';
   var en = splitName(s.name), title = lang === 'hi' ? s.name_hi : en.head, alt = lang === 'hi' ? en.head + (en.tail ? ' – ' + en.tail : '') : (en.tail || s.name_hi);
-  var h = '<article class="sp"><header class="sp-h"><h1 class="sp-t" id="qh" tabindex="-1">'+esc(title)+'</h1>'+(alt ? '<p class="alt">'+esc(alt)+'</p>' : '');
+  var h = '<article class="sp"><header class="sp-h">'+schemePic(s)+'<h1 class="sp-t" id="qh" tabindex="-1">'+esc(title)+'</h1>'+(alt ? '<p class="alt">'+esc(alt)+'</p>' : '');
   if (s.benefit_short) h += '<p class="ben">'+esc(benefitLine(s))+'</p>';
   if (s.note) h += '<p class="note">'+esc(lang === 'hi' && s.note_hi ? s.note_hi : H(s.note))+'</p>';
   else if (/window closed|dormant/i.test(s.verif_raw || '')) h += '<p class="note">'+esc(T(W.closedNow))+'</p>';
