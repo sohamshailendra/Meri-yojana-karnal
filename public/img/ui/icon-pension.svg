@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+<!-- ASSEMBLED from Figma layer exports (not a Figma node export); layer contents unmodified -->
+<svg x="5.2512" y="2.0015" width="33.0" height="34.0" viewBox="0 0 33 34" fill="none" overflow="visible">
+<g id="calendar">
+<path id="Vector" d="M3.75 4.75H29.25C31.75 4.75 33 6 33 8.5V30.25C33 32.75 31.75 34 29.25 34H3.75C1.25 34 0 32.75 0 30.25V8.5C0 6 1.25 4.75 3.75 4.75ZM3.75 13.75V29.5C3.75 30 4 30.25 4.5 30.25H28.5C29 30.25 29.25 30 29.25 29.5V13.75H3.75Z" fill="#0E5E57"/>
+<path id="Vector_2" d="M9 2.5V7.75M24 2.5V7.75" stroke-width="5" stroke-linecap="round" stroke="#0E5E57"/>
+<path id="Vector_3" d="M7.5 17.5H12V22H7.5V17.5ZM15.75 17.5H20.25V22H15.75V17.5ZM7.5 24.25H12V28H7.5V24.25Z" fill="#0E5E57"/>
+</g>
+</svg>
+<svg x="20.2512" y="20.2512" width="24.0" height="24.0" viewBox="0 0 24 24" fill="none" overflow="visible">
+<g id="rupee-coin">
+<path id="Vector" d="M12 24C18.6274 24 24 18.6274 24 12C24 5.37258 18.6274 0 12 0C5.37258 0 0 5.37258 0 12C0 18.6274 5.37258 24 12 24Z" fill="#E8891C"/>
+<path id="Vector_2" d="M7.5 5.25H16.5M7.5 9H16.5M9.75 5.25C16.5 5.25 16.5 12 8.25 12L15 18.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0E5E57"/>
+</g>
+</svg>
+</svg>

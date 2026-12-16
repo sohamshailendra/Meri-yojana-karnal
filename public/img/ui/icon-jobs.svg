@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+<!-- ASSEMBLED from Figma layer exports (not a Figma node export); layer contents unmodified -->
+<svg x="4.5024" y="4.5035" width="36.0" height="35.25" viewBox="0 0 36 35.25" fill="none" overflow="visible">
+<g id="briefcase">
+<path id="Vector" d="M12 11.25V5.25C12 3.75 12.75 3 14.25 3H21.75C23.25 3 24 3.75 24 5.25V11.25" stroke-width="6" stroke-linejoin="round" stroke="#0E5E57"/>
+<path id="Vector_2" d="M32.25 9.75H3.75C1.67893 9.75 0 11.4289 0 13.5V31.5C0 33.5711 1.67893 35.25 3.75 35.25H32.25C34.3211 35.25 36 33.5711 36 31.5V13.5C36 11.4289 34.3211 9.75 32.25 9.75Z" fill="#0E5E57"/>
+<path id="Vector_3" d="M0 19.5H22.5" stroke-width="3" stroke="#E8891C"/>
+<path id="Vector_4" d="M19.5 17.25H15C14.5858 17.25 14.25 17.5858 14.25 18V23.25C14.25 23.6642 14.5858 24 15 24H19.5C19.9142 24 20.25 23.6642 20.25 23.25V18C20.25 17.5858 19.9142 17.25 19.5 17.25Z" fill="#E8891C"/>
+</g>
+</svg>
+<svg x="22.5024" y="23.2512" width="24.0" height="21.75" viewBox="0 0 24 21.75" fill="none" overflow="visible">
+<g id="gear">
+<path id="Vector" d="M9 0H15L15.75 3L18 3.75L21 2.25L24 7.5L21.75 9.75V12L24 14.25L21 19.5L18 18L15.75 18.75L15 21.75H9L8.25 18.75L6 18L3 19.5L0 14.25L2.25 12V9.75L0 7.5L3 2.25L6 3.75L8.25 3L9 0ZM15.75 10.875C15.75 9.88044 15.3549 8.92661 14.6517 8.22335C13.9484 7.52009 12.9946 7.125 12 7.125C11.0054 7.125 10.0516 7.52009 9.34835 8.22335C8.64509 8.92661 8.25 9.88044 8.25 10.875C8.25 11.8696 8.64509 12.8234 9.34835 13.5267C10.0516 14.2299 11.0054 14.625 12 14.625C12.9946 14.625 13.9484 14.2299 14.6517 13.5267C15.3549 12.8234 15.75 11.8696 15.75 10.875Z" fill-rule="evenodd" clip-rule="evenodd" fill="#E8891C"/>
+</g>
+</svg>
+</svg>

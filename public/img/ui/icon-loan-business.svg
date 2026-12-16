@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+<!-- ASSEMBLED from Figma layer exports (not a Figma node export); layer contents unmodified -->
+<svg x="3.0" y="7.5024" width="31.5" height="33.0" viewBox="0 0 31.5 33" fill="none" overflow="visible">
+<g id="shop">
+<path id="Vector" d="M3 11.25H28.5V33H3V11.25ZM6.75 17.25V24.75H14.25V17.25H6.75ZM18 18V33H24V18H18Z" fill-rule="evenodd" clip-rule="evenodd" fill="#0E5E57"/>
+<path id="Vector_2" d="M5.25 0H26.25C27.25 0 27.75 0.5 27.75 1.5V4.5H3.75V1.5C3.75 0.5 4.25 0 5.25 0Z" fill="#0E5E57"/>
+<path id="Vector_3" d="M3.75 4.5H27.75L31.5 11.25V12.75C31.5 14.75 30.25 15.75 27.75 15.75C25.75 15.75 24.5 15 24 13.5C23.5 15 22 15.75 19.5 15.75C17.5 15.75 16.25 15 15.75 13.5C15.25 15 14 15.75 12 15.75C9.5 15.75 8 15 7.5 13.5C7 15 5.75 15.75 3.75 15.75C1.25 15.75 0 14.75 0 12.75V11.25L3.75 4.5Z" fill="#E8891C"/>
+</g>
+</svg>
+<svg x="23.2491" y="21.7518" width="22.5" height="22.5" viewBox="0 0 22.5 22.5" fill="none" overflow="visible">
+<g id="rupee-coin">
+<path id="Vector" d="M11.25 21C16.6348 21 21 16.6348 21 11.25C21 5.86522 16.6348 1.5 11.25 1.5C5.86522 1.5 1.5 5.86522 1.5 11.25C1.5 16.6348 5.86522 21 11.25 21Z" fill="#E8891C" stroke-width="3" stroke="#0E5E57"/>
+<path id="Vector_2" d="M7.5 6H15M7.5 9H15M9.75 6C15 6 15 12 8.25 12L13.5 17.25" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="#0E5E57"/>
+</g>
+</svg>
+</svg>

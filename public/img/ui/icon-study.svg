@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+<!-- ASSEMBLED from Figma layer exports (not a Figma node export); layer contents unmodified -->
+<svg x="4.5024" y="24.6048" width="39.0" height="18.1454" viewBox="0 0 39 18.1454" fill="none" overflow="visible">
+<g id="open-book">
+<path id="Vector" d="M0 0.145362C6.75 -0.604638 12.75 1.64536 18 4.64536V18.1454C12.75 15.1454 6.75 13.6454 0 14.3954V0.145362Z" fill="#0E5E57"/>
+<path id="Vector_2" d="M21 4.64536C26.25 1.64536 32.25 -0.604639 39 0.145361V14.3954C32.25 13.6454 26.25 15.1454 21 18.1454V4.64536Z" fill="#0E5E57"/>
+</g>
+</svg>
+<svg x="6.0" y="5.2512" width="36.75" height="20.625" viewBox="0 0 36.75 20.625" fill="none" overflow="visible">
+<g id="graduation-cap">
+<path id="Vector" d="M8.25 13.5L18 18L27.75 13.5V17.25C23.25 21.75 12.75 21.75 8.25 17.25V13.5Z" fill="#E8891C"/>
+<path id="Vector_2" d="M18 0L36 8.25L18 16.5L0 8.25L18 0Z" fill="#E8891C"/>
+<path id="Vector_3" d="M34.5 9V16.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#E8891C"/>
+<path id="Vector_4" d="M33 15H36L36.75 19.5H32.25L33 15Z" fill="#E8891C"/>
+</g>
+</svg>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+<!-- ASSEMBLED from Figma layer exports (not a Figma node export); layer contents unmodified -->
+<svg x="5.7503" y="7.5024" width="36.5" height="33.75" viewBox="0 0 36.5 33.75" fill="none" overflow="visible">
+<g id="trophy">
+<path id="Vector" d="M9.25 4.5H2.5V9C2.5 14.25 6.25 17.25 11.5 17.25M27.25 4.5H34V9C34 14.25 30.25 17.25 25 17.25" stroke-width="5" stroke-linejoin="round" stroke="#0E5E57"/>
+<path id="Vector_2" d="M8.5 0H28V11.25C28 17.25 24.25 21.75 20.5 22.5V29.25H16V22.5C12.25 21.75 8.5 17.25 8.5 11.25V0Z" fill="#0E5E57"/>
+<path id="Vector_3" d="M13 27.75H23.5L27.25 31.5V33.75H9.25V31.5L13 27.75Z" fill="#0E5E57"/>
+</g>
+</svg>
+<svg x="17.2512" y="11.2512" width="13.5" height="12.9" viewBox="0 0 13.5 12.9" fill="none" overflow="visible">
+<g id="star">
+<path id="Vector" d="M6.75 0L8.85 4.275L13.5 4.95L10.125 8.25L10.95 12.9L6.75 10.725L2.55 12.9L3.375 8.25L0 4.95L4.65 4.275L6.75 0Z" fill="#E8891C"/>
+</g>
+</svg>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+<!-- ASSEMBLED from Figma layer exports (not a Figma node export); layer contents unmodified -->
+<svg x="6.999" y="4.4976" width="34.0" height="39.0" viewBox="0 0 34 39" fill="none" overflow="visible">
+<g id="scale-frame">
+<path id="Vector" d="M17 1.32165e-06C17.5779 -0.000541065 18.1437 0.165868 18.6294 0.479219C19.115 0.792571 19.4998 1.23952 19.7374 1.76634C19.9751 2.29316 20.0555 2.87741 19.969 3.44885C19.8826 4.02029 19.6329 4.55459 19.25 4.9875V33H24.5L28.25 39H5.75L9.5 33H14.75V4.9875C14.3671 4.55459 14.1174 4.02029 14.031 3.44885C13.9445 2.87741 14.0249 2.29316 14.2626 1.76634C14.5002 1.23952 14.885 0.792571 15.3706 0.479219C15.8563 0.165868 16.4221 -0.000541065 17 1.32165e-06Z" fill="#0E5E57"/>
+<path id="Vector_2" d="M2 9H32" stroke-width="4" stroke-linecap="round" stroke="#0E5E57"/>
+</g>
+</svg>
+<svg x="3.7516" y="12.0023" width="16.5007" height="17.2504" viewBox="0 0 16.5007 17.2504" fill="none" overflow="visible">
+<g id="left-suspension">
+<path id="Vector" d="M1.50035 15.75L8.25035 1.5L15.0004 15.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0E5E57"/>
+</g>
+</svg>
+<svg x="27.7516" y="12.0023" width="16.5007" height="17.2504" viewBox="0 0 16.5007 17.2504" fill="none" overflow="visible">
+<g id="left-suspension">
+<path id="Vector" d="M1.50035 15.75L8.25035 1.5L15.0004 15.75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="#0E5E57"/>
+</g>
+</svg>
+<svg x="3.7488" y="27.0" width="16.5" height="8.25" viewBox="0 0 16.5 8.25" fill="none" overflow="visible">
+<g id="left-pan">
+<path id="Vector" d="M0 0H16.5C16.5 4.5 13.125 8.25 8.25 8.25C3.375 8.25 0 4.5 0 0Z" fill="#E8891C"/>
+</g>
+</svg>
+<svg x="27.7488" y="27.0" width="16.5" height="8.25" viewBox="0 0 16.5 8.25" fill="none" overflow="visible">
+<g id="left-pan">
+<path id="Vector" d="M0 0H16.5C16.5 4.5 13.125 8.25 8.25 8.25C3.375 8.25 0 4.5 0 0Z" fill="#E8891C"/>
+</g>
+</svg>
+</svg>

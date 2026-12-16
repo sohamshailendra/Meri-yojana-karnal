@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+<!-- ASSEMBLED from Figma layer exports (not a Figma node export); layer contents unmodified -->
+<svg x="2.2512" y="7.5024" width="27.0" height="33.0" viewBox="0 0 27 33" fill="none" overflow="visible">
+<g id="house">
+<path id="Vector" d="M0 12.75L13.5 0L27 12.75L24 15.75L13.5 6L3 15.75L0 12.75Z" fill="#0E5E57"/>
+<path id="Vector_2" d="M3.75 15L13.5 6L23.25 15V33H15.75V21.75H9.75V33H3.75V15Z" fill="#0E5E57"/>
+</g>
+</svg>
+<svg x="21.0" y="23.2512" width="10.5" height="18.0" viewBox="0 0 10.5 18" fill="none" overflow="visible">
+<g id="gas-cylinder">
+<path id="Vector" d="M2.25 0H8.25V5.25H2.25V0ZM3.75 1.5V3.75H6.75V1.5H3.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="#E8891C"/>
+<path id="Vector_2" d="M2.25 4.5H8.25C9.75 5.5 10.5 7 10.5 9V16.5C10.5 17.5 10 18 9 18H1.5C0.5 18 0 17.5 0 16.5V9C0 7 0.75 5.5 2.25 4.5Z" fill="#E8891C"/>
+<path id="Vector_3" d="M2.25 9.75H8.25" stroke-width="2" stroke="#0E5E57"/>
+</g>
+</svg>
+<svg x="33.0" y="21.0" width="12.75" height="20.25" viewBox="0 0 12.75 20.25" fill="none" overflow="visible">
+<g id="grain-sack">
+<path id="Vector" d="M2.25 0L6 1.5L10.5 0L9 6C11.5 9 12.75 12.25 12.75 15.75C12.75 18.75 11.5 20.25 9 20.25H3.75C1.25 20.25 0 18.75 0 15.75C0 12.25 1.25 9 3.75 6L2.25 0Z" fill="#E8891C"/>
+<path id="Vector_2" d="M3.75 6H9" stroke-width="2" stroke-linecap="round" stroke="#0E5E57"/>
+<path id="Vector_3" d="M6.75 17.25V9.75M6.75 13.5L3.75 11.25M6.75 15.75L9.75 13.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0E5E57"/>
+</g>
+</svg>
+</svg>

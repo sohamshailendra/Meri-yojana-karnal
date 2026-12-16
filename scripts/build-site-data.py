@@ -97,6 +97,10 @@ def main():
         if s['id'] in fixes:
             s = dict(s, **fixes[s['id']])
         c = {k: v for k, v in s.items() if k not in DROP}
+        # who runs it, for the badge on each card: S = Haryana, C = Central, CS = shared (centrally sponsored or joint)
+        lv = (s.get('level') or '').strip()
+        if lv:
+            c['lvl'] = 'S' if lv == 'State' else 'C' if lv == 'Central' else 'CS'
         c['need'] = need_of(s, overrides)
         if not c.get('benefit_short'):
             c['benefit_short'] = s.get('benefit') or ''

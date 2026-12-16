@@ -152,6 +152,62 @@ W.vOk = {en:'By your answers, you look eligible. The office makes the final deci
 W.vCheck = {en:'By your answers, you may be eligible. Confirm these:',hi:'आपके जवाबों के अनुसार आप पात्र हो सकते हैं। इनकी पुष्टि करें:'};
 W.vNo = {en:'By your answers, this scheme does not seem to apply to you.',hi:'आपके जवाबों के अनुसार यह योजना आप पर लागू नहीं दिखती।'};
 W.vEvent = {en:'This applies only when one of the situations below happens.',hi:'यह तभी लागू होती है जब नीचे लिखी कोई स्थिति हो।'};
+/* ---------------------------------------------------------------- words for the redesigned screens */
+W.brand = {en:'Meri Yojana',hi:'मेरी योजना'}; W.brandSub = {en:'District Administration, Karnal',hi:'ज़िला प्रशासन, करनाल'};
+W.heroH = {en:'Which government schemes can you get?',hi:'आपको कौन-सी सरकारी योजनाएँ मिल सकती हैं?'};
+W.heroSub = {en:'{n} schemes in District Karnal, from {d} departments. In plain words.',hi:'करनाल ज़िले की {n} योजनाएँ, {d} विभागों से। आसान हिंदी में।'};
+W.searchL = {en:'Search schemes',hi:'योजना खोजें'};
+W.searchPh = {en:'Type a scheme name or a need',hi:'योजना का नाम या ज़रूरत लिखें'};
+W.quiz = {en:'Find your schemes in 2 minutes  →',hi:'2 मिनट में अपनी योजनाएँ जानें  →'};
+W.quizShort = {en:'Check eligibility',hi:'पात्रता जाँचें'};
+W.quizNote = {en:'Up to {n} easy questions · no papers needed',hi:'अधिकतम {n} आसान सवाल · कोई कागज़ नहीं चाहिए'};
+W.needH = {en:'Search by need',hi:'ज़रूरत से खोजें'}; W.needSub = {en:'Tap what you need help with',hi:'जिस चीज़ में मदद चाहिए, उस पर दबाएँ'};
+W.tileN = {en:'{n} schemes →',hi:'{n} योजनाएँ →'}; W.tileGo = {en:'See schemes →',hi:'योजनाएँ देखें →'};
+W.allBtn = {en:'See all {n} schemes',hi:'सभी {n} योजनाएँ देखें'};
+W.whoAre = {en:'Who are you?',hi:'आप कौन हैं?'}; W.whoSub = {en:'Pick one or more',hi:'एक या ज़्यादा चुनें'};
+W.whoGo = {en:'See {n} schemes for them',hi:'इनकी {n} योजनाएँ देखें'};
+W.popH = {en:'Major schemes',hi:'प्रमुख योजनाएँ'};
+W.trust1 = {en:'The information is taken from government websites and departments',hi:'जानकारी सरकारी वेबसाइटों और विभागों से ली गई है'};
+W.trust2 = {en:'Last updated: {d}',hi:'आख़िरी अपडेट: {d}'};
+W.trust3 = {en:'Help with applying: your nearest CSC or Antyodaya Saral Kendra',hi:'आवेदन में मदद: नज़दीकी CSC या अंत्योदय सरल केंद्र'};
+W.navHome = {en:'Home',hi:'होम'}; W.navSearch = {en:'Search',hi:'खोजें'}; W.navMine = {en:'My schemes',hi:'मेरी योजनाएँ'}; W.navHelp = {en:'Help',hi:'मदद'};
+W.lvC = {en:'Central Govt',hi:'केंद्र सरकार'}; W.lvS = {en:'Haryana Govt',hi:'हरियाणा सरकार'};
+W.tagAuto = {en:'Given automatically',hi:'अपने-आप मिलती है'}; W.tagCsc = {en:'Online / CSC',hi:'ऑनलाइन / CSC'};
+W.langTo = {en:'हिंदी में देखें',hi:'Switch to English'};
+W.helpH = {en:'Help',hi:'मदद'};
+W.helpApplyH = {en:'Help with applying',hi:'आवेदन में मदद'};
+W.helpLinksH = {en:'Government websites',hi:'सरकारी वेबसाइटें'};
+W.mineEmpty = {en:'Your list is not made yet. Answer a few easy questions to get the list of schemes that fit you.',hi:'अभी आपकी सूची नहीं बनी है। कुछ आसान सवालों के जवाब दें और अपनी योजनाओं की सूची पाएँ।'};
+W.mineNote = {en:'Your answers stay on this phone. The list is cleared when you close the page.',hi:'आपके जवाब इसी फ़ोन में रहते हैं। पेज बंद करने पर सूची हट जाती है।'};
+W.perM = {en:'a month',hi:'हर महीने'}; W.perY = {en:'a year',hi:'हर साल'};
+W.allCrumb = {en:'All schemes',hi:'सभी योजनाएँ'};
+W.filterBtn = {en:'Filter',hi:'फ़िल्टर'};
+W.sortL = {en:'Order:',hi:'क्रम:'};
+W.sortRel = {en:'Most useful first',hi:'सबसे काम की पहले'}; W.sortName = {en:'By name (A to Z)',hi:'नाम से (अ से ह)'}; W.sortAuto = {en:'Given automatically first',hi:'अपने-आप मिलने वाली पहले'};
+W.clearAll = {en:'Clear all',hi:'सब हटाएँ'};
+W.inNeed = {en:'{n} schemes in {t}',hi:'{t} में {n} योजनाएँ'}; W.nFound = {en:'{n} schemes found',hi:'{n} योजनाएँ मिलीं'}; W.allN = {en:'All {n} schemes',hi:'सभी {n} योजनाएँ'};
+W.moreList = {en:'Show more schemes',hi:'और योजनाएँ दिखाएँ'};
+W.close = {en:'Close ✕',hi:'बंद करें ✕'};
+W.fWhoSub = {en:'You can pick more than one',hi:'एक से ज़्यादा चुन सकते हैं'};
+W.fNeed = {en:'Need',hi:'ज़रूरत'}; W.fGov = {en:'Whose scheme',hi:'किस सरकार की योजना'}; W.fHow = {en:'How you get it',hi:'कैसे मिलती है'}; W.fDept = {en:'Department',hi:'विभाग'};
+W.any = {en:'All',hi:'सभी'}; W.howApply = {en:'You have to apply',hi:'आवेदन करना होगा'};
+W.allDept = {en:'All {n} departments',hi:'सभी {n} विभाग'};
+W.showN = {en:'Show {n} schemes',hi:'{n} योजनाएँ दिखाएँ'};
+W.backTo = {en:'←  Back to schemes for: {t}',hi:'←  {t} की योजनाओं पर वापस'}; W.backMine = {en:'←  Back to my schemes',hi:'←  मेरी योजनाओं पर वापस'};
+W.youGet = {en:'What you get',hi:'आपको क्या मिलेगा'}; W.benFull = {en:'The benefit in full',hi:'पूरा लाभ'};
+W.whoCan = {en:'Who can get it',hi:'कौन ले सकता है'}; W.checkMe2 = {en:'Can I get it? Check',hi:'मैं ले सकता/सकती हूँ? जाँचें'};
+W.howGet2 = {en:'How to get it',hi:'कैसे मिलेगा'};
+W.papers = {en:'Papers needed',hi:'ज़रूरी कागज़'};
+W.whereH = {en:'Where to ask',hi:'कहाँ संपर्क करें'};
+W.mapBtn = {en:'📍 Find on the map',hi:'📍 नक़्शे में खोजें'};
+W.moreInfo = {en:'More information',hi:'और जानकारी'};
+W.faqH = {en:'Frequently asked questions',hi:'अक्सर पूछे जाने वाले सवाल'};
+W.srcH = {en:'Source of this information (government links)',hi:'जानकारी का स्रोत (सरकारी लिंक)'};
+W.fullOff = {en:'The full government text',hi:'पूरा सरकारी विवरण'};
+W.listenB = {en:'🔊 Listen',hi:'🔊 सुनें'}; W.stopB = {en:'■ Stop',hi:'■ रोकें'};
+W.myList = {en:'My list',hi:'मेरी सूची'};
+W.rmF = {en:'Remove: {t}',hi:'हटाएँ: {t}'};
+W.schemeId = {en:'Scheme number',hi:'योजना क्रमांक'};
 var NEED = [
   ['pension', {en:'Pension or monthly money',hi:'पेंशन / हर महीने पैसा'}, 'n-pension'],
   ['study', {en:'Studies and scholarships',hi:'पढ़ाई और छात्रवृत्ति'}, 'n-study'],
@@ -183,6 +239,9 @@ function schemePic(s){
   if (k === 'pension' && !(s.age_min >= 50)) return pic('', PIC_NEED[k]);
   return needPic(k);
 }
+var NEED_SHORT = {pension:{en:'Pension',hi:'पेंशन'}, study:{en:'Studies',hi:'पढ़ाई'}, health:{en:'Treatment',hi:'इलाज'}, house:{en:'House / ration',hi:'घर / राशन'}, farm:{en:'Farming',hi:'खेती'}, loan:{en:'Loan',hi:'लोन'},
+  jobs:{en:'Jobs',hi:'नौकरी'}, event:{en:'Marriage, birth, death',hi:'शादी, जन्म, मृत्यु'}, tools:{en:'Tools',hi:'औज़ार'}, legal:{en:'Legal help',hi:'कानूनी मदद'}, other:{en:'Other',hi:'बाक़ी'}};
+function needShort(k){ return NEED_SHORT[k] ? T(NEED_SHORT[k]) : needName(k); }
 function needName(k){ var o = NEED.filter(function(n){ return n[0] === k; })[0]; return o ? T(o[1]) : T(W.otherSchemes); }
 function hasNeed(s, k){ return (s.need || []).indexOf(k) >= 0; }
 function primaryNeed(x){ return ((x.scheme || x).need || ['other'])[0]; }
@@ -330,6 +389,9 @@ var Q = {
 
 /* ---------------------------------------------------------------- state */
 var st;
+var LAST = null;                                 // the last finished set of answers, kept in memory only, so "My schemes" can reopen the list
+var FIXED = ['start','results','scheme','all','help','mine'];
+function isQuiz(s){ return FIXED.indexOf(s) < 0; }
 function reset(){ st = { screen:'start', ans:{}, draft:null, history:[], skipped:{}, err:'', ticked:{}, more:{} }; }
 reset();
 var KEY = {types:'types',category:'cats',economic:'econ',income:'income',occupation:'occ',service:'service','class':'cls',disability:'dis',event:'events',situation:'situ',residence:'res'};
@@ -360,6 +422,7 @@ function urlFor(){
   if (st.screen === 'results') return '#/results/' + b64({ a: st.ans, h: st.history, k: st.skipped });
   if (st.screen === 'scheme') return '#/scheme/' + encodeURIComponent(st.scheme);
   if (st.screen === 'all') return '#/all';
+  if (st.screen === 'help' || st.screen === 'mine') return '#/' + st.screen;
   return '#/q/' + (st.history.indexOf(st.screen) + 1);
 }
 function remember(replace){
@@ -368,24 +431,31 @@ function remember(replace){
 }
 function restore(snap){
   st = { screen: snap.screen, ans: snap.ans || {}, history: snap.history || [], skipped: snap.skipped || {}, scheme: snap.scheme, filter: snap.filter || null, draft: null, err: '', ticked: {}, more: {} };
-  if (['start','results','scheme','all'].indexOf(st.screen) < 0) st.draft = draftFor(st.screen);
+  if (isQuiz(st.screen)) st.draft = draftFor(st.screen);
 }
 function fromHash(){
-  var h = location.hash, m;
+  var h = location.hash, m, k = st && answered() ? st : (LAST || {});       // answers already given stay with the person as they move about
+  var keep = function(o){ o.ans = k.ans; o.history = k.history; o.skipped = k.skipped; return o; };
   if ((m = /^#\/results\/([\w-]+)$/.exec(h)) && (m = unb64(m[1])) && m.a && m.h) restore({ screen: 'results', ans: m.a, history: m.h, skipped: m.k });
-  else if ((m = /^#\/scheme\/([\w-]+)$/.exec(h))) restore({ screen: 'scheme', scheme: decodeURIComponent(m[1]), ans: st && st.ans, history: st && st.history, skipped: st && st.skipped });
-  else if (h === '#/all') restore({ screen: 'all', ans: st && st.ans, history: st && st.history, skipped: st && st.skipped });
+  else if ((m = /^#\/scheme\/([\w-]+)$/.exec(h))) restore(keep({ screen: 'scheme', scheme: decodeURIComponent(m[1]) }));
+  else if (h === '#/all') restore(keep({ screen: 'all' }));
+  else if (h === '#/help') restore(keep({ screen: 'help' }));
+  else if (h === '#/mine') restore(keep({ screen: LAST ? 'results' : 'mine' }));
+  else if (/^#\/q\/\d+$/.test(h)){ reset(); LAST = null; st.history = ['types']; st.screen = 'types'; st.draft = draftFor('types'); }   // answers are never in the address, so a link to a question starts at the first
   else reset();
 }
 window.addEventListener('popstate', function(e){
-  if (e.state && e.state.st) restore(e.state.st);
+  var fresh = !(e.state && e.state.st);
+  if (!fresh) restore(e.state.st);
   else if (/^#\//.test(location.hash) || !location.hash) fromHash();
   else return;                                         // an in-page anchor such as #elig
-  render(); window.scrollTo(0,0);
+  closeSheet(); render(); if (fresh) remember(true); window.scrollTo(0,0);
+  if (fresh){ var h1 = document.getElementById('qh'); if (h1) h1.focus({preventScroll:true}); }
 });
 function go(q){ st.screen = q; st.draft = draftFor(q); st.err = ''; render(); remember(); window.scrollTo(0,0); var h = document.getElementById('qh'); if (h) h.focus({preventScroll:true}); }
 function commit(){
   var q = st.screen, d = st.draft;
+  if (!S.length){ if (loadError){ st.err = T(W.loadFail); render(); } return; }   // the list is still on its way; the tap is simply not taken yet
   if (q === 'about'){
     if (!d.gender || !d.dis || d.dis === 'yes'){ st.err = T(W.needAnswer); return render(); }
     var a = d.age.trim() === '' ? null : parseInt(d.age, 10);
@@ -439,83 +509,136 @@ function render(){
   document.documentElement.lang = lang;
   document.title = T({en:'Meri Yojana – Karnal',hi:'मेरी योजना – करनाल'});
   document.getElementById('brand-t').textContent = T(W.brand); document.getElementById('brand-s').textContent = T(W.brandSub);
-  document.getElementById('tab-1').textContent = T(W.tab1); document.getElementById('tab-2').textContent = T(W.tab2); document.getElementById('tab-3').textContent = T(W.tab3);
-  document.querySelector('main').className = st.screen === 'start' ? 'home' : '';
-  renderFooter();
-  document.getElementById('l-hi').setAttribute('aria-pressed', lang === 'hi');
-  document.getElementById('l-en').setAttribute('aria-pressed', lang === 'en');
-  document.getElementById('tsize-t').textContent = ' ' + T(W.tsize);
-  var s = st.screen;
-  app.innerHTML = '<div class="screen'+(s === 'start' ? '' : ' wrap')+'">'+(s === 'start' ? renderStart() : s === 'results' ? renderResults() : s === 'scheme' ? renderScheme() : s === 'all' ? renderAll() : renderQ(s))+'</div>';
-  renderBar(); wire(); headerHeight();
+  document.getElementById('tsize-t').textContent = T(W.tsize);
+  var lb = document.getElementById('lang'); lb.setAttribute('title', T(W.langTo));
+  lb.querySelectorAll('span').forEach(function(x){ x.className = x.getAttribute('lang') === lang ? 'on' : ''; });
+  var s = st.screen, quiz = isQuiz(s);
+  if (s === 'results') LAST = { ans: st.ans, history: st.history, skipped: st.skipped };
+  document.body.className = quiz ? 'quiz' : 's-' + s;
+  var R = { start: renderStart, results: renderResults, scheme: renderScheme, all: renderAll, help: renderHelp, mine: renderMine };
+  app.innerHTML = '<div class="screen '+(quiz ? 'q' : s)+'">'+(quiz ? renderQ(s) : R[s]())+'</div>';
+  renderNav(); renderFooter(); renderBar(); wire(); headerHeight();
 }
 /* The sticky search on All schemes sits just under the sticky header, whatever height the header has. */
 function headerHeight(){ var hd = document.querySelector('header.top'); if (hd) document.documentElement.style.setProperty('--hdr', hd.offsetHeight + 'px'); }
-window.addEventListener('resize', headerHeight);
 function sectorList(){ var out = []; S.forEach(function(x){ if (out.indexOf(x.sector) < 0) out.push(x.sector); }); return out.sort(); }
-function countFor(types){ return S.filter(function(x){ return types.indexOf(x.btype) >= 0; }).length; }
-var WHO = [['Student','art-student','qsStudent','qsStudentS',['Student']],['Farmer','art-farmer','qsFarmer','qsFarmerS',['Farmer']],['Worker','art-worker','qsWorker','qsWorkerS',['Worker']],
-  ['Enterprise','art-business','qsEnt','qsEntS',['Enterprise']],['','art-family','qsSelf','qsSelfS',SELF_TYPES]];
-function menuWho(){
-  return WHO.map(function(w, i){ return '<li data-reveal data-i="'+i+'"><button type="button" data-start="'+w[0]+'"><span class="art" aria-hidden="true"><svg><use href="#'+w[1]+'"/></svg></span>'+
-    '<span class="name"><span>'+esc(T(W[w[2]]))+'</span><span class="n">'+(S.length ? esc(fill(T(W.nSchemes), {n: countFor(w[4])})) : '')+'</span></span>'+
-    '<span class="desc">'+esc(T(W[w[3]]))+'</span></button></li>'; }).join('');
+/* ---------------------------------------------------------------- redesigned shell: icons, cards, home
+   Icons and the hero picture are the SVG files exported from the Figma file (public/img/ui). */
+/* One-colour interface icons are drawn as masks, so they take the colour of the text beside them. */
+var MASKED = {'ui-search':1, 'ui-chevron-right':1, 'ui-nav-home':1, 'ui-nav-search':1, 'ui-nav-mine':1, 'ui-nav-help':1};
+function ico(name, size){ size = size || 24; return MASKED[name] ? '<span class="mi '+name+'" aria-hidden="true"></span>' : '<img class="ico" src="img/ui/'+name+'.svg" alt="" width="'+size+'" height="'+size+'">'; }
+var NEED_ICON = {pension:'icon-pension', study:'icon-study', health:'icon-health', house:'icon-home-ration', farm:'icon-farm', loan:'icon-loan-business', jobs:'icon-jobs', event:'icon-life-events', tools:'icon-tools', legal:'icon-legal', other:'icon-other'};
+var NEED_TILE = {pension:{en:'Pension / monthly money',hi:'पेंशन / हर महीने पैसा'}, study:{en:'Studies / scholarships',hi:'पढ़ाई / छात्रवृत्ति'}, health:{en:'Treatment / health',hi:'इलाज / स्वास्थ्य'},
+  house:{en:'House / ration',hi:'घर / राशन'}, farm:{en:'Farming / animals',hi:'खेती / पशुपालन'}, loan:{en:'Loan / own business',hi:'लोन / अपना काम'}, jobs:{en:'Jobs / skills',hi:'नौकरी / कौशल'},
+  event:{en:'Marriage, birth, death',hi:'शादी, जन्म, मृत्यु'}, tools:{en:'Tools / aids',hi:'औज़ार / उपकरण'}, legal:{en:'Legal help',hi:'कानूनी मदद'}, other:{en:'Other schemes',hi:'बाक़ी योजनाएँ'}};
+function needCount(k){ return S.filter(function(s){ return hasNeed(s, k); }).length; }
+function needTiles(){
+  return NEED.map(function(n){
+    return '<li><button type="button" class="tile" data-need="'+n[0]+'">'+ico(NEED_ICON[n[0]], 40)+'<span class="nm">'+esc(T(NEED_TILE[n[0]] || n[1]))+'</span>'+
+      '<span class="n">'+esc(S.length ? fill(T(W.tileN), {n: needCount(n[0])}) : T(W.tileGo))+'</span></button></li>'; }).join('');
 }
-function needTiles(reveal){
-  return NEED.map(function(n, i){ var c = S.filter(function(s){ return hasNeed(s, n[0]); }).length;
-    return '<li'+(reveal ? ' data-reveal data-i="'+(i % 8)+'"' : '')+'><button type="button" data-need="'+n[0]+'"><span class="art" aria-hidden="true"><svg><use href="#'+n[2]+'"/></svg></span>'+
-      '<span class="nm">'+esc(T(n[1]))+'</span><span class="n">'+(S.length ? c : '')+'</span></button></li>'; }).join('');
+/* "Who are you?": each chip is a plain test on the scheme record. Picking several shows schemes for any of them. */
+function occHas(s, list){ return (s.occ || []).some(function(o){ return list.indexOf(o) >= 0; }); }
+var PERSONA = [
+  ['farmer', {en:'Farmer',hi:'किसान'}, function(s){ return s.btype === 'Farmer' || occHas(s, ['farmer','livestock','fish','dairy_coop','tree_owner']); }],
+  ['student', {en:'Student',hi:'विद्यार्थी'}, function(s){ return s.btype === 'Student'; }],
+  ['woman', {en:'Woman',hi:'महिला'}, function(s){ return s.gender === 'F'; }],
+  ['senior', {en:'Senior (60+)',hi:'बुज़ुर्ग (60+)'}, function(s){ return s.age_min >= 60; }],
+  ['disabled', {en:'Person with disability',hi:'दिव्यांग'}, function(s){ return s.dis_min != null || /disab|divyang|handicap/i.test(s.name); }],
+  ['worker', {en:'Worker',hi:'मज़दूर'}, function(s){ return s.btype === 'Worker' || occHas(s, ['bocw','hlwb','unorganised','safai']); }],
+  ['jobseeker', {en:'Looking for work',hi:'नौकरी ढूँढ रहे'}, function(s){ return occHas(s, ['jobseeker']) || (s.special || []).indexOf('unemployed') >= 0 || primaryNeed(s) === 'jobs'; }]
+];
+function personaName(k){ var p = PERSONA.filter(function(x){ return x[0] === k; })[0]; return p ? T(p[1]) : k; }
+function fitsWho(s, who){ return !who || !who.length || PERSONA.some(function(p){ return who.indexOf(p[0]) >= 0 && p[2](s); }); }
+function whoChips(who){ return PERSONA.map(function(p){ return '<button type="button" class="chip" data-who="'+p[0]+'" aria-pressed="'+(who.indexOf(p[0]) >= 0 ? 'true' : 'false')+'">'+esc(T(p[1]))+'</button>'; }).join(''); }
+function whoGo(who){
+  if (!who.length || !S.length) return '';
+  var n = S.filter(function(s){ return fitsWho(s, who); }).length;
+  return '<button type="button" class="btn brand wide" id="b-who">'+esc(fill(T(W.whoGo), {n: n}))+'</button>';
 }
-/* Departments, largest first: the second way in, for those who know which office runs a scheme. */
-function deptList(){
-  var c = {}; S.forEach(function(x){ c[x.sector] = (c[x.sector] || 0) + 1; });
-  return sectorList().sort(function(a, b){ return c[b] - c[a] || (sectorName(a) < sectorName(b) ? -1 : 1); }).map(function(k){
-    return '<li><button type="button" data-sector="'+esc(k)+'"><span>'+esc(sectorName(k))+'</span><span class="n">'+c[k]+'</span></button></li>'; }).join('');
+/* Who runs the scheme and how it reaches a person: the two tags on every card. A shared scheme carries both badges. */
+function lvlBadges(s){
+  return (s.lvl === 'C' || s.lvl === 'CS' ? '<span class="badge c">'+esc(T(W.lvC))+'</span>' : '') + (s.lvl === 'S' || s.lvl === 'CS' ? '<span class="badge s">'+esc(T(W.lvS))+'</span>' : '');
 }
-function accordion(){
-  return [['s1','s1h','s1p','art-phone'],['s2','s2h','s2p','art-list'],['s3','s3h','s3p','art-counter']].map(function(x, i){
-    return '<button type="button" class="stage '+x[0]+(i === 0 ? ' open' : '')+'" data-reveal data-i="'+i+'" aria-expanded="'+(i === 0)+'"><span class="nm">'+esc(T(W[x[1]]))+'</span><span class="tx">'+esc(T(W[x[2]]))+'</span><svg class="art" aria-hidden="true"><use href="#'+x[3]+'"/></svg></button>'; }).join('');
+function howTag(s){ var k = howOf(s); return k ? '<span class="tag">'+esc(T(k === 'auto' ? W.tagAuto : W.tagCsc))+'</span>' : ''; }
+/* One money format on every card: "₹3,200 हर महीने". A line that starts with an amount and its period is cut to
+   just that; anywhere else the amount is kept in its sentence and only the wording of the period is made the same.
+   Nothing is worked out or converted: the figures are the record's own. */
+var AMT = '₹[\\d,]+(?:\\.\\d+)?(?:\\s*(?:लाख|करोड़|हज़ार|हजार|lakh|crore|thousand))?';
+var RX_M = '(?:प्रति\\s*माह|प्रतिमाह|प्रति\\s*महीना|प्रति\\s*महीने|हर\\s*महीने|हर\\s*माह|\\/\\s*माह|\\/\\s*महीना|per\\s+month|a\\s+month|every\\s+month|p\\.m\\.|\\/\\s*month|\\/\\s*mo\\b)';
+var RX_Y = '(?:प्रति\\s*वर्ष|प्रतिवर्ष|प्रति\\s*साल|हर\\s*साल|हर\\s*वर्ष|\\/\\s*वर्ष|\\/\\s*साल|per\\s+year|per\\s+annum|a\\s+year|every\\s+year|p\\.a\\.|\\/\\s*year|\\/\\s*yr\\b)';
+function rupees(t){
+  return t.replace(/(^|[^A-Za-zऀ-ॿ])(?:Rs\.?|INR|रु\.?|रुपये)\s*(\d[\d,]*)/g, function(_, pre, n){
+    var v = Number(n.replace(/,/g, '')); return pre + '₹' + (isFinite(v) ? v.toLocaleString('en-IN') : n); }).replace(/₹\s+(?=\d)/g, '₹');
 }
+function moneyLine(s){
+  var t = rupees(benefitLine(s).replace(/[\s,;(]*(?:या|or|और|and)?\s*(?:Rs\.?|INR|रु\.?|₹)\s*…$/, '…')), M = T(W.perM), Y = T(W.perY);
+  var m = new RegExp('^(' + AMT + ')\\s*(?:(' + RX_M + ')|(' + RX_Y + '))\\s*(.*)$', 'i').exec(t);
+  if (m && (!m[4] || /^[(।.;]/.test(m[4]))) return m[1] + ' ' + (m[2] ? M : Y);
+  return t.replace(new RegExp('(' + AMT + ')\\s*' + RX_M, 'gi'), function(_, a){ return a + ' ' + M; })
+          .replace(new RegExp('(' + AMT + ')\\s*' + RX_Y, 'gi'), function(_, a){ return a + ' ' + Y; });
+}
+function shortName(s){ return lang === 'hi' && s.name_hi ? s.name_hi : splitName(s.name).head; }
+function scard(s, extra){
+  var tags = lvlBadges(s) + howTag(s), ben = s.benefit_short ? moneyLine(s) : '';
+  return '<a class="scard" href="#/scheme/'+esc(s.id)+'" id="s-'+esc(s.id)+'"><span class="body">'+(tags ? '<span class="tags">'+tags+'</span>' : '')+
+    '<b class="t">'+esc(shortName(s))+'</b>'+(ben ? '<span class="ben">'+esc(ben)+'</span>' : '')+
+    '<span class="dept">'+esc(H(s.dept))+'</span>'+(extra || '')+'</span>'+ico('ui-chevron-right')+'</a>';
+}
+function byId(id){ return S.filter(function(x){ return x.id === id; })[0]; }
+/* Three well-known schemes on the home page. The site records no visits, so this is a fixed, named list. */
+var MAJOR = ['SEWA-001', 'AGR-010', 'HLTH-005'];
 function noticeLine(){
   var m = DATA.meta, h = '';
   if (updatedSince && m.built) h += '<span class="updated">'+esc(fill(T(W.updated), {d: m.built.split(' ')[0]}))+'</span>';
   if (loadError) h += '<span class="err" role="alert">'+esc(T(W.loadFail))+'</span>';
   return h;
 }
+function quizLink(cls, label){ return '<a class="btn '+cls+'" href="#/q/1" data-quiz>'+esc(T(label || W.quiz))+'</a>'; }
 function renderStart(){
-  var m = DATA.meta, ready = S.length > 0, built = m.built ? m.built.split(' ')[0] : '03-12-2026', nd = ready ? sectorList().length : 23;
-  var h = '<section class="masthead-wrap"><div class="band" aria-hidden="true">'+
-    '<div class="cell c1 tall"></div><div class="cell art span2"><img src="img/pension.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c2"></div><div class="cell art"><img src="img/farm.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c3 hide-sm"></div>'+
-    '<div class="cell art"><img src="img/study.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c4"></div><div class="cell art"><img src="img/house.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c2 hide-sm"></div><div class="cell c3 hide-sm"></div></div>'+
-    '<div class="masthead"><div class="tt"><h1 class="lines" id="title"><span class="line"><span data-line>'+esc(T(W.title1))+'</span></span><span class="line"><span data-line>'+esc(T(W.title2))+'</span></span></h1>'+
-    '</div><p class="standfirst" data-load>'+esc(T(W.standfirst))+'</p><div class="cta"><button type="button" class="btn accent" id="b-next" data-load'+(ready ? '' : ' disabled')+'>'+esc(T(ready ? W.start : W.loading))+'</button><a class="link" href="#/all" id="b-all">'+esc(T(W.browseSee))+'</a></div></div></section>';
-  h += '<section class="chapter who"><div class="menu-h" data-reveal><h2>'+esc(T(W.whoH))+'</h2><span class="count" id="who-n">'+(ready ? esc(fill(T(W.nSchemes), {n: S.length})) : '')+'</span></div><ul class="menu" id="menu-who">'+menuWho()+'</ul>'+
-    '<div class="menu-h menu-h2" data-reveal id="needs-h"><h2>'+esc(T(W.needH))+'</h2><a class="link count" href="#/all" id="b-all2">'+esc(T(W.browseSee))+'</a></div><ul class="needs" id="menu-needs">'+needTiles(true)+'</ul></section>';
-  h += '<section class="chapter how" id="how"><div class="intro"><h2 data-reveal>'+esc(T(W.homeHowH))+'</h2><p data-reveal data-i="1">'+esc(T(W.howL))+'</p></div><div class="acc" id="acc">'+accordion()+'</div></section>';
-  h += '<section class="chapter count-chapter"><h2 data-reveal>'+esc(T(W.countH))+'</h2><div><p class="figure"><span id="fig" data-count>'+(m.schemes || 398)+'</span></p><p class="caption" id="fig-cap" data-reveal data-i="2">'+esc(fill(T(W.countCap), {d: nd, b: built}))+'</p></div><p class="source" id="notice">'+noticeLine()+'</p></section>';
-  h += '<section class="about-wrap"><div class="panel" id="panel"><h2 data-reveal>'+esc(T(W.aboutH))+'</h2><div class="blocks" id="blocks">'+blocks()+'</div><div class="emblem"><img src="emblem.png" alt="" width="120" height="150" loading="lazy"></div></div></section>';
+  var m = DATA.meta, ready = S.length > 0, built = m.built ? m.built.split(' ')[0] : '03-12-2026', who = st.who || (st.who = []);
+  var h = '<section class="hero"><h1 id="qh" tabindex="-1">'+esc(T(W.heroH))+'</h1>'+
+    '<p class="sub">'+esc(fill(T(W.heroSub), {n: ready ? S.length : (m.schemes || 398), d: ready ? sectorList().length : 23}))+'</p>'+
+    '<form class="hsearch" id="hsearch" role="search" action="#/all"><label for="hq">'+esc(T(W.searchL))+'</label>'+
+    '<div class="sbar">'+ico('ui-search')+'<input id="hq" type="search" placeholder="'+esc(T(W.searchPh))+'" autocomplete="off" enterkeyhint="search"></div></form>'+
+    '<a class="btn primary wide" href="#/q/1" id="b-quiz" data-quiz>'+esc(T(W.quiz))+'</a>'+'<p class="note">'+esc(fill(T(W.quizNote), {n: E.MAX_SCREENS}))+'</p>'+
+    '<img class="hero-art" src="img/ui/hero.svg" alt="" width="358" height="224"></section>';
+  var notice = noticeLine(); if (notice) h += '<p class="notice" id="notice">'+notice+'</p>';
+  h += '<section class="sect"><h2>'+esc(T(W.needH))+'</h2><p class="small">'+esc(T(W.needSub))+'</p><ul class="tiles" id="menu-needs">'+needTiles()+'</ul>'+
+    '<a class="btn wide" href="#/all" id="b-all">'+esc(fill(T(W.allBtn), {n: ready ? S.length : (m.schemes || 398)}))+'</a></section>';
+  h += '<div class="duo"><section class="sect"><h2>'+esc(T(W.whoAre))+'</h2><p class="small">'+esc(T(W.whoSub))+'</p><div class="chips" id="who">'+whoChips(who)+'</div><div id="who-go">'+whoGo(who)+'</div></section>';
+  if (ready) h += '<section class="sect"><h2>'+esc(T(W.popH))+'</h2><div class="cards">'+MAJOR.map(byId).filter(Boolean).map(function(s){ return scard(s); }).join('')+'</div></section>';
+  h += '</div><section class="trust"><p><b>'+esc(T(W.trust1))+'</b></p><p>'+esc(fill(T(W.trust2), {d: built}))+'</p><p>'+esc(T(W.trust3))+'</p></section>';
   return h;
 }
-function blocks(){
-  return '<div data-reveal data-i="0"><h3>'+esc(T(W.a1h))+'</h3><p>'+esc(T(W.a1p))+'</p></div><div data-reveal data-i="1"><h3>'+esc(T(W.a2h))+'</h3><p>'+esc(T(W.a2p))+'</p></div><div data-reveal data-i="2"><button type="button" class="btn accent" id="b-start2">'+esc(T(W.start))+'</button></div>';
+/* Help: how the site works, where to get help with a form, and what the site does with answers (nothing). */
+function renderHelp(){
+  var h = '<h1 class="pg" id="qh" tabindex="-1">'+esc(T(W.helpH))+'</h1>';
+  h += '<section class="panel"><h2>'+esc(T(W.homeHowH))+'</h2><p>'+esc(T(W.howL))+'</p><ol class="steps">'+
+    [['s1h','s1p'],['s2h','s2p'],['s3h','s3p']].map(function(x){ return '<li><b>'+esc(T(W[x[0]]))+'</b><span>'+esc(T(W[x[1]]))+'</span></li>'; }).join('')+'</ol>'+quizLink('primary wide')+'</section>';
+  h += '<section class="panel"><h2>'+esc(T(W.helpApplyH))+'</h2><p>'+esc(T(W.stepOnlineNoLink))+'</p><p><a class="xlink" href="https://saralharyana.gov.in" target="_blank" rel="noopener">saralharyana.gov.in ↗</a></p></section>';
+  h += '<section class="panel"><h2>'+esc(T(W.aboutH))+'</h2><h3>'+esc(T(W.a1h))+'</h3><p>'+esc(T(W.a1p))+'</p><h3>'+esc(T(W.a2h))+'</h3><p>'+esc(T(W.a2p))+'</p></section>';
+  h += '<section class="panel"><h2>'+esc(T(W.helpLinksH))+'</h2><ul class="xlinks"><li><a class="xlink" href="https://haryana.gov.in" target="_blank" rel="noopener">haryana.gov.in ↗</a></li>'+
+    '<li><a class="xlink" href="https://india.gov.in" target="_blank" rel="noopener">india.gov.in ↗</a></li><li><a class="xlink" href="https://www.myscheme.gov.in" target="_blank" rel="noopener">myscheme.gov.in ↗</a></li></ul></section>';
+  return h + '<p class="foot">'+esc(T(W.foot))+(DATA.meta.built ? '<br>'+esc(fill(T(W.dataLine), {d: DATA.meta.built.split(' ')[0], n: DATA.meta.schemes})) : '')+'</p>';
+}
+/* "My schemes" before the questions have been answered. */
+function renderMine(){
+  return '<h1 class="pg" id="qh" tabindex="-1">'+esc(T(W.navMine))+'</h1><section class="panel"><p>'+esc(T(W.mineEmpty))+'</p>'+quizLink('primary wide')+'<p class="small">'+esc(T(W.mineNote))+'</p></section>';
 }
 function renderFooter(){
-  var q = ['start','results','scheme','all'].indexOf(st.screen) < 0;
-  document.getElementById('ftr').className = 'site' + (st.screen === 'start' ? '' : ' compact') + (q ? ' away' : '');
-  document.getElementById('ftr').innerHTML = '<div class="tile t-say"><p>'+esc(T(W.ftSay))+'</p><small>'+esc(T(W.ftLegal))+'</small></div>'+
-    '<div class="tile t-nav"><ul><li><a class="link" href="#/">'+esc(T(W.start))+'</a></li><li><a class="link" href="#/all">'+esc(T(W.browse))+'</a></li><li><a class="link" href="https://haryana.gov.in" target="_blank" rel="noopener">haryana.gov.in</a></li><li><a class="link" href="https://india.gov.in" target="_blank" rel="noopener">india.gov.in</a></li></ul></div>'+
-    '<div class="tile t-time"><span>'+esc(T(W.ftCity))+'</span><span><b id="clock"></b>'+esc(T(W.ftTime))+'</span></div>'+
-    '<div class="tile t-mail"><span>'+esc(T(W.ftPortal))+'</span><a class="link" href="https://saralharyana.gov.in" target="_blank" rel="noopener">saralharyana.<wbr>gov.in</a></div>'+
-    '<div class="tile t-mark" aria-hidden="true">'+esc(T(W.brand).split(' – ')[0])+'</div>'+
-    '<a class="tile t-go" href="#/" id="b-go"><span>'+esc(T(W.ftGo))+'</span><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 28h38M30 12l16 16-16 16" fill="none" stroke="currentColor" stroke-width="4"/></svg></a>';
-  clock();
+  document.getElementById('ftr').innerHTML = '<div class="in"><p>'+esc(T(W.ftLegal))+'</p><ul><li><a href="#/help">'+esc(T(W.navHelp))+'</a></li>'+
+    '<li><a href="https://saralharyana.gov.in" target="_blank" rel="noopener">saralharyana.gov.in</a></li><li><a href="https://haryana.gov.in" target="_blank" rel="noopener">haryana.gov.in</a></li>'+
+    '<li><a href="https://india.gov.in" target="_blank" rel="noopener">india.gov.in</a></li></ul></div>';
 }
-function clock(){
-  var el = document.getElementById('clock'); if (!el) return;
-  try { el.textContent = new Date().toLocaleTimeString(lang === 'hi' ? 'hi-IN' : 'en-IN', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit' }); } catch (e) { el.textContent = ''; }
+/* Bottom navigation on phones; the same four places as tabs in the header on wide screens. */
+var NAV = [['#/', 'navHome', 'ui-nav-home', ['start']], ['#/all', 'navSearch', 'ui-nav-search', ['all', 'scheme']], ['#/mine', 'navMine', 'ui-nav-mine', ['results', 'mine']], ['#/help', 'navHelp', 'ui-nav-help', ['help']]];
+function renderNav(){
+  var s = st.screen;
+  document.getElementById('bnav').innerHTML = NAV.map(function(n){ var on = n[3].indexOf(s) >= 0;
+    return '<a class="navi" href="'+n[0]+'"'+(on ? ' aria-current="page"' : '')+'>'+ico(n[2])+'<span>'+esc(T(W[n[1]]))+'</span></a>'; }).join('');
+  document.getElementById('tabs').innerHTML = NAV.map(function(n){ return '<a href="'+n[0]+'"'+(n[3].indexOf(s) >= 0 ? ' aria-current="page"' : '')+'>'+esc(T(n[1] === 'navSearch' ? W.allCrumb : W[n[1]]))+'</a>'; }).join('');
 }
-setInterval(clock, 30000);
-/* Long option screens show the commonest answers first; the rest open with one tap. Anything already ticked stays visible. */
 var COMMON = { occupation:['farmer','bocw','unorganised','livestock','jobseeker','entrepreneur'],
   situation:['widow','unemployed','child_care','widower','family_planning','victim'] };
 function folded(q, opts, isOn){
@@ -579,14 +702,15 @@ function renderQ(q){
    The button reads the question and its options, or the card's title, benefit and next step. */
 var canSpeak = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 var SPK = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+function sayText(btn, on){ return btn.id === 'b-say' ? esc(T(on ? W.stopB : W.listenB)) : SPK+' '+esc(T(on ? W.stopListen : W.listen)); }
 function sayBtn(){ return canSpeak ? '<button type="button" class="say" aria-pressed="false">'+SPK+' '+esc(T(W.listen))+'</button>' : ''; }
 function voiceFor(){
   var want = lang === 'hi' ? /^hi/i : /^en[-_]in/i, vs = speechSynthesis.getVoices();
   return vs.filter(function(v){ return want.test(v.lang); })[0] || (lang === 'en' ? vs.filter(function(v){ return /^en/i.test(v.lang); })[0] : null);
 }
 function textToSay(btn){
-  var sp = btn.closest('.sp');
-  if (sp){ return [sp.querySelector('.sp-t'), sp.querySelector('.ben'), sp.querySelector('.verdict'), sp.querySelector('.conds'), sp.querySelector('.next'),
+  var sp = btn.closest('.sp') || (btn.id === 'b-say' && app.querySelector('.sp'));
+  if (sp){ return [sp.querySelector('.sp-t'), sp.querySelector('.amt'), sp.querySelector('.verdict'), sp.querySelector('.conds'), sp.querySelector('.steps'),
     sp.querySelector('.doclist') ? { textContent: T(W.docsH) + ': ' + sp.querySelector('.doclist').textContent } : null]
     .filter(Boolean).map(function(e){ return e.textContent; }).join('. '); }
   var card = btn.closest('.card');
@@ -603,9 +727,9 @@ function speak(btn){
   speechSynthesis.cancel();
   var u = new SpeechSynthesisUtterance(textToSay(btn).replace(/\s+/g, ' ').slice(0, 1500));
   u.lang = lang === 'hi' ? 'hi-IN' : 'en-IN'; if (v) u.voice = v; u.rate = 0.9;
-  app.querySelectorAll('.say').forEach(function(b){ b.setAttribute('aria-pressed', 'false'); b.innerHTML = SPK+' '+esc(T(W.listen)); });
-  btn.setAttribute('aria-pressed', 'true'); btn.innerHTML = SPK+' '+esc(T(W.stopListen));
-  u.onend = u.onerror = function(){ btn.setAttribute('aria-pressed', 'false'); btn.innerHTML = SPK+' '+esc(T(W.listen)); };
+  document.querySelectorAll('#app .say, #actbar .say').forEach(function(b){ b.setAttribute('aria-pressed', 'false'); b.innerHTML = sayText(b, false); });
+  btn.setAttribute('aria-pressed', 'true'); btn.innerHTML = sayText(btn, true);
+  u.onend = u.onerror = function(){ btn.setAttribute('aria-pressed', 'false'); btn.innerHTML = sayText(btn, false); };
   try { speechSynthesis.speak(u); } catch (e) { u.onend(); }
 }
 function sectorName(sec){ return lang === 'hi' && SECTOR[sec] ? SECTOR[sec] : sec; }
@@ -627,8 +751,9 @@ function benefitLine(s){
 /* One plain next step from the recorded mode, link and nodal officer. Nothing here is invented:
    the mode decides the wording, the link and the office come from the record. */
 function host(u){ var m = /^https?:\/\/(?:www\.)?([^\/?#]+)/i.exec(u || ''); return m ? m[1] : u; }
-function nextStep(s){
-  var m = s.mode || '', h = '<div class="next"><b>'+esc(T(W.stepH))+'</b>';
+function nextStep(s){ return '<div class="next"><b>'+esc(T(W.stepH))+'</b>'+stepOne(s)+'</div>'; }
+function stepOne(s){
+  var m = s.mode || '', h = '';
   if (/pro-active/i.test(m)) h += esc(T(W.stepAuto)) + ' ' + esc(H(s.nodal));
   else if (/bank|post office/i.test(m) && !/online/i.test(m)) h += esc(T(W.stepBank)) + (s.link ? '<br><a class="go" href="'+esc(s.link)+'" target="_blank" rel="noopener"><span class="host">'+esc(host(s.link))+'</span></a>' : '');
   else if (/online|portal|app|saral|udid|mfmb|tracking/i.test(m)){
@@ -638,7 +763,7 @@ function nextStep(s){
   }
   else if (/school|institutional|mis|cluster|hsrlm|test/i.test(m)) h += esc(T(W.stepSchool)) + ' ' + esc(H(s.nodal));
   else h += esc(T(W.stepOffice)) + ' ' + esc(H(s.nodal));
-  return h + '</div>';
+  return h;
 }
 /* "Verified online Dec-2026": the month comes from the date in the sheet's verification column. */
 var TIER = {1:{en:"Deputy Commissioner's establishment (DC / ADC / SDM / CEO DRDA / DDPO / DRO)",hi:'उपायुक्त कार्यालय (DC / ADC / SDM / CEO DRDA / DDPO / DRO)'},
@@ -654,10 +779,11 @@ function nameOf(s){ return lang === 'hi' && s.name_hi ? s.name_hi : s.name; }
 function card(x, kind){
   var s = x.scheme, ev = x.ev, en = splitName(s.name);
   var title = lang === 'hi' ? s.name_hi : en.head, alt = lang === 'hi' ? en.head + (en.tail ? ' – ' + en.tail : '') : (en.tail ? en.tail : s.name_hi);
-  var h = '<article class="card '+kind+'" id="s-'+esc(s.id)+'">';
+  var h = '<article class="card '+kind+'" id="s-'+esc(s.id)+'">', tags = lvlBadges(s) + howTag(s);
+  if (tags) h += '<p class="tags">'+tags+'</p>';
   h += '<h4 class="ttl">'+esc(title)+'</h4>'+(alt?'<p class="alt" lang="'+(lang === 'hi' ? 'en' : 'hi')+'">'+esc(alt)+'</p>':'');
   h += '<span class="stamp'+(s.verified?'':' pending')+'">'+esc(s.verified ? verifiedText(s) : T(W.pending))+'</span>';
-  if (s.benefit_short) h += '<p class="ben">'+esc(benefitLine(s))+'</p>';
+  if (s.benefit_short) h += '<p class="ben">'+esc(moneyLine(s))+'</p>';
   if (s.note) h += '<p class="note">'+esc(lang === 'hi' && s.note_hi ? s.note_hi : H(s.note))+'</p>';
   else if (/window closed|dormant/i.test(s.verif_raw || '')) h += '<p class="note">'+esc(T(W.closedNow))+'</p>';
   h += sayBtn();
@@ -770,8 +896,7 @@ function searchSchemes(q, f){
   return index().filter(function(e){
     if (f.sector && e.s.sector !== f.sector) return false;
     if (need && !hasNeed(e.s, need)) return false;
-    if (f.btype && (f.btype === 'Self' ? SELF_TYPES.indexOf(e.s.btype) < 0 : e.s.btype !== f.btype)) return false;
-    if (f.how && howOf(e.s) !== f.how) return false;
+    if (!fitsWho(e.s, f.who) || !fitsLvl(e.s, f.lvl) || !fitsHow(e.s, f.how)) return false;
     return toks.every(function(t){ return e.t.indexOf(t.length <= 2 ? ' ' + t + ' ' : ' ' + t) >= 0; });   // word prefix; whole word when short
   }).map(function(e, i){ return { s: e.s, r: toks.length ? named(e) : 0, p: need && primaryNeed(e.s) !== need ? 1 : 0, i: i }; })
     .sort(function(a, b){ return a.r - b.r || a.p - b.p || a.i - b.i; })   // name matches first; then schemes mainly about the need picked
@@ -781,71 +906,144 @@ function searchSchemes(q, f){
    per need, then a way in by department. Typing or picking gives one flat list, with chips for who it is for and
    how it is reached (online or at a CSC, or given automatically). Typing redraws only the list, so the phone
    keyboard stays open. */
-var FOR = [['', 'allFor'], ['Student', {en:'Students',hi:'विद्यार्थी'}], ['Farmer', {en:'Farmers',hi:'किसान'}], ['Worker', {en:'Workers',hi:'श्रमिक'}],
-  ['Enterprise', {en:'Business',hi:'व्यवसाय'}], ['Self', 'qsSelf']];
-function allRow(s, withSector){
-  return '<li><a href="#/scheme/'+esc(s.id)+'"><b>'+esc(lang === 'hi' ? s.name_hi : splitName(s.name).head)+'</b>'+
-    '<small>'+esc(benefitLine(s))+'</small>'+(withSector ? '<span class="sec-t">'+esc(sectorName(s.sector))+'</span>' : '')+'</a></li>';
+/* ---------------------------------------------------------------- list of schemes: search, filter sheet, sort
+   One flat list of scheme cards. Search is a labelled box; every other narrowing lives in a bottom sheet
+   (who, need, which government, how it is reached, department). What is picked shows as chips with ✕ above the list.
+   Typing redraws only the list, so the phone keyboard stays open. */
+function newFilter(o){ var f = { q: '', who: [], need: '', lvl: '', how: '', sector: '', sort: '', shown: 20, showOut: false }, k; for (k in (o || {})) f[k] = o[k]; return f; }
+function activeCount(f){ return f.who.length + (f.need ? 1 : 0) + (f.lvl ? 1 : 0) + (f.how ? 1 : 0) + (f.sector ? 1 : 0); }
+function fitsLvl(s, v){ return !v || s.lvl === v || s.lvl === 'CS'; }                       // a shared scheme belongs to both lists
+function fitsHow(s, v){ return !v || (v === 'auto') === (howOf(s) === 'auto'); }
+var FIRST = { pension: 'SEWA-001' };                                                       // the old-age allowance leads the pension list
+function sortHits(hits, f){
+  if (f.sort === 'name'){ var c = lang === 'hi' ? 'hi' : 'en'; return hits.slice().sort(function(a, b){ return shortName(a).localeCompare(shortName(b), c); }); }
+  if (f.sort === 'auto') return hits.filter(function(s){ return howOf(s) === 'auto'; }).concat(hits.filter(function(s){ return howOf(s) !== 'auto'; }));
+  var top = !f.q.trim() && FIRST[f.need];
+  if (top && hits.some(function(s){ return s.id === top; })) return hits.filter(function(s){ return s.id === top; }).concat(hits.filter(function(s){ return s.id !== top; }));
+  return hits;
 }
-function chip(attr, label, on){ return '<button type="button" class="chip" '+attr+' aria-pressed="'+(on ? 'true' : 'false')+'">'+esc(label)+'</button>'; }
-function browseHome(){
-  return '<h2 class="sec first">'+esc(T(W.needH))+'</h2><ul class="needs">'+needTiles(false)+'</ul>'+
-    '<button type="button" class="btn quiet allbtn" data-need="all">'+esc(fill(T(W.allList), {n: S.length}))+'</button>'+
-    '<details class="grp bydept"><summary><span>'+esc(T(W.deptH))+'</span><span class="n">'+sectorList().length+'</span></summary><ul class="depts">'+deptList()+'</ul></details>';
-}
-function filters(f){
-  var h = '<div class="chips" role="group" aria-label="'+esc(T(W.whoH))+'">';
-  if (f.need) h += '<button type="button" class="chip on-x" data-clear="need" aria-label="'+esc(fill(T(W.removeF), {t: f.need === 'all' ? T(W.allNeed) : needName(f.need)}))+'">'+esc(f.need === 'all' ? T(W.allNeed) : needName(f.need))+' <span aria-hidden="true">×</span></button>';
-  if (f.sector) h += '<button type="button" class="chip on-x" data-clear="sector" aria-label="'+esc(fill(T(W.removeF), {t: sectorName(f.sector)}))+'">'+esc(sectorName(f.sector))+' <span aria-hidden="true">×</span></button>';
-  h += FOR.map(function(o){ return chip('data-for="'+o[0]+'"', T(typeof o[1] === 'string' ? W[o[1]] : o[1]), (f.btype || '') === o[0]); }).join('') + '</div>';
-  return h + '<div class="chips reach" role="group" aria-label="'+esc(T(W.howGet))+'"><span class="lbl">'+esc(T(W.howGet))+'</span>'+
-    chip('data-how="csc"', T(W.fCsc), f.how === 'csc') + chip('data-how="auto"', T(W.fAuto), f.how === 'auto') + '</div>';
-}
-function allResults(){
-  var f = st.filter;
-  if (!f.q.trim() && !f.need && !f.sector) return browseHome();
-  var hits = searchSchemes(f.q, f), out = 0;
-  var h = (f.need && f.need !== 'all' ? '<div class="needhead">'+needPic(f.need)+'<h2 class="sec first">'+esc(needName(f.need))+'</h2></div>' : '') + filters(f);
-  // after the questions, schemes the person's own answers rule out are held back (a PhD student without a
-  // disability browsing "Study" should not be offered disability scholarships); one tap shows them again
+/* After the questions, schemes the person's own answers rule out are held back (a PhD student without a
+   disability browsing "Study" should not be offered disability scholarships); one tap shows them again. */
+function listHits(f){
+  var hits = sortHits(searchSchemes(f.q, f), f), out = 0;
   if (answered()){
     var fit = hits.filter(function(s){ return evalHere(s).status !== 'no'; });
     out = hits.length - fit.length;
     if (!f.showOut) hits = fit;
   }
-  var outNote = out ? '<p class="secnote outnote">'+esc(fill(T(f.showOut ? W.outShown : W.outHidden), {n: out}))+
-    ' <button type="button" class="linkbtn" id="b-out">'+esc(T(f.showOut ? W.outHide : W.outShow))+'</button></p>' : '';
-  if (!hits.length) return h + '<p class="secnote" aria-live="polite">'+esc(fill(T(W.nMatch), {n: 0}))+'</p>'+outNote+'<p class="empty">'+esc(T(W.noMatch))+'</p>';
-  h += '<p class="secnote" aria-live="polite">'+esc(fill(T(W.nMatch), {n: hits.length}))+'</p>'+outNote+'<ul class="list">'+hits.slice(0, f.shown).map(function(s){ return allRow(s, !f.sector); }).join('')+'</ul>';
-  if (hits.length > f.shown) h += '<button type="button" class="btn quiet more-all" id="b-more">'+esc(fill(T(W.showMore), {n: Math.min(40, hits.length - f.shown)}))+'</button>';
+  return { hits: hits, out: out };
+}
+function chip(attr, label, on){ return '<button type="button" class="chip" '+attr+' aria-pressed="'+(on ? 'true' : 'false')+'">'+esc(label)+'</button>'; }
+function rmChip(key, label){ return '<button type="button" class="chip on" data-rm="'+esc(key)+'" aria-label="'+esc(fill(T(W.rmF), {t: label}))+'">'+esc(label)+'<span aria-hidden="true">  ✕</span></button>'; }
+function howName(v){ return T(v === 'auto' ? W.tagAuto : W.howApply); }
+function listControls(f){
+  var n = activeCount(f), opt = function(v, w){ return '<option value="'+v+'"'+(f.sort === v ? ' selected' : '')+'>'+esc(T(w))+'</option>'; };
+  var h = '<div class="frow"><button type="button" class="btn" id="b-filter" aria-haspopup="dialog">'+esc(T(W.filterBtn))+(n ? ' ('+n+')' : '')+'</button>'+
+    '<label class="sort"><span>'+esc(T(W.sortL))+'</span><select id="sort">'+opt('', W.sortRel)+opt('name', W.sortName)+opt('auto', W.sortAuto)+'</select><span aria-hidden="true">▾</span></label></div>';
+  if (!n) return h;
+  return h + '<div class="chips active">'+f.who.map(function(k){ return rmChip('who:' + k, personaName(k)); }).join('')+
+    (f.need ? rmChip('need:', needShort(f.need)) : '')+(f.lvl ? rmChip('lvl:', T(f.lvl === 'C' ? W.lvC : W.lvS)) : '')+
+    (f.how ? rmChip('how:', howName(f.how)) : '')+(f.sector ? rmChip('sector:', sectorName(f.sector)) : '')+
+    '<button type="button" class="linkbtn clear" id="b-clear">'+esc(T(W.clearAll))+'</button></div>';
+}
+function allResults(){
+  var f = st.filter;
+  if (!S.length) return loadError ? '<p class="err" role="alert">'+esc(T(W.loadFail))+'</p>' : '';
+  var r = listHits(f), hits = r.hits, n = hits.length;
+  var head = f.need ? fill(T(W.inNeed), {t: needShort(f.need), n: n}) : (f.q.trim() || activeCount(f)) ? fill(T(W.nFound), {n: n}) : fill(T(W.allN), {n: n});
+  var h = '<h2 class="count" aria-live="polite">'+esc(head)+'</h2>';
+  if (r.out) h += '<p class="small outnote">'+esc(fill(T(f.showOut ? W.outShown : W.outHidden), {n: r.out}))+' <button type="button" class="linkbtn" id="b-out">'+esc(T(f.showOut ? W.outHide : W.outShow))+'</button></p>';
+  if (!n) return h + '<p class="empty">'+esc(T(W.noMatch))+'</p>';
+  h += '<div class="cards">'+hits.slice(0, f.shown).map(function(s){ return scard(s); }).join('')+'</div>';
+  if (n > f.shown) h += '<button type="button" class="btn wide" id="b-more">'+esc(T(W.moreList))+'</button>';
   return h;
 }
 function renderAll(){
-  var f = st.filter || (st.filter = { q: '', sector: '', need: '', btype: '', how: '', shown: 40 });
-  var h = '<h1 class="q" id="qh" tabindex="-1">'+esc(T(W.allH))+'</h1>';
-  h += '<div class="allbar"><div class="sbox"><input type="search" id="q" value="'+esc(f.q)+'" placeholder="'+esc(T(W.searchPh))+'" aria-label="'+esc(T(W.allH))+'" autocomplete="off" enterkeyhint="search">'+
-    '<button type="button" class="sclear" id="q-x" aria-label="'+esc(T(W.clear))+'"'+(f.q ? '' : ' hidden')+'><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.5" fill="none"/></svg></button></div></div>';
-  return h + '<div id="all-res">'+allResults()+'</div>';
+  var f = st.filter || (st.filter = newFilter());
+  if (!f.who) f = st.filter = newFilter({ q: f.q || '', need: f.need && f.need !== 'all' ? f.need : '', sector: f.sector || '' });   // a filter saved by the older page
+  return '<section class="lhead"><p class="crumb"><a href="#/">'+esc(T(W.navHome))+'</a><span aria-hidden="true">  ›  </span><span>'+esc(T(W.allCrumb))+'</span></p>'+
+    '<h1 class="vh" id="qh" tabindex="-1">'+esc(T(W.allH))+'</h1><label class="label" for="q">'+esc(T(W.searchL))+'</label>'+
+    '<div class="sbar">'+ico('ui-search')+'<input type="search" id="q" value="'+esc(f.q)+'" placeholder="'+esc(T(W.searchPh))+'" autocomplete="off" enterkeyhint="search">'+
+    '<button type="button" class="sclear" id="q-x" aria-label="'+esc(T(W.clear))+'"'+(f.q ? '' : ' hidden')+'><span aria-hidden="true">✕</span></button></div>'+
+    '<div class="ctl" id="all-ctl">'+listControls(f)+'</div></section><section class="sect" id="all-res">'+allResults()+'</section>';
 }
-/* The scheme page answers a person's questions in the order they ask them: what is it, can I get it, what do I get,
-   how do I apply, what papers, whom to see. The district's own record comes first; the official long text
-   (myScheme or researched) follows, folded. Everything after the heading comes from d/<ID>.json, one small file. */
-var SHARE = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="18" cy="5" r="3" fill="currentColor"/><circle cx="6" cy="12" r="3" fill="currentColor"/><circle cx="18" cy="19" r="3" fill="currentColor"/><path d="M8.6 10.7l6.8-4M8.6 13.3l6.8 4" stroke="currentColor" stroke-width="2"/></svg>';
+/* The filter sheet. Every tap applies at once to the list behind it, so closing the sheet any way keeps what was picked. */
+function sheetHTML(f){
+  function grp(title, sub, body){ return '<div class="fgrp" role="group" aria-label="'+esc(title)+'"><h3>'+esc(title)+'</h3>'+(sub ? '<p class="small">'+esc(sub)+'</p>' : '')+'<div class="chips">'+body+'</div></div>'; }
+  var h = '<div class="handle" aria-hidden="true"></div><div class="sh-h"><h2 id="fs-h">'+esc(T(W.filterBtn))+'</h2><button type="button" class="linkbtn" id="fs-x">'+esc(T(W.close))+'</button></div><div class="sh-b">';
+  h += grp(T(W.whoAre), T(W.fWhoSub), PERSONA.map(function(p){ return chip('data-f="who:'+p[0]+'"', T(p[1]), f.who.indexOf(p[0]) >= 0); }).join(''));
+  h += grp(T(W.fNeed), '', NEED.map(function(n){ return chip('data-f="need:'+n[0]+'"', needShort(n[0]), f.need === n[0]); }).join(''));
+  h += grp(T(W.fGov), '', chip('data-f="lvl:"', T(W.any), !f.lvl) + chip('data-f="lvl:C"', T(W.lvC), f.lvl === 'C') + chip('data-f="lvl:S"', T(W.lvS), f.lvl === 'S'));
+  h += grp(T(W.fHow), '', chip('data-f="how:"', T(W.any), !f.how) + chip('data-f="how:auto"', T(W.tagAuto), f.how === 'auto') + chip('data-f="how:apply"', T(W.howApply), f.how === 'apply'));
+  var secs = sectorList().sort(function(a, b){ return sectorName(a) < sectorName(b) ? -1 : 1; });
+  h += '<div class="fgrp"><h3><label for="f-dept">'+esc(T(W.fDept))+'</label></h3><div class="selbox"><select id="f-dept"><option value="">'+esc(fill(T(W.allDept), {n: secs.length}))+'</option>'+
+    secs.map(function(k){ return '<option value="'+esc(k)+'"'+(f.sector === k ? ' selected' : '')+'>'+esc(sectorName(k))+'</option>'; }).join('')+'</select><span aria-hidden="true">▾</span></div></div>';
+  return h + '</div><div class="sh-a"><button type="button" class="btn" id="fs-clear">'+esc(T(W.clearAll))+'</button><button type="button" class="btn primary" id="fs-go">'+esc(fill(T(W.showN), {n: listHits(f).hits.length}))+'</button></div>';
+}
+var sheet = null, redrawList = null;
+function sheetEl(){
+  if (sheet) return sheet;
+  sheet = document.createElement('dialog'); sheet.className = 'sheet'; sheet.id = 'fsheet'; sheet.setAttribute('aria-labelledby', 'fs-h');
+  document.getElementById('sheet-root').appendChild(sheet);
+  sheet.addEventListener('click', function(e){ if (e.target === sheet) closeSheet(); });   // a tap on the dimmed page behind
+  sheet.addEventListener('close', sheetClosed);
+  return sheet;
+}
+function sheetClosed(){
+  document.documentElement.classList.remove('sheet-open');
+  if (st.screen !== 'all') return;
+  remember(true); var b = document.getElementById('b-filter'); if (b) b.focus({preventScroll: true});
+}
+function fillSheet(focusKey){
+  var d = sheetEl(), b = d.querySelector('.sh-b'), y = b ? b.scrollTop : 0, f = st.filter;
+  d.innerHTML = '<div class="sheet-in">'+sheetHTML(f)+'</div>';
+  d.querySelector('.sh-b').scrollTop = y;
+  var changed = function(key){ f.shown = 20; fillSheet(key); if (redrawList) redrawList(true); };
+  d.querySelectorAll('[data-f]').forEach(function(c){ c.onclick = function(){
+    var key = c.getAttribute('data-f'), i = key.indexOf(':'), k = key.slice(0, i), v = key.slice(i + 1);
+    if (k === 'who'){ var at = f.who.indexOf(v); if (at >= 0) f.who.splice(at, 1); else f.who.push(v); }
+    else if (k === 'need') f.need = f.need === v ? '' : v;
+    else f[k] = v;
+    changed(key);
+  }; });
+  d.querySelector('#f-dept').onchange = function(){ f.sector = this.value; changed('#f-dept'); };
+  d.querySelector('#fs-x').onclick = closeSheet; d.querySelector('#fs-go').onclick = closeSheet;
+  d.querySelector('#fs-clear').onclick = function(){ var keep = { q: f.q, sort: f.sort }; st.filter = f = newFilter(keep); changed('#fs-clear'); };
+  if (focusKey){ var again = focusKey.charAt(0) === '#' ? d.querySelector(focusKey) : d.querySelector('[data-f="'+focusKey+'"]'); if (again) again.focus({preventScroll: true}); }
+}
+function openSheet(){
+  fillSheet(); var d = sheetEl(); document.documentElement.classList.add('sheet-open');
+  if (d.showModal){ if (!d.open) d.showModal(); } else d.setAttribute('open', '');
+}
+function closeSheet(){
+  if (!sheet || !sheet.hasAttribute('open')) return;
+  if (sheet.close) sheet.close(); else { sheet.removeAttribute('open'); sheetClosed(); }
+}
+/* The scheme page answers a person's questions in the order they ask them: what do I get, can I get it, how,
+   which papers, whom to see. The district's own record fills those sections; the long official text (myScheme or
+   researched) sits folded under "More information". Everything below the heading block comes from d/<ID>.json,
+   one small file, and is simply absent until it arrives. */
 function renderScheme(){
-  var s = S.filter(function(x){ return x.id === st.scheme; })[0];
-  if (!s) return '<h1 class="q" id="qh" tabindex="-1">'+esc(T(W.schemeH))+'</h1><p class="empty">'+esc(T(W.notFound))+'</p>';
-  var en = splitName(s.name), title = lang === 'hi' ? s.name_hi : en.head, alt = lang === 'hi' ? en.head + (en.tail ? ' – ' + en.tail : '') : (en.tail || s.name_hi);
-  var h = '<article class="sp"><header class="sp-h">'+schemePic(s)+'<h1 class="sp-t" id="qh" tabindex="-1">'+esc(title)+'</h1>'+(alt ? '<p class="alt">'+esc(alt)+'</p>' : '');
-  if (s.benefit_short) h += '<p class="ben">'+esc(benefitLine(s))+'</p>';
+  var s = byId(st.scheme);
+  if (!s) return '<header class="shead"><h1 class="sp-t" id="qh" tabindex="-1">'+esc(T(W.schemeH))+'</h1><p class="empty">'+esc(T(W.notFound))+'</p></header>';
+  var en = splitName(s.name), title = lang === 'hi' ? s.name_hi : en.head, alt = lang === 'hi' ? en.head : (en.tail || s.name_hi), k = primaryNeed(s);
+  var h = '<article class="sp"><header class="shead">';
+  h += L_HELD() ? '<button type="button" class="backlink to-list noprint">'+esc(T(W.backMine))+'</button>' : '<button type="button" class="backlink noprint" data-need="'+esc(k)+'">'+esc(fill(T(W.backTo), {t: needShort(k)}))+'</button>';
+  h += '<p class="crumb noprint"><a href="#/">'+esc(T(W.navHome))+'</a><span aria-hidden="true"> › </span><button type="button" data-need="'+esc(k)+'">'+esc(needShort(k))+'</button><span aria-hidden="true"> › </span><span>'+esc(title)+'</span></p>';
+  var tags = lvlBadges(s) + howTag(s); if (tags) h += '<p class="tags">'+tags+'</p>';
+  h += '<h1 class="sp-t" id="qh" tabindex="-1">'+esc(title)+'</h1><p class="alt">'+(alt ? '<span lang="'+(lang === 'hi' ? 'en' : 'hi')+'">'+esc(alt)+'</span> · ' : '')+esc(H(s.dept))+'</p>';
+  if (s.benefit_short){ var line = moneyLine(s);
+    h += '<div class="bcard"><span class="lbl">'+esc(T(W.youGet))+'</span><b class="amt'+(line.length > 28 ? ' long' : '')+'">'+esc(line)+'</b>'+
+      (s.window_raw ? '<span class="sm">'+esc(fill(T(W.applyWithin), {w: H(s.window_raw)}))+'</span>' : '')+'</div>'; }
   if (s.note) h += '<p class="note">'+esc(lang === 'hi' && s.note_hi ? s.note_hi : H(s.note))+'</p>';
   else if (/window closed|dormant/i.test(s.verif_raw || '')) h += '<p class="note">'+esc(T(W.closedNow))+'</p>';
-  h += '<div class="sp-act noprint">'+sayBtn()+'<button type="button" class="say" id="b-share">'+SHARE+' '+esc(T(W.shareShort))+'</button></div>';
-  h += '<p class="sp-v"><span class="'+(s.verified ? 'ok' : 'pend')+'">'+esc(s.verified ? verifiedText(s) : T(W.pending))+'</span> · '+esc(s.id)+'</p></header>';
-  return h + '<div id="sp-b">'+spBody(s)+'</div></article><p class="foot">'+esc(T(W.foot))+'</p>';
+  if (!s.verified) h += '<p class="note">'+esc(T(W.pending))+'</p>';
+  return h + '</header><div id="sp-b">'+spBody(s)+'</div></article><p class="foot">'+esc(T(W.foot))+'</p>';
 }
 function answered(){ return st.ans && Object.keys(st.ans).length > 0; }
 /* The person has finished the questions, so a list of their schemes exists to go back to. */
 function hasList(){ return answered() && S.length > 0 && (st.history || []).length > 0 && !E.nextQuestion(S, st.ans, asked()).next; }
+function L_HELD(){ return hasList() || !!LAST; }
 function evalHere(s){ return answered() ? E.verdict(s, st.ans, st.skipped) : E.evaluate(s, {}, {}); }   // see verdict() in engine.js
 function ageLine(s){
   var a = s.age_min, b = s.age_max;
@@ -885,30 +1083,47 @@ function eligHTML(s){
     else if (ev.status === 'event') h += '<p class="verdict mid">'+esc(T(W.vEvent))+'</p>';
     else h += '<p class="verdict no">'+esc(T(W.vNo))+'</p>';
   }
-  h += L.length ? '<p class="lead">'+esc(T(W.recConds))+'</p><ul class="conds">'+L.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('')+'</ul>' : '<p>'+esc(T(W.noConds))+'</p>';
+  h += L.length ? '<ul class="conds">'+L.map(function(x){ return '<li>'+ico('ui-check')+'<span>'+esc(x)+'</span></li>'; }).join('')+'</ul>' : '<p>'+esc(T(W.noConds))+'</p>';
   if (s.exclusions) h += '<p class="excl"><b>'+esc(T(W.notFor))+'</b> '+esc(lang === 'hi' && s.exclusions_hi ? s.exclusions_hi : H(s.exclusions))+'</p>';
-  if (!answered()) h += '<button type="button" class="btn quiet noprint" id="b-check">'+esc(T(W.checkMe))+'</button>';
+  if (!answered() && !LAST) h += '<a class="btn wide noprint" href="#/q/1" data-quiz>'+esc(T(W.checkMe2))+'</a>';
   return h;
+}
+/* The recorded "how to apply" text, one sentence to a step. Nothing is reworded: the text is only cut where a
+   sentence ends. If it does not cut cleanly it stays whole, as one step. */
+function sentences(t){
+  var out = [], re = /[।.;]\s+(?=[A-Z₹ऀ-ॿ])|\n+/g, i = 0, m, piece;
+  while ((m = re.exec(t))){
+    piece = t.slice(i, m.index + (m[0].charAt(0) === '\n' ? 0 : 1));
+    if (/(?:^|[\s(])(?:e\.g|i\.e|viz|No|Nos|Dr|Sh|Smt|St|vs|Govt|Dept|Distt|Rs|w\.e\.f|approx|etc|incl)\.$/i.test(piece)) continue;   // an abbreviation, not an ending
+    out.push(piece); i = re.lastIndex;
+  }
+  out.push(t.slice(i));
+  out = out.map(function(x){ return x.replace(/^\s+|[\s;]+$/g, ''); }).filter(Boolean);
+  return out.length > 6 || out.some(function(x){ return x.length < 12; }) ? [t.trim()] : out;
 }
 function spBody(s){
   var D = DX[s.id], k = DX_STATE[s.id];
   if (!k) setTimeout(function(){ loadFull(s.id); }, 0);
   var dist = D ? ((D.dist || {})[lang] || (D.dist || {}).en || {}) : null;
-  var wait = D ? '' : '<p class="meta"'+(k === 'fail' ? ' role="alert"' : '')+'>'+esc(T(k === 'fail' ? W.textFail : W.loading))+'</p>';
   function sec(id, title, body){ return '<section class="sp-s" id="'+id+'" aria-labelledby="'+id+'-h"><h2 id="'+id+'-h">'+esc(T(title))+'</h2>'+body+'</section>'; }
-  var h = dist && dist.en && dist.en.length && W.hiNote[lang] ? '<p class="meta">'+esc(W.hiNote[lang])+'</p>' : '';
-  h += sec('sp-elig', W.canGet, eligHTML(s) + (dist && dist.elig_text ? '<details class="dsec"><summary>'+esc(T(W.fullRules))+'</summary><div class="rich"><p>'+esc(dist.elig_text)+'</p></div></details>' : ''));
-  var ev = evalHere(s), get = dist ? '<p>'+esc(dist.benefit || benefitLine(s))+'</p>' : wait;
+  var h = k === 'fail' ? '<p class="meta" role="alert">'+esc(T(W.textFail))+'</p>' : '';
+  if (dist && dist.en && dist.en.length && W.hiNote[lang]) h += '<p class="meta">'+esc(W.hiNote[lang])+'</p>';
+  // the benefit in full, when the record says more than the one line in the card
+  var ev = evalHere(s), get = dist && dist.benefit && rupees(dist.benefit) !== moneyLine(s) ? '<p>'+esc(dist.benefit)+'</p>' : '';
   if (s.slabs && s.slabs.length) get += '<h3>'+esc(T(W.slabH))+'</h3><ul class="slabs">'+ev.slabs.map(function(z){ return slabLine(s, z); }).join('')+'</ul>';
-  if (s.window_raw) get += '<p class="window">'+esc(fill(T(W.applyWithin), {w: H(s.window_raw)}))+'</p>';
-  h += sec('sp-get', W.getH, get);
-  h += sec('sp-how', W.howH, nextStep(s) + (dist ? (dist.how ? '<p>'+esc(dist.how)+'</p>' : '') : wait));
-  if (!dist || (dist.docs && dist.docs.length)) h += sec('sp-docs', W.docsH, dist ? '<ul class="doclist">'+dist.docs.map(function(d){ return '<li>'+esc(d)+'</li>'; }).join('')+'</ul>' : wait);
-  var c = (s.nodal ? '<p class="contact"><b>'+esc(T(W.officeL))+'</b> '+esc(H(s.nodal))+'</p>' : '') +
-    (s.tier && TIER[s.tier] ? '<p class="contact"><b>'+esc(T(W.handled))+'</b> '+esc(T(TIER[s.tier]))+'</p>' : '') +
-    '<p class="contact"><b>'+esc(T(W.deptL))+'</b> '+esc(H(s.dept))+'</p>';
-  h += sec('sp-who', W.contactH, c);
-  if (s.dx) h += '<section class="sp-s full" id="full" aria-labelledby="full-h"><h2 id="full-h">'+esc(T(W.offH))+'</h2>'+(D ? fullHTML(s) : wait)+'</section>';
+  if (get) h += sec('sp-get', W.benFull, get);
+  h += sec('sp-elig', W.whoCan, eligHTML(s));
+  var steps = ['<li>'+stepOne(s)+'</li>'].concat(dist && dist.how ? sentences(dist.how).map(function(x){ return '<li>'+esc(x)+'</li>'; }) : []);
+  h += sec('sp-how', W.howGet2, '<ol class="steps">'+steps.join('')+'</ol>');
+  // the papers as the district record words them; where it has no such list, the standard papers recorded for the scheme
+  var docs = dist && dist.docs && dist.docs.length ? dist.docs : dist ? (s.docs_canon || []).filter(function(d){ return DOCS[d]; }).map(function(d){ return T(DOCS[d]); }) : [];
+  if (docs.length) h += sec('sp-docs', W.papers, '<ul class="doclist">'+docs.map(function(d, i){ var key = s.id + ':' + i;
+    return '<li><label class="chk"><input type="checkbox"'+(st.ticked[key] ? ' checked' : '')+' data-doc="'+esc(key)+'"><span>'+esc(d)+'</span></label></li>'; }).join('')+'</ul>');
+  var place = (s.nodal || s.dept || '').replace(/\s*\([^)]*\)/g, '');
+  h += sec('sp-who', W.whereH, '<div class="office">'+(s.nodal ? '<b>'+esc(H(s.nodal))+'</b>' : '')+
+    (s.tier && TIER[s.tier] ? '<span class="sm">'+esc(T(TIER[s.tier]))+'</span>' : '')+'<span class="sm">'+esc(H(s.dept))+'</span>'+
+    '<a class="btn noprint" href="https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent(place + ', Karnal, Haryana')+'" target="_blank" rel="noopener">'+esc(T(W.mapBtn))+'</a></div>');
+  if (D) h += sec('sp-more', W.moreInfo, moreHTML(s, dist));
   return h;
 }
 var DX = {}, DX_STATE = {};
@@ -919,9 +1134,11 @@ function loadFull(id){
     .then(function(d){ DX[id] = d; DX_STATE[id] = 'ok'; refillFull(id); })
     .catch(function(){ DX_STATE[id] = 'fail'; refillFull(id); });
 }
+/* Only the part below the heading is redrawn when the file arrives, so the page does not jump or lose its place. */
 function refillFull(id){
-  if (st.screen !== 'scheme' || st.scheme !== id || !document.getElementById('sp-b')) return;
-  var y = window.scrollY; render(); window.scrollTo(0, y);
+  var box = document.getElementById('sp-b'), s = byId(id);
+  if (st.screen !== 'scheme' || st.scheme !== id || !box || !s) return;
+  box.innerHTML = spBody(s); wireScheme();
 }
 /* Umbrella schemes list many myScheme entries whose titles repeat the scheme's name ("PMMSY: … - Haryana").
    The shared lead and the state suffix are dropped so each title says only what differs. */
@@ -934,34 +1151,29 @@ function tidyTitles(ts){
     return x.replace(/\s*[-–]\s*(हरियाणा|Haryana)\s*$/i, '').replace(/^./, function(c){ return c.toUpperCase(); });
   });
 }
-function fullHTML(s){
-  var d = DX[s.id];
-  var L = d[lang] || {}, en = d.en || {}, fell = false;
+/* "More information": the questions people ask, the long official text, and where all of it came from. */
+function moreHTML(s, dist){
+  var d = DX[s.id], L = d[lang] || {}, en = d.en || {}, fell = false;
   function pick(key){ var v = L[key]; if (v == null || (Array.isArray(v) && !v.length)){ v = en[key]; if (v != null && lang !== 'en' && !(Array.isArray(v) && !v.length)) fell = true; } return v; }
-  function sec(key, title, body){ return body ? '<details class="dsec" data-k="'+key+'"><summary>'+esc(T(title))+'</summary><div class="rich">'+body+'</div></details>' : ''; }
+  function acc(key, title, body){ return body ? '<details class="acc" data-k="'+key+'"><summary><span>'+esc(T(title))+'</span></summary><div class="rich">'+body+'</div></details>' : ''; }
+  function part(title, body){ return body ? '<h3>'+esc(T(title))+'</h3>'+body : ''; }
   var apply = pick('apply') || [], faqs = pick('faqs') || [], refs = pick('refs') || [];
   var steps = apply.map(function(a){ return (apply.length > 1 && a.mode ? '<p class="mode">'+esc(T(MODE[a.mode] || {en:a.mode,hi:a.mode}))+'</p>' : '')+a.steps; }).join('');
-  var h = '<p class="srcline">'+(d.src === 'myscheme' ? fill(T(W.fromMy), {d: esc(dateText(d.fetched))})+' '+esc(T(W.officeWins)) : fill(T(W.fromOff), {d: esc(dateText(d.fetched))}))+'</p>';
-  if (d.confidence === 'partial') h += '<p class="note">'+esc(T(W.partOf))+'</p>';
-  h += sec('apply', W.fApply, steps);
-  h += sec('documents', W.fDocs, pick('documents'));
-  h += sec('benefits', W.fBen, pick('benefits'));
-  h += sec('eligibility', W.fElig, pick('eligibility'));
-  h += sec('exclusions', W.fExcl, pick('exclusions'));
-  h += sec('about', W.fAbout, pick('about'));
-  function faq(f){ return '<details class="faq"><summary>'+f.q+'</summary>'+(f.a || '')+'</details>'; }
-  if (faqs.length) h += sec('faqs', {en: W.fFaq.en + ' (' + faqs.length + ')', hi: W.fFaq.hi + ' (' + faqs.length + ')'},
-    faqs.slice(0, 5).map(faq).join('') + (faqs.length > 5 ? '<details class="faq more"><summary>'+esc(fill(T(W.moreFaq), {n: faqs.length - 5}))+'</summary>'+faqs.slice(5).map(faq).join('')+'</details>' : ''));
+  var h = acc('faqs', {en: W.faqH.en + ' (' + faqs.length + ')', hi: W.faqH.hi + ' (' + faqs.length + ')'}, faqs.map(function(f){ return '<div class="qa"><h3>'+f.q+'</h3>'+(f.a || '')+'</div>'; }).join(''));
+  var full = (dist && dist.elig_text ? part(W.fullRules, '<p>'+esc(dist.elig_text)+'</p>') : '') + part(W.fAbout, pick('about')) + part(W.fBen, pick('benefits')) + part(W.fElig, pick('eligibility')) +
+    part(W.fExcl, pick('exclusions')) + part(W.fApply, steps) + part(W.fDocs, pick('documents'));
   var parts = d.parts || [];
   if (parts.length){
     var titles = tidyTitles(parts.map(function(p){ var g = (p[lang] || {}).name || (p.en || {}).name; return (lang === 'hi' && p.label_hi) || p.label || g || ''; }));
-    h += sec('parts', {en: W.fParts.en + ' (' + parts.length + ')', hi: W.fParts.hi + ' (' + parts.length + ')'},
-      '<p class="meta">'+esc(T(W.partsNote))+'</p>' + parts.map(function(p, i){ return '<details class="faq part" data-part="'+i+'"><summary>'+esc(titles[i])+'</summary><div class="pb"></div></details>'; }).join(''));
+    full += '<h3>'+esc(T(W.fParts))+' ('+parts.length+')</h3><p class="meta">'+esc(T(W.partsNote))+'</p>' + parts.map(function(p, i){ return '<details class="faq part" data-part="'+i+'"><summary>'+esc(titles[i])+'</summary><div class="pb"></div></details>'; }).join('');
   }
+  if (full) h += acc('full', W.fullOff, (fell && W.hiNote[lang] ? '<p class="meta">'+esc(W.hiNote[lang])+'</p>' : '') + (d.confidence === 'partial' ? '<p class="note">'+esc(T(W.partOf))+'</p>' : '') + full);
   var links = refs.slice(); if (d.url && !links.some(function(r){ return r.url === d.url; })) links.push({ title: d.src === 'myscheme' ? 'myScheme.gov.in' : d.url, url: d.url });
-  if (links.length) h += sec('refs', W.fRefs, '<ul>'+links.map(function(r){ return '<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.title)+'</a></li>'; }).join('')+'</ul>');
-  if (fell && W.hiNote[lang]) h = '<p class="meta">'+esc(W.hiNote[lang])+'</p>' + h;
-  return h;
+  if (s.link && !links.some(function(r){ return r.url === s.link; })) links.unshift({ title: host(s.link), url: s.link });
+  var src = (d.src ? '<p>'+(d.src === 'myscheme' ? fill(T(W.fromMy), {d: esc(dateText(d.fetched))})+' '+esc(T(W.officeWins)) : fill(T(W.fromOff), {d: esc(dateText(d.fetched))}))+'</p>' : '')+
+    (links.length ? '<ul>'+links.map(function(r){ return '<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.title)+' ↗</a></li>'; }).join('')+'</ul>' : '')+
+    '<p class="meta">'+esc(s.verified ? verifiedText(s) : T(W.pending))+' · '+esc(T(W.schemeId))+' '+esc(s.id)+'</p>';
+  return h + acc('refs', W.srcH, src);
 }
 /* One component of a scheme (a slab, or a separate myScheme entry the district counts under this row). */
 function partBody(p){
@@ -981,13 +1193,6 @@ var MODE = { Online: {en:'Online',hi:'ऑनलाइन'}, Offline: {en:'Offlin
 function dateText(iso){
   var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(iso || ''); if (!m) return iso || '';
   return (+m[3]) + ' ' + MONTHS[lang][m[2]-1] + ' ' + m[1];
-}
-function shareScheme(){
-  var s = S.filter(function(x){ return x.id === st.scheme; })[0]; if (!s) return;
-  var url = location.origin + location.pathname + '#/scheme/' + encodeURIComponent(s.id);
-  var text = nameOf(s) + (s.benefit_short ? ' – ' + benefitLine(s) : '');
-  if (navigator.share) { navigator.share({ title: nameOf(s), text: text, url: url }).catch(function(){}); return; }
-  window.open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener');
 }
 var RES_CACHE, TOP_N = 5;
 function renderResults(){
@@ -1044,35 +1249,40 @@ function waText(){
   t = t.length > 3500 ? t.slice(0, 3500) + '…' : t;
   return /^https?:$/.test(location.protocol) ? t + '\n\n' + location.origin + location.pathname : t;
 }
+function waLink(s){
+  var url = location.origin + location.pathname + '#/scheme/' + encodeURIComponent(s.id);
+  return 'https://wa.me/?text=' + encodeURIComponent(nameOf(s) + (s.benefit_short ? ' – ' + moneyLine(s) : '') + '\n' + url);
+}
+/* The bar that stays at the bottom of the screen: the one next thing to do on this page. */
 function renderBar(){
-  var s = st.screen, h;
-  if (s === 'start') h = '<button type="button" class="btn accent" id="b-next-bar"'+(S.length ? '' : ' disabled')+'>'+esc(T(S.length ? W.start : W.loading))+'</button>';
-  else if ((s === 'all' || s === 'scheme') && hasList()) h = '<button type="button" class="btn primary" id="b-list">'+esc(T(W.toList))+'</button>';
-  else if (s === 'all') h = '<button type="button" class="btn primary" id="b-again">'+esc(T(W.findMine))+'</button>';
-  else if (s === 'results') h = '<button type="button" class="btn" id="b-back">'+esc(T(W.back))+'</button><button type="button" class="btn primary" id="b-again">'+esc(T(W.again))+'</button>';
-  else if (s === 'scheme') h = '<button type="button" class="btn primary" id="b-again">'+esc(T(W.findMine))+'</button>';
-  else {
-    var last = !E.nextQuestion(S, previewAns(), asked()).next;
+  var s = st.screen, h = '', sc = s === 'scheme' && byId(st.scheme);
+  if (s === 'start') h = quizLink('primary');
+  else if (sc) h = (canSpeak ? '<button type="button" class="btn say hug" id="b-say" aria-pressed="false">'+esc(T(W.listenB))+'</button>' : '')+
+    '<a class="btn wa hug" id="b-share" href="'+esc(waLink(sc))+'" target="_blank" rel="noopener">WhatsApp</a>'+
+    (L_HELD() ? '<button type="button" class="btn primary to-list">'+esc(T(W.myList))+'</button>' : quizLink('primary', W.quizShort));
+  else if (s === 'results') h = '<button type="button" class="btn" id="b-back">'+esc(T(W.back))+'</button><a class="btn primary" href="#/q/1" data-quiz>'+esc(T(W.again))+'</a>';
+  else if (isQuiz(s)){
+    var last = S.length && !E.nextQuestion(S, previewAns(), asked()).next;
     h = '<button type="button" class="btn" id="b-back">'+esc(T(W.back))+'</button><button type="button" class="btn primary" id="b-next">'+esc(T(last ? W.see : W.next))+'</button>';
   }
   bar.innerHTML = h;
+  document.body.classList.toggle('has-bar', !!h && s !== 'start');   // on the home page the bar comes in once the first button has scrolled away
 }
-/* Section entrances, once, when the element is most of the way into view; nothing stays hidden if the observer is missing. */
-function reveals(){
-  var els = app.querySelectorAll('[data-reveal]:not(.is-in):not([data-seen])');
-  if (!('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('is-in'); }); return; }
-  var io = new IntersectionObserver(function(entries){ entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -12% 0px', threshold: 0.1 });
-  els.forEach(function(e){ e.setAttribute('data-seen', '1'); io.observe(e); });
+function startQuiz(){ closeSheet(); reset(); LAST = null; st.history = ['types']; go('types'); }
+function openAll(f){ st.screen = 'all'; st.filter = newFilter(f); render(); remember(); window.scrollTo(0,0); }
+function toList(){
+  var from = st.screen === 'scheme' ? st.scheme : null, k = hasList() ? st : LAST; if (!k) return;
+  restore({ screen: 'results', ans: k.ans, history: k.history, skipped: k.skipped }); render(); remember();
+  var c = from && document.getElementById('s-' + from); if (c) c.scrollIntoView({ block: 'start' }); else window.scrollTo(0,0);
 }
-/* The one figure counts up to its value once; the real number is in the text throughout for readers and search. */
-function roll(){
-  var el = app.querySelector('[data-count]:not([data-seen])'); if (!el) return;
-  el.setAttribute('data-seen', '1');
-  var value = parseInt(el.textContent, 10); if (!value || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var io = new IntersectionObserver(function(entries){ entries.forEach(function(e){ if (!e.isIntersecting) return; io.unobserve(e.target);
-    var t0 = performance.now(); (function step(now){ var p = Math.min(1, (now - t0) / 1100), k = 1 - Math.pow(1 - p, 4);
-      el.textContent = String(Math.round(value * k)); if (p < 1) requestAnimationFrame(step); else el.textContent = String(value); })(t0); }); }, { rootMargin: '0px 0px -15% 0px' });
-  io.observe(el);
+var homeWho = [], heroSeen = null;
+function wireScheme(){
+  var box = document.getElementById('sp-b'); if (!box) return;
+  box.querySelectorAll('[data-quiz]').forEach(function(a){ a.onclick = function(e){ e.preventDefault(); startQuiz(); }; });
+  box.querySelectorAll('details[data-part]').forEach(function(d){ d.addEventListener('toggle', function(){
+    var pb = d.querySelector('.pb'), x = DX[st.scheme]; if (!d.open || pb.innerHTML || !x) return;
+    pb.innerHTML = partBody(x.parts[+d.getAttribute('data-part')]); }); });
+  box.querySelectorAll('.chk input').forEach(function(c){ c.onchange = function(){ st.ticked[c.getAttribute('data-doc')] = c.checked; }; });
 }
 function wire(){
   app.querySelectorAll('.opt').forEach(function(b){
@@ -1102,56 +1312,53 @@ function wire(){
       var n = parseInt(st.draft.age || '0', 10) + parseInt(b.getAttribute('data-age'), 10);
       st.draft.age = String(Math.max(0, Math.min(120, n))); age.value = st.draft.age; }); });
   }
-  var n = document.getElementById('b-next');
-  if (n) n.onclick = function(){ if (st.screen === 'start'){ if (!S.length) return; st.history = ['types']; go('types'); } else commit(); };
-  ['b-next-bar', 'b-start2', 'b-go'].forEach(function(id){ var b = document.getElementById(id); if (b) b.onclick = function(e){ e.preventDefault(); if (!S.length) return; reset(); st.history = ['types']; go('types'); }; });
-  app.querySelectorAll('.acc .stage:not([data-wired])').forEach(function(b){ b.setAttribute('data-wired', '1'); b.addEventListener('click', function(){
-    app.querySelectorAll('.acc .stage').forEach(function(x){ x.classList.toggle('open', x === b); x.setAttribute('aria-expanded', x === b); }); }); });
-  reveals(); roll();
+  var n = document.getElementById('b-next'); if (n) n.onclick = commit;
+  document.querySelectorAll('[data-quiz]').forEach(function(a){ a.onclick = function(e){ e.preventDefault(); startQuiz(); }; });
   var b = document.getElementById('b-back'); if (b) b.onclick = function(){ if (history.state && history.state.depth > 0) history.back(); else back(); };
-  var bl = document.getElementById('b-list'); if (bl) bl.onclick = function(){ var from = st.screen === 'scheme' ? st.scheme : null; st.screen = 'results'; render(); remember();
-    var c = from && document.getElementById('s-' + from); if (c) c.scrollIntoView({ block: 'start' }); else window.scrollTo(0,0); };
-  var g = document.getElementById('b-again'); if (g) g.onclick = function(){ reset(); render(); remember(); window.scrollTo(0,0); };
-  ['b-all', 'b-all2'].forEach(function(id){ var al = document.getElementById(id); if (al) al.onclick = function(e){ e.preventDefault(); st.screen = 'all'; st.filter = null; render(); remember(); window.scrollTo(0,0); }; });
-  app.querySelectorAll('[data-start]:not([data-wired])').forEach(function(b){ b.setAttribute('data-wired', '1'); b.addEventListener('click', function(){
-    if (!S.length) return;
-    reset(); var t = b.getAttribute('data-start'); st.history = ['types'];
-    if (!t){ go('types'); return; }            // 'Myself or my family': let them say whether family schemes are wanted
-    st.ans.types = BASE_TYPES.concat([t]);
-    var n = E.nextQuestion(S, st.ans, []); st.skipped = n.skipped;
-    if (n.next){ st.history.push(n.next); go(n.next); } else { st.screen = 'results'; render(); remember(); window.scrollTo(0,0); }
-  }); });
-  /* A need or department picked (on the home page or on All schemes) is a step of its own, so Back returns to the tiles. */
-  var pick = function(k, v){
-    var f = st.screen === 'all' && st.filter ? st.filter : { q: '', btype: '', how: '' };
-    st.screen = 'all'; st.filter = { q: f.q, need: k === 'need' ? v : '', sector: k === 'sector' ? v : '', btype: f.btype, how: f.how, shown: 40 };
-    render(); remember(); window.scrollTo(0,0);
-  };
-  var wirePicks = function(root){
-    root.querySelectorAll('[data-need]').forEach(function(b){ b.onclick = function(){ if (S.length) pick('need', b.getAttribute('data-need')); }; });
-    root.querySelectorAll('[data-sector]').forEach(function(b){ b.onclick = function(){ pick('sector', b.getAttribute('data-sector')); }; });
-  };
-  wirePicks(app);
-  var q = document.getElementById('q');
+  document.querySelectorAll('.to-list').forEach(function(x){ x.onclick = toList; });
+  /* home */
+  var hs = document.getElementById('hsearch'); if (hs) hs.onsubmit = function(e){ e.preventDefault(); openAll({ q: document.getElementById('hq').value.trim() }); };
+  var whoBox = document.getElementById('who');
+  if (whoBox){
+    var goBox = document.getElementById('who-go'), wireGo = function(){ var g = document.getElementById('b-who'); if (g) g.onclick = function(){ openAll({ who: homeWho.slice() }); }; };
+    whoBox.querySelectorAll('[data-who]').forEach(function(c){ c.onclick = function(){
+      var v = c.getAttribute('data-who'), i = homeWho.indexOf(v); if (i >= 0) homeWho.splice(i, 1); else homeWho.push(v);
+      c.setAttribute('aria-pressed', i >= 0 ? 'false' : 'true'); goBox.innerHTML = whoGo(homeWho); wireGo(); }; });
+    wireGo();
+  }
+  if (heroSeen){ heroSeen.disconnect(); heroSeen = null; }
+  var cta = document.getElementById('b-quiz');
+  if (cta && st.screen === 'start'){
+    if ('IntersectionObserver' in window){ heroSeen = new IntersectionObserver(function(en){ document.body.classList.toggle('has-bar', !en[en.length - 1].isIntersecting); }); heroSeen.observe(cta); }
+    else document.body.classList.add('has-bar');
+  }
+  /* a need picked on the home page or a scheme page opens the list for it; it is a step of its own, so Back returns */
+  app.querySelectorAll('[data-need]').forEach(function(x){ x.onclick = function(){ if (S.length) openAll({ need: x.getAttribute('data-need') }); }; });
+  /* list */
+  var q = document.getElementById('q'); redrawList = null;
   if (q){
-    var res = document.getElementById('all-res'), qx = document.getElementById('q-x');
-    var redraw = function(keep){ var y = window.scrollY; res.innerHTML = allResults(); wireAll(); remember(true);
-      if (keep){ window.scrollTo(0, y); return; }
-      var bar = app.querySelector('.allbar'), hd = document.querySelector('header.top');      // keep the new list's top in view under the sticky bar
-      var top = res.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - (hd ? hd.offsetHeight : 0) - 8;
-      if (window.scrollY > top) window.scrollTo(0, Math.max(0, top)); };
-    var wireAll = function(){
-      wirePicks(res);
-      var more = document.getElementById('b-more'); if (more) more.onclick = function(){ st.filter.shown += 40; redraw(true); };
-      var bo = document.getElementById('b-out'); if (bo) bo.onclick = function(){ st.filter.showOut = !st.filter.showOut; st.filter.shown = 40; redraw(true); };
-      res.querySelectorAll('[data-for]').forEach(function(c){ c.onclick = function(){ st.filter.btype = c.getAttribute('data-for'); st.filter.shown = 40; redraw(true); }; });
-      res.querySelectorAll('[data-how]').forEach(function(c){ c.onclick = function(){ var v = c.getAttribute('data-how'); st.filter.how = st.filter.how === v ? '' : v; st.filter.shown = 40; redraw(true); }; });
-      res.querySelectorAll('[data-clear]').forEach(function(c){ c.onclick = function(){ st.filter[c.getAttribute('data-clear')] = ''; st.filter.shown = 40; redraw(); }; });
+    var res = document.getElementById('all-res'), ctl = document.getElementById('all-ctl'), qx = document.getElementById('q-x');
+    var wireList = function(){
+      var f = st.filter, again = function(){ f.shown = 20; redrawList(true); };
+      var more = document.getElementById('b-more'); if (more) more.onclick = function(){ var at = res.querySelectorAll('.scard').length; f.shown += 20; redrawList(true);
+        var next = res.querySelectorAll('.scard')[at]; if (next) next.focus({preventScroll: true}); };
+      var bo = document.getElementById('b-out'); if (bo) bo.onclick = function(){ f.showOut = !f.showOut; again(); };
+      var bf = document.getElementById('b-filter'); if (bf) bf.onclick = openSheet;
+      var so = document.getElementById('sort'); if (so) so.onchange = function(){ f.sort = so.value; again(); var s2 = document.getElementById('sort'); if (s2) s2.focus({preventScroll: true}); };
+      ctl.querySelectorAll('[data-rm]').forEach(function(c){ c.onclick = function(){
+        var key = c.getAttribute('data-rm'), i = key.indexOf(':'), k = key.slice(0, i), v = key.slice(i + 1);
+        if (k === 'who') f.who = f.who.filter(function(x){ return x !== v; }); else f[k] = '';
+        again(); var bf2 = document.getElementById('b-filter'); if (bf2) bf2.focus({preventScroll: true}); }; });
+      var bc = document.getElementById('b-clear'); if (bc) bc.onclick = function(){ st.filter = newFilter({ q: f.q, sort: f.sort }); redrawList(true); var bf2 = document.getElementById('b-filter'); if (bf2) bf2.focus({preventScroll: true}); };
     };
-    wireAll();
-    q.addEventListener('input', function(){ st.filter.q = q.value; st.filter.shown = 40; qx.hidden = !q.value; redraw(); });
+    redrawList = function(keep){ var y = window.scrollY; res.innerHTML = allResults(); ctl.innerHTML = listControls(st.filter); wireList(); remember(true);
+      if (keep){ window.scrollTo(0, y); return; }
+      var hd = document.querySelector('header.top'), top = res.getBoundingClientRect().top + window.scrollY - (hd ? hd.offsetHeight : 0) - 8;   // keep the new list's top in view
+      if (window.scrollY > top) window.scrollTo(0, Math.max(0, top)); };
+    wireList();
+    q.addEventListener('input', function(){ st.filter.q = q.value; st.filter.shown = 20; qx.hidden = !q.value; redrawList(); });
     q.addEventListener('keydown', function(e){ if (e.key === 'Enter') q.blur(); });
-    qx.onclick = function(){ q.value = ''; st.filter.q = ''; qx.hidden = true; redraw(); q.focus(); };
+    qx.onclick = function(){ q.value = ''; st.filter.q = ''; qx.hidden = true; redrawList(); q.focus(); };
   }
   app.querySelectorAll('[data-more]').forEach(function(b){ b.addEventListener('click', function(){
     var q = b.getAttribute('data-more'); st.more[q] = true; var y = window.scrollY; render(); window.scrollTo(0, y);
@@ -1159,13 +1366,9 @@ function wire(){
   app.querySelectorAll('details[data-det]').forEach(function(d){ d.addEventListener('toggle', function(){ if (d.open) fillDetails(); }); });
   fillDetails();
   var p = document.getElementById('b-print'); if (p) p.onclick = function(){ window.print(); };
-  var sh = document.getElementById('b-share'); if (sh) sh.onclick = shareScheme;
-  var ck = document.getElementById('b-check'); if (ck) ck.onclick = function(){ if (!S.length) return; reset(); st.history = ['types']; go('types'); };
-  app.querySelectorAll('details[data-part]').forEach(function(d){ d.addEventListener('toggle', function(){
-    var box = d.querySelector('.pb'), x = DX[st.scheme]; if (!d.open || box.innerHTML || !x) return;
-    box.innerHTML = partBody(x.parts[+d.getAttribute('data-part')]); }); });
-  app.querySelectorAll('.say').forEach(function(b){ b.addEventListener('click', function(){ speak(b); }); });
-  app.querySelectorAll('.chk input').forEach(function(c){ c.addEventListener('change', function(){ st.ticked[c.getAttribute('data-doc')] = c.checked; }); });
+  wireScheme();
+  document.querySelectorAll('#app .say, #actbar .say').forEach(function(b){ b.onclick = function(){ speak(b); }; });
+  app.querySelectorAll('.chk input').forEach(function(c){ c.onchange = function(){ st.ticked[c.getAttribute('data-doc')] = c.checked; }; });
   var w = document.getElementById('b-wa'); if (w) w.href = 'https://wa.me/?text=' + encodeURIComponent(waText());
 }
 var tsize = 0;
@@ -1177,8 +1380,7 @@ function applySize(){
 try { tsize = parseInt(localStorage.getItem('my-text-size') || '0', 10) || 0; } catch (e) {}
 applySize();
 document.getElementById('tsize').onclick = function(){ tsize = (tsize + 1) % 3; applySize(); try { localStorage.setItem('my-text-size', String(tsize)); } catch (e) {} };
-document.getElementById('l-hi').onclick = function(){ lang = 'hi'; INDEX = null; render(); };
-document.getElementById('l-en').onclick = function(){ lang = 'en'; INDEX = null; render(); };
+document.getElementById('lang').onclick = function(){ lang = lang === 'hi' ? 'en' : 'hi'; INDEX = null; render(); };
 var updatedSince = false, loadError = false;
 function boot(d){
   DATA = d; S = d.schemes;
@@ -1187,19 +1389,17 @@ function boot(d){
     if (seen && seen !== d.meta.built) updatedSince = true;
     localStorage.setItem('my-data-built', d.meta.built);
   } catch (e) {}
-  fromHash();
-  if (st.screen === 'start' && app.querySelector('.hero')){   // keep the hero that is already painted; just finish it
-    var tmp = document.createElement('div'); tmp.innerHTML = renderStart();
-    ['b-next', 'who-n', 'menu-who', 'menu-needs', 'acc', 'fig', 'fig-cap', 'notice', 'blocks'].forEach(function(id){ var a = document.getElementById(id), b = tmp.querySelector('#' + id); if (a && b) a.replaceWith(b); });
-    renderFooter(); renderBar(); wire();
-  } else render();
+  if (!isQuiz(st.screen)) fromHash();                     // someone who has already started the questions keeps their place
+  var hq = document.getElementById('hq'), typed = hq ? hq.value : '', held = hq && document.activeElement === hq;
+  render();
+  hq = document.getElementById('hq'); if (hq && typed){ hq.value = typed; if (held) hq.focus({preventScroll: true}); }
   remember(true);
 }
-render();                                                  // start screen at once, before the scheme list arrives
+if (/^#\/(q\/\d+|help|mine|all)$/.test(location.hash)) fromHash();   // pages that need no scheme data open at once
+render();                                                  // first screen at once, before the scheme list arrives
 fetch('data.json').then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }).then(boot)
   .catch(function(){ loadError = true; render(); });
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
 }
 })();
-

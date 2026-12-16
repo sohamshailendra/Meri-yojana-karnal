@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Meri Yojana – Karnal | मेरी योजना – करनाल</title>
 <meta name="description" content="Find the Central and Haryana Government schemes you can apply for in District Karnal. Answer up to 8 simple questions, in Hindi or English. | करनाल में आपके लिए कौन-सी सरकारी योजनाएँ हैं, जानिए।">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#0A4341">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B3A38">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#0B3F3B">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B3F3B">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://meri-yojana-karnal.onrender.com/">
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@
 <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="preload" href="fonts/baloo2-700-devanagari.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/mukta-400-devanagari.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/mukta-600-devanagari.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="style.css">
 
@@ -59,36 +59,26 @@
   <symbol id="n-other" viewBox="0 0 120 120"><path d="M60 10l14 30 32 4-24 22 6 32-28-16-28 16 6-32-24-22 32-4z" fill="#E8871E"/><circle cx="60" cy="62" r="13" fill="#0E5A57"/></symbol>
 </svg>
 <header class="top"><div class="bar">
-  <a class="wordmark" id="brand" href="#/"><img src="emblem.png" alt="हरियाणा सरकार का राजचिह्न" width="38" height="48"><span><b id="brand-t">मेरी योजना – करनाल</b><small id="brand-s">हरियाणा सरकार • ज़िला प्रशासन, करनाल</small></span></a>
-  <nav class="tab" aria-label="मुख्य"><a class="link" href="#how" id="tab-1">कैसे काम करता है</a><a class="link" href="#/all" id="tab-2">सभी योजनाएँ</a><a class="link" href="#depts" id="tab-3">विभाग</a></nav>
-  <div class="tools">
-    <button type="button" class="tsize" id="tsize" aria-pressed="false"><span id="tsize-l">अ+</span><span class="vh" id="tsize-t">बड़े अक्षर</span></button>
-    <div class="lang" role="group" aria-label="Language / भाषा">
-      <button type="button" id="l-hi" aria-pressed="true">हिं</button>
-      <button type="button" id="l-en" aria-pressed="false">EN</button>
-    </div>
-  </div>
+  <a class="wordmark" id="brand" href="#/"><img src="emblem.png" alt="हरियाणा सरकार का राजचिह्न" width="32" height="40"><span><b id="brand-t">मेरी योजना</b><small id="brand-s">ज़िला प्रशासन, करनाल</small></span></a>
+  <nav class="tabs" aria-label="मुख्य" id="tabs"></nav>
+  <button type="button" class="hbtn" id="tsize" aria-pressed="false"><span id="tsize-l">अ+</span><span class="vh" id="tsize-t">बड़े अक्षर</span></button>
+  <button type="button" class="hbtn" id="lang" aria-label="भाषा बदलें / Change language"><span class="on" lang="hi">हिं</span>&nbsp;/&nbsp;<span lang="en">EN</span></button>
 </div></header>
-<main class="home"><div id="app" aria-live="polite"><div class="screen">
-<section class="masthead-wrap">
-  <div class="band" aria-hidden="true">
-    <div class="cell c1 tall"></div><div class="cell art span2"><img src="img/pension.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c2"></div><div class="cell art"><img src="img/farm.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c3 hide-sm"></div>
-    <div class="cell art"><img src="img/study.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c4"></div><div class="cell art"><img src="img/house.webp" alt="" width="480" height="480" decoding="async"></div><div class="cell c2 hide-sm"></div><div class="cell c3 hide-sm"></div>
-  </div>
-  <div class="masthead">
-    <div class="tt"><h1 class="lines" id="title"><span class="line"><span data-line>आपकी सरकारी</span></span><span class="line"><span data-line>योजनाएँ</span></span></h1></div>
-    <p class="standfirst" data-load>करनाल ज़िले की 398 सरकारी योजनाओं में से आपकी कौन-सी हैं, कुछ सवालों में जानिए।</p>
-    <div class="cta"><button type="button" class="btn accent" id="b-next" data-load disabled>लोड हो रहा है…</button><a class="link" href="#/all" id="b-all">सभी योजनाएँ देखें</a></div>
-  </div>
+<main><div id="app"><div class="screen home">
+<section class="hero">
+  <h1 id="qh" tabindex="-1">आपको कौन-सी सरकारी योजनाएँ मिल सकती हैं?</h1>
+  <p class="sub">करनाल ज़िले की 398 योजनाएँ, 23 विभागों से। आसान हिंदी में।</p>
+  <form class="hsearch" id="hsearch" role="search" action="#/all"><label for="hq">योजना खोजें</label>
+    <div class="sbar"><span class="mi ui-search" aria-hidden="true"></span><input id="hq" type="search" placeholder="योजना का नाम या ज़रूरत लिखें" autocomplete="off" enterkeyhint="search"></div></form>
+  <a class="btn primary wide" href="#/q/1" id="b-quiz" data-quiz>2 मिनट में अपनी योजनाएँ जानें&nbsp; →</a>
+  <p class="note">अधिकतम 12 आसान सवाल · कोई कागज़ नहीं चाहिए</p>
+  <img class="hero-art" src="img/ui/hero.svg" alt="" width="358" height="224">
 </section>
-<section class="chapter who"><div class="menu-h" data-reveal><h2>किसके लिए देख रहे हैं?</h2><span class="count" id="who-n"></span></div><ul class="menu" id="menu-who"></ul>
-  <div class="menu-h menu-h2" data-reveal id="depts"><h2>विभाग के अनुसार</h2><span class="count" id="dept-n"></span></div><ul class="menu depts" id="menu-depts"></ul></section>
-<section class="chapter how" id="how"><div class="intro"><h2 data-reveal>कैसे काम करता है</h2><p data-reveal data-i="1">कुछ सवाल, एक सूची, एक पर्ची। कोई लॉगिन नहीं, कोई OTP नहीं; आपके जवाब आपके फ़ोन में ही रहते हैं।</p></div><div class="acc" id="acc"></div></section>
-<section class="chapter count-chapter"><h2 data-reveal>करनाल में उपलब्ध योजनाएँ</h2><div><p class="figure"><span id="fig" data-count>398</span></p><p class="caption" id="fig-cap" data-reveal data-i="2">केंद्र और हरियाणा सरकार की योजनाएँ, 23 विभागों से, सूची 03-12-2026 को अद्यतन।</p></div><p class="source" id="notice"></p></section>
-<section class="about-wrap"><div class="panel" id="panel"><h2 data-reveal>कुछ सहेजा नहीं जाता, कुछ भेजा नहीं जाता</h2><div class="blocks" id="blocks"></div><div class="emblem"><img src="emblem.png" alt="" width="120" height="150" loading="lazy"></div></div></section>
-<noscript><p class="err">इस पेज के लिए JavaScript चालू होना चाहिए। / This page needs JavaScript.</p></noscript>
+<noscript><p class="err sect">इस पेज के लिए JavaScript चालू होना चाहिए। / This page needs JavaScript.</p></noscript>
 </div></div></main>
-<nav class="actions"><div class="wrap" id="actbar"></div></nav>
+<nav class="actions" aria-label="इस पेज के काम"><div class="wrap" id="actbar"></div></nav>
+<nav class="bnav" id="bnav" aria-label="मुख्य"></nav>
+<div id="sheet-root"></div>
 <footer class="site" id="ftr"></footer>
 <script src="engine.js" defer></script>
 <script src="app.js" defer></script>
