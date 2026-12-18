@@ -1,4 +1,6 @@
 /* Meri Yojana – Karnal. One stylesheet, no build step. Tokens mirror the Figma variables ("Meri Yojana tokens"). */
+@font-face{font-family:"Baloo 2";font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/baloo2-700-devanagari.woff2) format("woff2");unicode-range:U+0900-097F,U+1CD0-1CF4,U+1CF7-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B0A}
+@font-face{font-family:"Baloo 2";font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/baloo2-700-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Mukta";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/mukta-400-devanagari.woff2) format("woff2");unicode-range:U+0900-097F,U+1CD0-1CF4,U+1CF7-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B0A}
 @font-face{font-family:"Mukta";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/mukta-400-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Mukta";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/mukta-600-devanagari.woff2) format("woff2");unicode-range:U+0900-097F,U+1CD0-1CF4,U+1CF7-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B0A}
@@ -24,6 +26,8 @@
   --ok:#1E6B3C; --ok-bg:#E3F2E8; --warn:#7A5200; --warn-bg:#FBF1D9; --no:#9B2C1F; --no-bg:#FBE9E6;
   --focus:#1F6FEB;
   --r-sm:6px; --r-8:8px; --r-md:12px; --r-search:14px; --r-lg:16px; --r-pill:999px;
+  /* headings keep the rounder Baloo 2 of the first site; everything else is Mukta */
+  --head:"Baloo 2","Mukta","Noto Sans Devanagari","Nirmala UI","Mangal",system-ui,sans-serif;
   --pad:16px; --hdr-h:64px; --nav-h:68px; --bar-h:0px; --page:760px;
   box-sizing:border-box;
 }
@@ -61,6 +65,7 @@ img,svg{display:block;max-width:100%}
 a{color:var(--brand-ink)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 h1,h2,h3,h4,p,ul,ol{margin:0}
+h1,h2,#brand-t,.bcard .amt:not(.long){font-family:var(--head)}
 ul,ol{padding:0;list-style:none}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .sprite{position:absolute;width:0;height:0;overflow:hidden}
@@ -111,8 +116,11 @@ nav.actions{display:none}
 body.has-bar nav.actions{display:block}
 nav.actions .wrap{display:flex;gap:10px;max-width:var(--page);margin:0 auto;padding:10px var(--pad)}
 nav.actions .btn{flex:1 1 0;min-width:0;padding-left:12px;padding-right:12px}
-nav.actions .btn.hug{flex:0 0 auto}
+nav.actions .btn.hug,nav.actions .btn.wa{flex:0 0 auto}
 nav.actions .wrap{align-items:stretch}
+/* three buttons on a small phone: tighter, never two lines */
+@media (max-width:379px){nav.actions .wrap{gap:8px;padding-left:12px;padding-right:12px}nav.actions .btn{padding-left:8px;padding-right:8px;font-size:16px;white-space:nowrap}}
+@media (max-width:339px){nav.actions .btn{font-size:15px}}
 body.has-bar{--bar-h:73px}
 
 /* ---------------------------------------------------------------- buttons, chips, tags */
@@ -464,3 +472,19 @@ body.s-start footer.site,body.quiz footer.site,body.s-help footer.site{display:n
   .slip .foot{margin-top:10pt;font-size:9pt;padding:0}
   .bcard{background:none;color:#000;border:1px solid #000}
 }
+
+/* ---- pictures and need shortcuts brought over from the first site ---- */
+.art{flex:none;display:grid;place-items:center;width:88px;height:88px;border-radius:var(--r-lg);background:#E6F1EF;overflow:hidden}
+.art img{display:block;width:100%;height:100%;object-fit:contain}
+.art.sym img{width:48px;height:48px}
+.sp-top{display:flex;align-items:flex-start;gap:12px}
+.sp-top>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+.nbanner{display:flex;align-items:center;gap:12px;padding:12px 12px 12px 16px;border-radius:var(--r-lg);background:var(--tint);color:var(--on-tint)}
+.nbanner>div{flex:1;min-width:0}
+.nbanner .lbl{display:block;font-weight:600;font-size:13px;line-height:20px;color:var(--brand-ink)}
+.nb-t{font-weight:700;font-size:24px;line-height:30px}
+.nbanner .art{width:80px;height:80px;background:#FFFFFF}
+.nneeds h2{font-weight:600;font-size:18px;line-height:24px;margin-bottom:10px}
+.nchip{padding-left:12px}
+.nchip .ico{width:24px;height:24px}
+.nchip .n{font-weight:400;color:var(--text-2)}

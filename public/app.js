@@ -159,7 +159,7 @@ W.heroSub = {en:'{n} schemes in District Karnal, from {d} departments. In plain 
 W.searchL = {en:'Search schemes',hi:'योजना खोजें'};
 W.searchPh = {en:'Type a scheme name or a need',hi:'योजना का नाम या ज़रूरत लिखें'};
 W.quiz = {en:'Find your schemes in 2 minutes  →',hi:'2 मिनट में अपनी योजनाएँ जानें  →'};
-W.quizShort = {en:'Check eligibility',hi:'पात्रता जाँचें'};
+W.quizShort = {en:'Can I get it?',hi:'पात्रता जाँचें'};
 W.quizNote = {en:'Up to {n} easy questions · no papers needed',hi:'अधिकतम {n} आसान सवाल · कोई कागज़ नहीं चाहिए'};
 W.needH = {en:'Search by need',hi:'ज़रूरत से खोजें'}; W.needSub = {en:'Tap what you need help with',hi:'जिस चीज़ में मदद चाहिए, उस पर दबाएँ'};
 W.tileN = {en:'{n} schemes →',hi:'{n} योजनाएँ →'}; W.tileGo = {en:'See schemes →',hi:'योजनाएँ देखें →'};
@@ -208,6 +208,9 @@ W.listenB = {en:'🔊 Listen',hi:'🔊 सुनें'}; W.stopB = {en:'■ Sto
 W.myList = {en:'My list',hi:'मेरी सूची'};
 W.rmF = {en:'Remove: {t}',hi:'हटाएँ: {t}'};
 W.schemeId = {en:'Scheme number',hi:'योजना क्रमांक'};
+W.needQ = {en:'What do you need?',hi:'आपको क्या चाहिए?'};
+W.needLbl = {en:'Schemes for',hi:'इस ज़रूरत की योजनाएँ'};
+W.nOnly = {en:'{n} schemes',hi:'{n} योजनाएँ'};
 var NEED = [
   ['pension', {en:'Pension or monthly money',hi:'पेंशन / हर महीने पैसा'}, 'n-pension'],
   ['study', {en:'Studies and scholarships',hi:'पढ़ाई और छात्रवृत्ति'}, 'n-study'],
@@ -531,6 +534,13 @@ var NEED_ICON = {pension:'icon-pension', study:'icon-study', health:'icon-health
 var NEED_TILE = {pension:{en:'Pension / monthly money',hi:'पेंशन / हर महीने पैसा'}, study:{en:'Studies / scholarships',hi:'पढ़ाई / छात्रवृत्ति'}, health:{en:'Treatment / health',hi:'इलाज / स्वास्थ्य'},
   house:{en:'House / ration',hi:'घर / राशन'}, farm:{en:'Farming / animals',hi:'खेती / पशुपालन'}, loan:{en:'Loan / own business',hi:'लोन / अपना काम'}, jobs:{en:'Jobs / skills',hi:'नौकरी / कौशल'},
   event:{en:'Marriage, birth, death',hi:'शादी, जन्म, मृत्यु'}, tools:{en:'Tools / aids',hi:'औज़ार / उपकरण'}, legal:{en:'Legal help',hi:'कानूनी मदद'}, other:{en:'Other schemes',hi:'बाक़ी योजनाएँ'}};
+/* A picture for a need: the Canva illustration where one was made, else the need's own icon on the same tile. */
+function art(k, photo){
+  if (photo !== false && PIC_HAVE[k]) return '<span class="art"><img src="img/'+k+'.webp" alt="" width="480" height="480" decoding="async"></span>';
+  return '<span class="art sym"><img src="img/ui/'+NEED_ICON[k]+'.svg" alt="" width="48" height="48" decoding="async"></span>';
+}
+/* The pension picture is an elderly couple, so only old-age schemes use it; other monthly-money schemes get the icon. */
+function schemeArt(s){ var k = primaryNeed(s); return art(k, !(k === 'pension' && !(s.age_min >= 50))); }
 function needCount(k){ return S.filter(function(s){ return hasNeed(s, k); }).length; }
 function needTiles(){
   return NEED.map(function(n){
@@ -918,6 +928,7 @@ var FIRST = { pension: 'SEWA-001' };                                            
 function sortHits(hits, f){
   if (f.sort === 'name'){ var c = lang === 'hi' ? 'hi' : 'en'; return hits.slice().sort(function(a, b){ return shortName(a).localeCompare(shortName(b), c); }); }
   if (f.sort === 'auto') return hits.filter(function(s){ return howOf(s) === 'auto'; }).concat(hits.filter(function(s){ return howOf(s) !== 'auto'; }));
+  if (!f.q.trim() && !activeCount(f)) return MAJOR.map(byId).filter(function(s){ return s && hits.indexOf(s) >= 0; }).concat(hits.filter(function(s){ return MAJOR.indexOf(s.id) < 0; }));
   var top = !f.q.trim() && FIRST[f.need];
   if (top && hits.some(function(s){ return s.id === top; })) return hits.filter(function(s){ return s.id === top; }).concat(hits.filter(function(s){ return s.id !== top; }));
   return hits;
@@ -938,19 +949,22 @@ function rmChip(key, label){ return '<button type="button" class="chip on" data-
 function howName(v){ return T(v === 'auto' ? W.tagAuto : W.howApply); }
 function listControls(f){
   var n = activeCount(f), opt = function(v, w){ return '<option value="'+v+'"'+(f.sort === v ? ' selected' : '')+'>'+esc(T(w))+'</option>'; };
-  var h = '<div class="frow"><button type="button" class="btn" id="b-filter" aria-haspopup="dialog">'+esc(T(W.filterBtn))+(n ? ' ('+n+')' : '')+'</button>'+
+  var needs = !f.need && !f.q.trim() ? '<div class="nneeds"><h2>'+esc(T(W.needQ))+'</h2><div class="chips">'+NEED.map(function(x){ var c = needCount(x[0]);
+      return c ? '<button type="button" class="chip nchip" data-pick="'+x[0]+'">'+ico(NEED_ICON[x[0]], 24)+'<span>'+esc(needShort(x[0]))+'</span><span class="n">'+c+'</span></button>' : ''; }).join('')+'</div></div>' : '';
+  var h = (f.need ? '<div class="nbanner"><div><span class="lbl">'+esc(T(W.needLbl))+'</span><h2 class="nb-t">'+esc(T(NEED_TILE[f.need]))+'</h2></div>'+art(f.need)+'</div>' : '')+
+    '<div class="frow"><button type="button" class="btn" id="b-filter" aria-haspopup="dialog">'+esc(T(W.filterBtn))+(n ? ' ('+n+')' : '')+'</button>'+
     '<label class="sort"><span>'+esc(T(W.sortL))+'</span><select id="sort">'+opt('', W.sortRel)+opt('name', W.sortName)+opt('auto', W.sortAuto)+'</select><span aria-hidden="true">▾</span></label></div>';
-  if (!n) return h;
+  if (!n) return h + needs;
   return h + '<div class="chips active">'+f.who.map(function(k){ return rmChip('who:' + k, personaName(k)); }).join('')+
     (f.need ? rmChip('need:', needShort(f.need)) : '')+(f.lvl ? rmChip('lvl:', T(f.lvl === 'C' ? W.lvC : W.lvS)) : '')+
     (f.how ? rmChip('how:', howName(f.how)) : '')+(f.sector ? rmChip('sector:', sectorName(f.sector)) : '')+
-    '<button type="button" class="linkbtn clear" id="b-clear">'+esc(T(W.clearAll))+'</button></div>';
+    '<button type="button" class="linkbtn clear" id="b-clear">'+esc(T(W.clearAll))+'</button></div>' + needs;
 }
 function allResults(){
   var f = st.filter;
   if (!S.length) return loadError ? '<p class="err" role="alert">'+esc(T(W.loadFail))+'</p>' : '';
   var r = listHits(f), hits = r.hits, n = hits.length;
-  var head = f.need ? fill(T(W.inNeed), {t: needShort(f.need), n: n}) : (f.q.trim() || activeCount(f)) ? fill(T(W.nFound), {n: n}) : fill(T(W.allN), {n: n});
+  var head = f.need && activeCount(f) === 1 && !f.q.trim() ? fill(T(W.nOnly), {n: n}) : f.need ? fill(T(W.inNeed), {t: needShort(f.need), n: n}) : (f.q.trim() || activeCount(f)) ? fill(T(W.nFound), {n: n}) : fill(T(W.allN), {n: n});
   var h = '<h2 class="count" aria-live="polite">'+esc(head)+'</h2>';
   if (r.out) h += '<p class="small outnote">'+esc(fill(T(f.showOut ? W.outShown : W.outHidden), {n: r.out}))+' <button type="button" class="linkbtn" id="b-out">'+esc(T(f.showOut ? W.outHide : W.outShow))+'</button></p>';
   if (!n) return h + '<p class="empty">'+esc(T(W.noMatch))+'</p>';
@@ -1031,7 +1045,7 @@ function renderScheme(){
   h += L_HELD() ? '<button type="button" class="backlink to-list noprint">'+esc(T(W.backMine))+'</button>' : '<button type="button" class="backlink noprint" data-need="'+esc(k)+'">'+esc(fill(T(W.backTo), {t: needShort(k)}))+'</button>';
   h += '<p class="crumb noprint"><a href="#/">'+esc(T(W.navHome))+'</a><span aria-hidden="true"> › </span><button type="button" data-need="'+esc(k)+'">'+esc(needShort(k))+'</button><span aria-hidden="true"> › </span><span>'+esc(title)+'</span></p>';
   var tags = lvlBadges(s) + howTag(s); if (tags) h += '<p class="tags">'+tags+'</p>';
-  h += '<h1 class="sp-t" id="qh" tabindex="-1">'+esc(title)+'</h1><p class="alt">'+(alt ? '<span lang="'+(lang === 'hi' ? 'en' : 'hi')+'">'+esc(alt)+'</span> · ' : '')+esc(H(s.dept))+'</p>';
+  h += '<div class="sp-top"><div><h1 class="sp-t" id="qh" tabindex="-1">'+esc(title)+'</h1><p class="alt">'+(alt ? '<span lang="'+(lang === 'hi' ? 'en' : 'hi')+'">'+esc(alt)+'</span> · ' : '')+esc(H(s.dept))+'</p></div>'+schemeArt(s)+'</div>';
   if (s.benefit_short){ var line = moneyLine(s);
     h += '<div class="bcard"><span class="lbl">'+esc(T(W.youGet))+'</span><b class="amt'+(line.length > 28 ? ' long' : '')+'">'+esc(line)+'</b>'+
       (s.window_raw ? '<span class="sm">'+esc(fill(T(W.applyWithin), {w: H(s.window_raw)}))+'</span>' : '')+'</div>'; }
@@ -1349,6 +1363,9 @@ function wire(){
         var key = c.getAttribute('data-rm'), i = key.indexOf(':'), k = key.slice(0, i), v = key.slice(i + 1);
         if (k === 'who') f.who = f.who.filter(function(x){ return x !== v; }); else f[k] = '';
         again(); var bf2 = document.getElementById('b-filter'); if (bf2) bf2.focus({preventScroll: true}); }; });
+      /* a need picked from the list's own shortcuts is a step of its own (Back returns to all needs); other filters stay */
+      ctl.querySelectorAll('[data-pick]').forEach(function(c){ c.onclick = function(){ var o = {}, k; for (k in f) o[k] = f[k];
+        o.who = f.who.slice(); o.need = c.getAttribute('data-pick'); o.shown = 20; st.filter = o; render(); remember(); window.scrollTo(0,0); }; });
       var bc = document.getElementById('b-clear'); if (bc) bc.onclick = function(){ st.filter = newFilter({ q: f.q, sort: f.sort }); redrawList(true); var bf2 = document.getElementById('b-filter'); if (bf2) bf2.focus({preventScroll: true}); };
     };
     redrawList = function(keep){ var y = window.scrollY; res.innerHTML = allResults(); ctl.innerHTML = listControls(st.filter); wireList(); remember(true);
